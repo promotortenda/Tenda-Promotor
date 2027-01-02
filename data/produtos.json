@@ -1,11 +1,27 @@
 {
-  "atualizadoEm": "2027-01-01T14:39:27-03:00",
+  "atualizadoEm": "2027-01-02T13:31:00-03:00",
   "loja": "Itatiba",
   "cep": "13255-280",
-  "total": 1723,
+  "total": 1703,
   "produtos": [
     {
       "id": 1,
+      "ean": "7896290300011",
+      "nome": "Arroz Tipo 1 Prato Fino 5kg",
+      "comum": 27.99,
+      "cartao": 27.99,
+      "regra": ""
+    },
+    {
+      "id": 2,
+      "ean": "7896086420312",
+      "nome": "Arroz Tipo 1 Empório São João 5kg",
+      "comum": 27.99,
+      "cartao": 27.99,
+      "regra": ""
+    },
+    {
+      "id": 3,
       "ean": "7896006701156",
       "nome": "Arroz Momiji Camil 5kg",
       "comum": 44.5,
@@ -13,7 +29,7 @@
       "regra": ""
     },
     {
-      "id": 2,
+      "id": 4,
       "ean": "7896062699961",
       "nome": "Arroz Tipo 1 Solito 5kg",
       "comum": 20.89,
@@ -21,7 +37,7 @@
       "regra": ""
     },
     {
-      "id": 3,
+      "id": 5,
       "ean": "7896006711124",
       "nome": "Arroz Tipo 1 Camil 2kg",
       "comum": 10.29,
@@ -29,7 +45,7 @@
       "regra": ""
     },
     {
-      "id": 4,
+      "id": 6,
       "ean": "7898910194697",
       "nome": "Arroz Tipo 1 Select 5Kg",
       "comum": 20.79,
@@ -37,7 +53,7 @@
       "regra": ""
     },
     {
-      "id": 5,
+      "id": 7,
       "ean": "7896086419774",
       "nome": "Arroz Tipo 1 Pateko 5kg",
       "comum": 22.09,
@@ -45,7 +61,7 @@
       "regra": ""
     },
     {
-      "id": 6,
+      "id": 8,
       "ean": "7896006711155",
       "nome": "Arroz Branco Camil Tipo 1 5kg",
       "comum": 23.49,
@@ -53,7 +69,7 @@
       "regra": ""
     },
     {
-      "id": 7,
+      "id": 9,
       "ean": "7896230400443",
       "nome": "Arroz Integral Albaruska 1kg",
       "comum": 5.59,
@@ -61,27 +77,11 @@
       "regra": ""
     },
     {
-      "id": 8,
+      "id": 10,
       "ean": "7896006755517",
       "nome": "Arroz Integral Camil 1kg",
-      "comum": 7.39,
-      "cartao": 7.39,
-      "regra": ""
-    },
-    {
-      "id": 9,
-      "ean": "7896290300011",
-      "nome": "Arroz Tipo 1 Prato Fino 5kg",
-      "comum": 30.79,
-      "cartao": 30.79,
-      "regra": ""
-    },
-    {
-      "id": 10,
-      "ean": "7896086420312",
-      "nome": "Arroz Tipo 1 Empório São João 5kg",
-      "comum": 28.59,
-      "cartao": 28.59,
+      "comum": 6.49,
+      "cartao": 6.49,
       "regra": ""
     },
     {
@@ -166,6 +166,22 @@
     },
     {
       "id": 21,
+      "ean": "7898497680354",
+      "nome": "Feijão Carioca Tipo 1 Select 1kg",
+      "comum": 7.39,
+      "cartao": 7.39,
+      "regra": ""
+    },
+    {
+      "id": 22,
+      "ean": "7891095150304",
+      "nome": "Tempero Pó para Feijão Kitano Mais Sabor Pacote 60g 12 Unidades",
+      "comum": 3.59,
+      "cartao": 3.59,
+      "regra": ""
+    },
+    {
+      "id": 23,
       "ean": "7896116900425",
       "nome": "Feijão Rajado Kicaldo 1Kg",
       "comum": 12.59,
@@ -173,7 +189,7 @@
       "regra": ""
     },
     {
-      "id": 22,
+      "id": 24,
       "ean": "7896116900807",
       "nome": "Feijão Branco Kicaldo 1kg",
       "comum": 12.59,
@@ -181,7 +197,7 @@
       "regra": ""
     },
     {
-      "id": 23,
+      "id": 25,
       "ean": "7896116900821",
       "nome": "Feijão Fradinho Kicaldo 1Kg",
       "comum": 7.69,
@@ -189,7 +205,7 @@
       "regra": ""
     },
     {
-      "id": 24,
+      "id": 26,
       "ean": "7896116900845",
       "nome": "Feijão Vermelho Kicaldo 1kg",
       "comum": 12.59,
@@ -197,7 +213,7 @@
       "regra": ""
     },
     {
-      "id": 25,
+      "id": 27,
       "ean": "7896006748885",
       "nome": "Feijão Branco Tipo 1 Camil 500g",
       "comum": 10.59,
@@ -205,7 +221,7 @@
       "regra": ""
     },
     {
-      "id": 26,
+      "id": 28,
       "ean": "7896006751113",
       "nome": "Feijão Preto Camil 1kg",
       "comum": 7.89,
@@ -213,7 +229,7 @@
       "regra": ""
     },
     {
-      "id": 27,
+      "id": 29,
       "ean": "7896116900128",
       "nome": "Feijão Carioca da Casa 1kg",
       "comum": 7.59,
@@ -221,7 +237,7 @@
       "regra": ""
     },
     {
-      "id": 28,
+      "id": 30,
       "ean": "7896116900029",
       "nome": "Feijão Carioca Tipo 1 Kicaldo 1kg",
       "comum": 8.59,
@@ -229,7 +245,7 @@
       "regra": ""
     },
     {
-      "id": 29,
+      "id": 31,
       "ean": "7896200115346",
       "nome": "Feijão Carioca Broto Legal 1kg",
       "comum": 9.59,
@@ -237,7 +253,7 @@
       "regra": ""
     },
     {
-      "id": 30,
+      "id": 32,
       "ean": "7896099100515",
       "nome": "Feijão Preto Tipo 1 5 Estrelas 1Kg",
       "comum": 6.59,
@@ -245,7 +261,7 @@
       "regra": ""
     },
     {
-      "id": 31,
+      "id": 33,
       "ean": "7896116902016",
       "nome": "Feijão Carioca Orgânico Kicaldo 500g",
       "comum": 7.59,
@@ -253,23 +269,15 @@
       "regra": ""
     },
     {
-      "id": 32,
+      "id": 34,
       "ean": "7898497680361",
       "nome": "Feijão Preto Tipo 1 Select 1kg",
-      "comum": 7.49,
-      "cartao": 7.49,
+      "comum": 6.69,
+      "cartao": 6.69,
       "regra": ""
     },
     {
-      "id": 33,
-      "ean": "7898497680354",
-      "nome": "Feijão Carioca Tipo 1 Select 1kg",
-      "comum": 8.09,
-      "cartao": 8.09,
-      "regra": ""
-    },
-    {
-      "id": 34,
+      "id": 35,
       "ean": "7896022202101",
       "nome": "Macarrão Instantâneo Lámen Feijão Bacon Renata 96g",
       "comum": 1.69,
@@ -277,19 +285,11 @@
       "regra": ""
     },
     {
-      "id": 35,
+      "id": 36,
       "ean": "7891150088696",
       "nome": "Tempero Pó para Feijão Knorr 50g 10 Unidades",
       "comum": 6.89,
       "cartao": 6.89,
-      "regra": ""
-    },
-    {
-      "id": 36,
-      "ean": "7891095150304",
-      "nome": "Tempero Pó para Feijão Kitano Mais Sabor Pacote 60g 12 Unidades",
-      "comum": 4.29,
-      "cartao": 4.29,
       "regra": ""
     },
     {
@@ -318,6 +318,14 @@
     },
     {
       "id": 40,
+      "ean": "7896089088656",
+      "nome": "Café Solúvel em Pó Pilão Sachê 40g",
+      "comum": 5.49,
+      "cartao": 5.49,
+      "regra": ""
+    },
+    {
+      "id": 41,
       "ean": "7891018001386",
       "nome": "Café Torrado e Moído Tradicional Café Brasileiro 500g",
       "comum": 19.99,
@@ -325,19 +333,11 @@
       "regra": ""
     },
     {
-      "id": 41,
+      "id": 42,
       "ean": "7891000315507",
       "nome": "Café Solúvel Matinal Nescafé 100g",
       "comum": 20.99,
       "cartao": 20.99,
-      "regra": ""
-    },
-    {
-      "id": 42,
-      "ean": "7896089088656",
-      "nome": "Café Solúvel em Pó Pilão Sachê 40g",
-      "comum": 6.29,
-      "cartao": 6.29,
       "regra": ""
     },
     {
@@ -496,24 +496,24 @@
       "id": 62,
       "ean": "7891080150456",
       "nome": "Óleo de Milho Soya 900ml",
-      "comum": 12.99,
-      "cartao": 12.99,
+      "comum": 9.99,
+      "cartao": 9.99,
       "regra": ""
     },
     {
       "id": 63,
       "ean": "7891080150449",
       "nome": "Óleo de Canola Soya 900ml",
-      "comum": 12.99,
-      "cartao": 12.99,
+      "comum": 9.99,
+      "cartao": 9.99,
       "regra": ""
     },
     {
       "id": 64,
       "ean": "7891080150463",
       "nome": "Óleo de Girassol Soya 900ml",
-      "comum": 12.99,
-      "cartao": 12.99,
+      "comum": 9.99,
+      "cartao": 9.99,
       "regra": ""
     },
     {
@@ -638,6 +638,22 @@
     },
     {
       "id": 80,
+      "ean": "7898937011014",
+      "nome": "Azeite de Oliva Extra Virgem Famiglia DOro Vidro 500ml",
+      "comum": 22.99,
+      "cartao": 22.99,
+      "regra": ""
+    },
+    {
+      "id": 81,
+      "ean": "7891167000001",
+      "nome": "Azeite de Oliva Extra Virgem Gomes da Costa 500ml",
+      "comum": 27.9,
+      "cartao": 27.9,
+      "regra": ""
+    },
+    {
+      "id": 82,
       "ean": "7896025800106",
       "nome": "Azeite de Dendê Cepêra 100ml",
       "comum": 7.99,
@@ -645,7 +661,7 @@
       "regra": ""
     },
     {
-      "id": 81,
+      "id": 83,
       "ean": "8410660101153",
       "nome": "Azeite la española 500ml",
       "comum": 28.89,
@@ -653,7 +669,7 @@
       "regra": ""
     },
     {
-      "id": 82,
+      "id": 84,
       "ean": "5601216120152",
       "nome": "Azeite Extra Virgem Andorinha 500ml",
       "comum": 28.29,
@@ -661,7 +677,7 @@
       "regra": ""
     },
     {
-      "id": 83,
+      "id": 85,
       "ean": "7891042101670",
       "nome": "Azeite Tipo Único Gallo 500ml",
       "comum": 28.9,
@@ -669,7 +685,7 @@
       "regra": ""
     },
     {
-      "id": 84,
+      "id": 86,
       "ean": "5601024122270",
       "nome": "Azeite de Oliva Extra Virgem Oliveira da Serra 500ml",
       "comum": 28.89,
@@ -677,27 +693,11 @@
       "regra": ""
     },
     {
-      "id": 85,
-      "ean": "7898937011014",
-      "nome": "Azeite de Oliva Extra Virgem Famiglia DOro Vidro 500ml",
-      "comum": 29.9,
-      "cartao": 29.9,
-      "regra": ""
-    },
-    {
-      "id": 86,
+      "id": 87,
       "ean": "5601252231164",
       "nome": "Azeite de Oliva Extra Virgem Gallo Vidro 500ml",
       "comum": 31.9,
       "cartao": 31.9,
-      "regra": ""
-    },
-    {
-      "id": 87,
-      "ean": "7891167000001",
-      "nome": "Azeite de Oliva Extra Virgem Gomes da Costa 500ml",
-      "comum": 26.9,
-      "cartao": 26.9,
       "regra": ""
     },
     {
@@ -856,8 +856,8 @@
       "id": 107,
       "ean": "7898206500270",
       "nome": "Açúcar Orgânico Claro Native 5kg",
-      "comum": 30.39,
-      "cartao": 30.39,
+      "comum": 26.99,
+      "cartao": 26.99,
       "regra": ""
     },
     {
@@ -872,8 +872,8 @@
       "id": 109,
       "ean": "7898206500409",
       "nome": "Açúcar Orgânico Demerara Native 5kg",
-      "comum": 39.99,
-      "cartao": 39.99,
+      "comum": 28.99,
+      "cartao": 28.99,
       "regra": ""
     },
     {
@@ -888,16 +888,16 @@
       "id": 111,
       "ean": "7898206500010",
       "nome": "Açúcar Orgânico Claro Native 1kg",
-      "comum": 7.19,
-      "cartao": 7.19,
+      "comum": 5.49,
+      "cartao": 5.49,
       "regra": ""
     },
     {
       "id": 112,
       "ean": "7898206500027",
       "nome": "Açúcar Orgânico Dourado Native 1kg",
-      "comum": 8.19,
-      "cartao": 8.19,
+      "comum": 5.99,
+      "cartao": 5.99,
       "regra": ""
     },
     {
@@ -936,8 +936,8 @@
       "id": 117,
       "ean": "17898460934931",
       "nome": "Açúcar Cristal Select Sachê 5g 400 Unidades",
-      "comum": 16.09,
-      "cartao": 16.09,
+      "comum": 14.99,
+      "cartao": 14.99,
       "regra": ""
     },
     {
@@ -1278,14 +1278,6 @@
     },
     {
       "id": 160,
-      "ean": "7896635501103",
-      "nome": "Fubá Mimoso PQ 1kg",
-      "comum": 3.89,
-      "cartao": 3.89,
-      "regra": ""
-    },
-    {
-      "id": 161,
       "ean": "7898460934248",
       "nome": "Fubá Mimoso Select 1kg",
       "comum": 4.45,
@@ -1293,7 +1285,7 @@
       "regra": ""
     },
     {
-      "id": 162,
+      "id": 161,
       "ean": "7896635503749",
       "nome": "Fubá Pré-cozido PQ 500g",
       "comum": 3.29,
@@ -1301,7 +1293,7 @@
       "regra": ""
     },
     {
-      "id": 163,
+      "id": 162,
       "ean": "7898460934255",
       "nome": "Fubá Mimoso Select 500g",
       "comum": 2.69,
@@ -1309,7 +1301,7 @@
       "regra": ""
     },
     {
-      "id": 164,
+      "id": 163,
       "ean": "7896635501097",
       "nome": "Fubá Mimoso PQ 500g",
       "comum": 2.15,
@@ -1317,7 +1309,7 @@
       "regra": ""
     },
     {
-      "id": 165,
+      "id": 164,
       "ean": "7891095200450",
       "nome": "Fubá Mimoso Yoki Pacote 500g",
       "comum": 4.19,
@@ -1325,7 +1317,7 @@
       "regra": ""
     },
     {
-      "id": 166,
+      "id": 165,
       "ean": "7891095200467",
       "nome": "Fubá de Milho Mimoso Yoki Pacote 1kg",
       "comum": 6.99,
@@ -1333,7 +1325,7 @@
       "regra": ""
     },
     {
-      "id": 167,
+      "id": 166,
       "ean": "7891095911110",
       "nome": "Fubá de Milho Mimoso Yoki Pacote 4kg",
       "comum": 23.69,
@@ -1341,7 +1333,7 @@
       "regra": ""
     },
     {
-      "id": 168,
+      "id": 167,
       "ean": "7891095200191",
       "nome": "Fubá de Milho Pré-Cozido Yoki Pacote 1kg",
       "comum": 8.69,
@@ -1349,7 +1341,7 @@
       "regra": ""
     },
     {
-      "id": 169,
+      "id": 168,
       "ean": "7891095200184",
       "nome": "Fubá de Milho Pré-Cozido Yoki Pacote 500g",
       "comum": 4.99,
@@ -1357,7 +1349,7 @@
       "regra": ""
     },
     {
-      "id": 170,
+      "id": 169,
       "ean": "7898460936983",
       "nome": "Bolo Caseiro Select de Fubá 400g",
       "comum": 13.99,
@@ -1365,7 +1357,7 @@
       "regra": ""
     },
     {
-      "id": 171,
+      "id": 170,
       "ean": "7898919501229",
       "nome": "Bolo de Fubá Sabor Goiabada Especial Milla 1,5Kg",
       "comum": 43.99,
@@ -1373,11 +1365,19 @@
       "regra": ""
     },
     {
-      "id": 172,
+      "id": 171,
       "ean": "7890009473027",
       "nome": "Cesta Básica Ouro 19 itens Tenda",
       "comum": 89.99,
       "cartao": 89.99,
+      "regra": ""
+    },
+    {
+      "id": 172,
+      "ean": "7896635501103",
+      "nome": "Fubá Mimoso PQ 1kg",
+      "comum": 3.89,
+      "cartao": 3.89,
       "regra": ""
     },
     {
@@ -1406,6 +1406,14 @@
     },
     {
       "id": 176,
+      "ean": "7898460932930",
+      "nome": "Biscoito de Polvilho Salgado Select 200g",
+      "comum": 7.49,
+      "cartao": 7.49,
+      "regra": ""
+    },
+    {
+      "id": 177,
       "ean": "7896635502568",
       "nome": "Polvilho Doce Pq 1kg",
       "comum": 11.99,
@@ -1413,7 +1421,7 @@
       "regra": ""
     },
     {
-      "id": 177,
+      "id": 178,
       "ean": "7896635502308",
       "nome": "Polvilho Doce PQ 500g",
       "comum": 6.29,
@@ -1421,7 +1429,7 @@
       "regra": ""
     },
     {
-      "id": 178,
+      "id": 179,
       "ean": "7891095378630",
       "nome": "Polvilho Doce Yoki Pacote 1kg",
       "comum": 17.49,
@@ -1429,7 +1437,7 @@
       "regra": ""
     },
     {
-      "id": 179,
+      "id": 180,
       "ean": "7891095300631",
       "nome": "Polvilho Doce Yoki Pacote 500g",
       "comum": 14.29,
@@ -1437,19 +1445,11 @@
       "regra": ""
     },
     {
-      "id": 180,
+      "id": 181,
       "ean": "7896512904126",
       "nome": "Polvilho Antisséptico Granado 100g",
       "comum": 16.69,
       "cartao": 16.69,
-      "regra": ""
-    },
-    {
-      "id": 181,
-      "ean": "7898460932930",
-      "nome": "Biscoito de Polvilho Salgado Select 200g",
-      "comum": 8.59,
-      "cartao": 8.59,
       "regra": ""
     },
     {
@@ -1718,6 +1718,22 @@
     },
     {
       "id": 215,
+      "ean": "7898902299058",
+      "nome": "Milho Verde Stella D'Oro 170g",
+      "comum": 3.19,
+      "cartao": 3.19,
+      "regra": ""
+    },
+    {
+      "id": 216,
+      "ean": "7898460936631",
+      "nome": "Milho Verde em Conserva Select em Lata 1,5 kg",
+      "comum": 23.99,
+      "cartao": 23.99,
+      "regra": ""
+    },
+    {
+      "id": 217,
       "ean": "7896292301870",
       "nome": "Milho Verde em Conserva Predilecta Lata 1,5 kg",
       "comum": 24.99,
@@ -1725,7 +1741,15 @@
       "regra": ""
     },
     {
-      "id": 216,
+      "id": 218,
+      "ean": "7898460933074",
+      "nome": "Pão de Milho Select 400g",
+      "comum": 9.99,
+      "cartao": 9.99,
+      "regra": ""
+    },
+    {
+      "id": 219,
       "ean": "7896102500608",
       "nome": "Milho Verde Quero Lata 170g",
       "comum": 4.19,
@@ -1733,15 +1757,7 @@
       "regra": ""
     },
     {
-      "id": 217,
-      "ean": "7898902299058",
-      "nome": "Milho Verde Stella D'Oro 170g",
-      "comum": 3.39,
-      "cartao": 3.39,
-      "regra": ""
-    },
-    {
-      "id": 218,
+      "id": 220,
       "ean": "7896292341098",
       "nome": "Milho Verde Predilecta 170g",
       "comum": 3.29,
@@ -1749,7 +1765,7 @@
       "regra": ""
     },
     {
-      "id": 219,
+      "id": 221,
       "ean": "7896292340503",
       "nome": "Milho Verde Predilecta 170g",
       "comum": 3.35,
@@ -1757,7 +1773,7 @@
       "regra": ""
     },
     {
-      "id": 220,
+      "id": 222,
       "ean": "7897517209544",
       "nome": "Milho Verde Sachê Fugini 170g",
       "comum": 3.09,
@@ -1765,7 +1781,7 @@
       "regra": ""
     },
     {
-      "id": 221,
+      "id": 223,
       "ean": "7898909226040",
       "nome": "Milho Verde Bandeja 800g",
       "comum": 6.99,
@@ -1773,7 +1789,7 @@
       "regra": ""
     },
     {
-      "id": 222,
+      "id": 224,
       "ean": "7896635501356",
       "nome": "Milho de Pipoca Importada PQ 500g",
       "comum": 4.89,
@@ -1781,7 +1797,7 @@
       "regra": ""
     },
     {
-      "id": 223,
+      "id": 225,
       "ean": "7891300910884",
       "nome": "Milho Verde em Lata Stela DOro 1,5kg",
       "comum": 26.9,
@@ -1789,7 +1805,7 @@
       "regra": ""
     },
     {
-      "id": 224,
+      "id": 226,
       "ean": "7896519241552",
       "nome": "Milho Congelado De Marchi 1,020 kg",
       "comum": 20.9,
@@ -1797,7 +1813,7 @@
       "regra": ""
     },
     {
-      "id": 225,
+      "id": 227,
       "ean": "7891095911356",
       "nome": "Milho para Pipoca Tipo 1 Yoki Pacote 400g",
       "comum": 6.45,
@@ -1805,15 +1821,15 @@
       "regra": ""
     },
     {
-      "id": 226,
+      "id": 228,
       "ean": "7890000313001",
       "nome": "Milho Verde 300g",
-      "comum": 1.8,
-      "cartao": 1.8,
+      "comum": 1.38,
+      "cartao": 1.38,
       "regra": ""
     },
     {
-      "id": 227,
+      "id": 229,
       "ean": "7896116910011",
       "nome": "Milho de Pipoca Premium Kicaldo 400g",
       "comum": 3.19,
@@ -1821,7 +1837,7 @@
       "regra": ""
     },
     {
-      "id": 228,
+      "id": 230,
       "ean": "7891095911349",
       "nome": "Milho para Pipoca Tipo 1 Yoki Premium Pacote 400g",
       "comum": 9.09,
@@ -1829,7 +1845,7 @@
       "regra": ""
     },
     {
-      "id": 229,
+      "id": 231,
       "ean": "7891095912353",
       "nome": "Milho para Pipoca Micro-ondas Churrasco e Sal Yoki 90g",
       "comum": 1.99,
@@ -1837,7 +1853,7 @@
       "regra": ""
     },
     {
-      "id": 230,
+      "id": 232,
       "ean": "7896292301931",
       "nome": "Milho Verde Predilecta em Lata 1.5kg",
       "comum": 26.9,
@@ -1845,15 +1861,7 @@
       "regra": ""
     },
     {
-      "id": 231,
-      "ean": "7898460936631",
-      "nome": "Milho Verde em Conserva Select em Lata 1,5 kg",
-      "comum": 24.9,
-      "cartao": 24.9,
-      "regra": ""
-    },
-    {
-      "id": 232,
+      "id": 233,
       "ean": "7896635503688",
       "nome": "Milho de Pipoca para Micro-ondas Natural PQ 100g",
       "comum": 2.79,
@@ -1861,19 +1869,11 @@
       "regra": ""
     },
     {
-      "id": 233,
+      "id": 234,
       "ean": "7896635503671",
       "nome": "Milho de Pipoca para Micro-ondas Popcorn sabor Manteiga PQ 100g",
       "comum": 2.79,
       "cartao": 2.79,
-      "regra": ""
-    },
-    {
-      "id": 234,
-      "ean": "7898460933074",
-      "nome": "Pão de Milho Select 400g",
-      "comum": 10.99,
-      "cartao": 10.99,
       "regra": ""
     },
     {
@@ -2200,12 +2200,28 @@
       "id": 275,
       "ean": "7896022201906",
       "nome": "Macarrão Instantâneo Lámen Carne Renata 85g",
-      "comum": 1.69,
-      "cartao": 1.69,
+      "comum": 1.39,
+      "cartao": 1.39,
       "regra": ""
     },
     {
       "id": 276,
+      "ean": "7896022201852",
+      "nome": "Macarrão Instantâneo Lámen Galinha Renata 85g",
+      "comum": 1.39,
+      "cartao": 1.39,
+      "regra": ""
+    },
+    {
+      "id": 277,
+      "ean": "7896022202187",
+      "nome": "Macarrão Instantâneo Lámen Galinha Renata 85g",
+      "comum": 1.39,
+      "cartao": 1.39,
+      "regra": ""
+    },
+    {
+      "id": 278,
       "ean": "7891079000205",
       "nome": "Macarrão Instantâneo Lámen Carne Nissin 85g",
       "comum": 3.19,
@@ -2213,7 +2229,7 @@
       "regra": ""
     },
     {
-      "id": 277,
+      "id": 279,
       "ean": "7891079000250",
       "nome": "Macarrão Instantâneo Lámen Bacon Nissin 85g",
       "comum": 3.19,
@@ -2221,7 +2237,7 @@
       "regra": ""
     },
     {
-      "id": 278,
+      "id": 280,
       "ean": "7891079000212",
       "nome": "Macarrão Instantâneo Lámen Galinha Nissin 85g",
       "comum": 3.19,
@@ -2229,7 +2245,7 @@
       "regra": ""
     },
     {
-      "id": 279,
+      "id": 281,
       "ean": "7898270962172",
       "nome": "Macarrão Instantâneo Lámen Galinha Karui 78g",
       "comum": 3.99,
@@ -2237,15 +2253,7 @@
       "regra": ""
     },
     {
-      "id": 280,
-      "ean": "7896022201852",
-      "nome": "Macarrão Instantâneo Lámen Galinha Renata 85g",
-      "comum": 1.69,
-      "cartao": 1.69,
-      "regra": ""
-    },
-    {
-      "id": 281,
+      "id": 282,
       "ean": "7891079011515",
       "nome": "Macarrão Instantâneo Yakissoba Nissin 500g",
       "comum": 10.09,
@@ -2253,7 +2261,7 @@
       "regra": ""
     },
     {
-      "id": 282,
+      "id": 283,
       "ean": "7891079000434",
       "nome": "Macarrão Instantâneo Talharim Frango Nissin 99g",
       "comum": 4.65,
@@ -2261,7 +2269,7 @@
       "regra": ""
     },
     {
-      "id": 283,
+      "id": 284,
       "ean": "7891079001004",
       "nome": "Macarrão Instantâneo Nissin Lámen Carne Suave 85g",
       "comum": 3.49,
@@ -2269,7 +2277,7 @@
       "regra": ""
     },
     {
-      "id": 284,
+      "id": 285,
       "ean": "7898460934835",
       "nome": "Macarrão Instantâneo Sabor Carne Select 74g",
       "comum": 1.69,
@@ -2277,7 +2285,7 @@
       "regra": ""
     },
     {
-      "id": 285,
+      "id": 286,
       "ean": "7891079006016",
       "nome": "Macarrão Instantâneo Tipo Espaguete Nissin 500g",
       "comum": 10.09,
@@ -2285,7 +2293,7 @@
       "regra": ""
     },
     {
-      "id": 286,
+      "id": 287,
       "ean": "7891079000243",
       "nome": "Macarrão Instantâneo Lámen Legumes Nissin 85g",
       "comum": 3.19,
@@ -2293,7 +2301,7 @@
       "regra": ""
     },
     {
-      "id": 287,
+      "id": 288,
       "ean": "7896022207397",
       "nome": "Macarrão Instantâneo Lámen Galinha Todeschini 85g",
       "comum": 1.29,
@@ -2301,7 +2309,7 @@
       "regra": ""
     },
     {
-      "id": 288,
+      "id": 289,
       "ean": "7891079000427",
       "nome": "Macarrão Instantâneo Talharim Bolonhesa Nissin 99g",
       "comum": 4.65,
@@ -2309,19 +2317,11 @@
       "regra": ""
     },
     {
-      "id": 289,
+      "id": 290,
       "ean": "7891079013793",
       "nome": "Macarrão Instantâneo Canja de Galinha Nissin Lámen 75g",
       "comum": 3.49,
       "cartao": 3.49,
-      "regra": ""
-    },
-    {
-      "id": 290,
-      "ean": "7896022202187",
-      "nome": "Macarrão Instantâneo Lámen Galinha Renata 85g",
-      "comum": 1.69,
-      "cartao": 1.69,
       "regra": ""
     },
     {
@@ -2694,6 +2694,14 @@
     },
     {
       "id": 337,
+      "ean": "7896102509496",
+      "nome": "Maionese Quero Sachê 1,02kg",
+      "comum": 12.99,
+      "cartao": 12.99,
+      "regra": ""
+    },
+    {
+      "id": 338,
       "ean": "7896102509434",
       "nome": "Maionese Quero 200g",
       "comum": 3.79,
@@ -2701,7 +2709,7 @@
       "regra": ""
     },
     {
-      "id": 338,
+      "id": 339,
       "ean": "7894000050027",
       "nome": "Maionese Hellmann's Tradicional 250g",
       "comum": 8.09,
@@ -2709,7 +2717,7 @@
       "regra": ""
     },
     {
-      "id": 339,
+      "id": 340,
       "ean": "7897967701018",
       "nome": "Maionese Mariana Balde 3kg",
       "comum": 29.9,
@@ -2717,7 +2725,7 @@
       "regra": ""
     },
     {
-      "id": 340,
+      "id": 341,
       "ean": "7891999015648",
       "nome": "Maionese Sachê Vigor 1kg",
       "comum": 14.9,
@@ -2725,19 +2733,11 @@
       "regra": ""
     },
     {
-      "id": 341,
+      "id": 342,
       "ean": "7891700206921",
       "nome": "Maionese Arisco  Tradicional 500 GR",
       "comum": 7.29,
       "cartao": 7.29,
-      "regra": ""
-    },
-    {
-      "id": 342,
-      "ean": "7896102509496",
-      "nome": "Maionese Quero Sachê 1,02kg",
-      "comum": 14.49,
-      "cartao": 14.49,
       "regra": ""
     },
     {
@@ -2846,6 +2846,14 @@
     },
     {
       "id": 356,
+      "ean": "7896455001029",
+      "nome": "Ketchup Tradicional Ekma 950g",
+      "comum": 7.99,
+      "cartao": 7.99,
+      "regra": ""
+    },
+    {
+      "id": 357,
       "ean": "7896025801172",
       "nome": "Ketchup Tradicional  Cepêra 1,01Kg",
       "comum": 11.59,
@@ -2853,7 +2861,7 @@
       "regra": ""
     },
     {
-      "id": 357,
+      "id": 358,
       "ean": "17896292321462",
       "nome": "Ketchup Predilecta Caixa 144 Unidades",
       "comum": 15.9,
@@ -2861,7 +2869,15 @@
       "regra": ""
     },
     {
-      "id": 358,
+      "id": 359,
+      "ean": "7896102503708",
+      "nome": "Ketchup Heinz Tradicional 397g",
+      "comum": 12.99,
+      "cartao": 12.99,
+      "regra": ""
+    },
+    {
+      "id": 360,
       "ean": "7896455001142",
       "nome": "Ketchup Tradicional Ekma 400g",
       "comum": 5.49,
@@ -2869,7 +2885,7 @@
       "regra": ""
     },
     {
-      "id": 359,
+      "id": 361,
       "ean": "7896455001135",
       "nome": "Ketchup Tradicional Ekma 3,3Kg",
       "comum": 22.9,
@@ -2877,7 +2893,7 @@
       "regra": ""
     },
     {
-      "id": 360,
+      "id": 362,
       "ean": "7891150097940",
       "nome": "Ketchup Supreme Hellmann's 390g",
       "comum": 14.99,
@@ -2885,15 +2901,7 @@
       "regra": ""
     },
     {
-      "id": 361,
-      "ean": "7896455001029",
-      "nome": "Ketchup Tradicional Ekma 950g",
-      "comum": 7.69,
-      "cartao": 7.69,
-      "regra": ""
-    },
-    {
-      "id": 362,
+      "id": 363,
       "ean": "7896036001059",
       "nome": "Ketchup Clássico Elefante 350ml",
       "comum": 5.99,
@@ -2901,7 +2909,7 @@
       "regra": ""
     },
     {
-      "id": 363,
+      "id": 364,
       "ean": "7891031409404",
       "nome": "Ketchup Tradicional Hemmer 320g",
       "comum": 8.09,
@@ -2909,7 +2917,7 @@
       "regra": ""
     },
     {
-      "id": 364,
+      "id": 365,
       "ean": "7896025805170",
       "nome": "Ketchup Tradicional Cepêra 7g 154 Unidades",
       "comum": 18.89,
@@ -2917,7 +2925,7 @@
       "regra": ""
     },
     {
-      "id": 365,
+      "id": 366,
       "ean": "17898460933682",
       "nome": "Ketchup Tradicional Select 7g 144 Unidades",
       "comum": 13.9,
@@ -2925,7 +2933,7 @@
       "regra": ""
     },
     {
-      "id": 366,
+      "id": 367,
       "ean": "7891150027848",
       "nome": "Ketchup Hellmann's Tradicional 380 g",
       "comum": 10.59,
@@ -2933,7 +2941,7 @@
       "regra": ""
     },
     {
-      "id": 367,
+      "id": 368,
       "ean": "67891150102561",
       "nome": "Ketchup Tradicional Hellmann's 7g 168 Unidades",
       "comum": 28.9,
@@ -2941,7 +2949,7 @@
       "regra": ""
     },
     {
-      "id": 368,
+      "id": 369,
       "ean": "7891031409091",
       "nome": "Ketchup Tradicional Hemmer 1kg",
       "comum": 17.89,
@@ -2949,7 +2957,7 @@
       "regra": ""
     },
     {
-      "id": 369,
+      "id": 370,
       "ean": "17896102503453",
       "nome": "Ketchup Heinz Sachê 7g 144 Unidades",
       "comum": 32.19,
@@ -2957,7 +2965,7 @@
       "regra": ""
     },
     {
-      "id": 370,
+      "id": 371,
       "ean": "7896102502756",
       "nome": "Ketchup Tradicional  Quero 400g",
       "comum": 7.99,
@@ -2965,7 +2973,7 @@
       "regra": ""
     },
     {
-      "id": 371,
+      "id": 372,
       "ean": "7896292315303",
       "nome": "Ketchup Tradicional Predilecta 3,5Kg",
       "comum": 27.9,
@@ -2973,7 +2981,7 @@
       "regra": ""
     },
     {
-      "id": 372,
+      "id": 373,
       "ean": "7898372013079",
       "nome": "Catchup Tradicional  Konsumo Sachê",
       "comum": 7.99,
@@ -2981,19 +2989,11 @@
       "regra": ""
     },
     {
-      "id": 373,
+      "id": 374,
       "ean": "7898372017725",
       "nome": "Catchup Tradicional  Konsumo 3,02Kg",
       "comum": 15.9,
       "cartao": 15.9,
-      "regra": ""
-    },
-    {
-      "id": 374,
-      "ean": "7896102503708",
-      "nome": "Ketchup Heinz Tradicional 397g",
-      "comum": 14.9,
-      "cartao": 14.9,
       "regra": ""
     },
     {
@@ -3006,6 +3006,14 @@
     },
     {
       "id": 376,
+      "ean": "7896455002026",
+      "nome": "Mostarda Tradicional Ekma 950g",
+      "comum": 7.99,
+      "cartao": 7.99,
+      "regra": ""
+    },
+    {
+      "id": 377,
       "ean": "17896292321479",
       "nome": "Mostarda Sachê Predilecta 7g 144 Unidades",
       "comum": 14.99,
@@ -3013,7 +3021,7 @@
       "regra": ""
     },
     {
-      "id": 377,
+      "id": 378,
       "ean": "17896292315331",
       "nome": "Mostarda Predilecta 3,3Kg",
       "comum": 29.19,
@@ -3021,7 +3029,7 @@
       "regra": ""
     },
     {
-      "id": 378,
+      "id": 379,
       "ean": "7896102503715",
       "nome": "Mostarda Tradicional Heinz 255g",
       "comum": 17.29,
@@ -3029,7 +3037,7 @@
       "regra": ""
     },
     {
-      "id": 379,
+      "id": 380,
       "ean": "7896102509144",
       "nome": "Mostarda Tradicional Quero 190g",
       "comum": 5.99,
@@ -3037,7 +3045,7 @@
       "regra": ""
     },
     {
-      "id": 380,
+      "id": 381,
       "ean": "7896025802308",
       "nome": "Mostarda Tradicional Cepêra 200g",
       "comum": 6.79,
@@ -3045,19 +3053,11 @@
       "regra": ""
     },
     {
-      "id": 381,
+      "id": 382,
       "ean": "7896025802919",
       "nome": "Mostarda Tradicional Cepêra 1,01L",
       "comum": 10.59,
       "cartao": 10.59,
-      "regra": ""
-    },
-    {
-      "id": 382,
-      "ean": "7896455002026",
-      "nome": "Mostarda Tradicional Ekma 950g",
-      "comum": 7.99,
-      "cartao": 7.99,
       "regra": ""
     },
     {
@@ -3150,14 +3150,22 @@
     },
     {
       "id": 394,
-      "ean": "7890000019873",
-      "nome": "Azeitona Preta Azapa Granel 200g",
-      "comum": 14.0,
-      "cartao": 14.0,
+      "ean": "7898075641784",
+      "nome": "Azeitona Verde com Caroço Campo Belo 2kg",
+      "comum": 40.99,
+      "cartao": 40.99,
       "regra": ""
     },
     {
       "id": 395,
+      "ean": "7890000019873",
+      "nome": "Azeitona Preta Azapa Granel 200g",
+      "comum": 12.0,
+      "cartao": 12.0,
+      "regra": ""
+    },
+    {
+      "id": 396,
       "ean": "7890000012058",
       "nome": "Azeitona Verde Média Granel 200g",
       "comum": 5.18,
@@ -3165,7 +3173,7 @@
       "regra": ""
     },
     {
-      "id": 396,
+      "id": 397,
       "ean": "7890000055154",
       "nome": "Azeitona Verde Fatiada Granel 200g",
       "comum": 6.4,
@@ -3173,7 +3181,7 @@
       "regra": ""
     },
     {
-      "id": 397,
+      "id": 398,
       "ean": "7896183004057",
       "nome": "Azeitona Verde com Caroço Rivoli 500g",
       "comum": 10.99,
@@ -3181,7 +3189,7 @@
       "regra": ""
     },
     {
-      "id": 398,
+      "id": 399,
       "ean": "7898075641593",
       "nome": "Azeitona Preta sem Caroço Campo Belo 2kg",
       "comum": 96.9,
@@ -3189,7 +3197,7 @@
       "regra": ""
     },
     {
-      "id": 399,
+      "id": 400,
       "ean": "7898075649964",
       "nome": "Azeitona Verde Fatiada Campo Belo 150g",
       "comum": 5.99,
@@ -3197,7 +3205,7 @@
       "regra": ""
     },
     {
-      "id": 400,
+      "id": 401,
       "ean": "7890000055161",
       "nome": "Azeitona Verde Sem Caroço Granel 200g",
       "comum": 7.8,
@@ -3205,7 +3213,7 @@
       "regra": ""
     },
     {
-      "id": 401,
+      "id": 402,
       "ean": "7898075649810",
       "nome": "Azeitona Verde Fatiada Campo Belo 160g",
       "comum": 7.99,
@@ -3213,7 +3221,7 @@
       "regra": ""
     },
     {
-      "id": 402,
+      "id": 403,
       "ean": "7898075641579",
       "nome": "Azeitona Verde Fatiada Campo Belo 2kg",
       "comum": 60.9,
@@ -3221,7 +3229,7 @@
       "regra": ""
     },
     {
-      "id": 403,
+      "id": 404,
       "ean": "7898460932329",
       "nome": "Azeitona Verde Fatiada Seletc Vidro 160g",
       "comum": 10.49,
@@ -3229,7 +3237,7 @@
       "regra": ""
     },
     {
-      "id": 404,
+      "id": 405,
       "ean": "7898075641166",
       "nome": "Azeitona Verde com Caroço Campo Belo 500g",
       "comum": 14.69,
@@ -3237,19 +3245,11 @@
       "regra": ""
     },
     {
-      "id": 405,
+      "id": 406,
       "ean": "7898075641555",
       "nome": "Azeitona Verde sem Caroço Campo Belo 2kg",
       "comum": 66.9,
       "cartao": 66.9,
-      "regra": ""
-    },
-    {
-      "id": 406,
-      "ean": "7898075641784",
-      "nome": "Azeitona Verde com Caroço Campo Belo 2kg",
-      "comum": 48.69,
-      "cartao": 48.69,
       "regra": ""
     },
     {
@@ -3526,6 +3526,22 @@
     },
     {
       "id": 441,
+      "ean": "7891167011748",
+      "nome": "Atum Ralado em Óleo Gomes da Costa 170g",
+      "comum": 8.99,
+      "cartao": 8.99,
+      "regra": ""
+    },
+    {
+      "id": 442,
+      "ean": "7891167011779",
+      "nome": "Atum Ralado ao Natural Gomes da Costa 170g",
+      "comum": 8.99,
+      "cartao": 8.99,
+      "regra": ""
+    },
+    {
+      "id": 443,
       "ean": "7894321821108",
       "nome": "Atum Sólido em Óleo Coqueiro 170g",
       "comum": 12.5,
@@ -3533,7 +3549,7 @@
       "regra": ""
     },
     {
-      "id": 442,
+      "id": 444,
       "ean": "7896114990190",
       "nome": "Atum Ralado em Óleo Pescador 140g",
       "comum": 8.29,
@@ -3541,7 +3557,7 @@
       "regra": ""
     },
     {
-      "id": 443,
+      "id": 445,
       "ean": "7896009301100",
       "nome": "Atum em Pedaços em Óleo Coqueiro 170g",
       "comum": 11.69,
@@ -3549,7 +3565,7 @@
       "regra": ""
     },
     {
-      "id": 444,
+      "id": 446,
       "ean": "7896114990206",
       "nome": "Atum Ralado Natural Pescador 140g",
       "comum": 8.29,
@@ -3557,7 +3573,7 @@
       "regra": ""
     },
     {
-      "id": 445,
+      "id": 447,
       "ean": "7896009301131",
       "nome": "Atum Ralado Óleo Coqueiro 170g",
       "comum": 9.19,
@@ -3565,7 +3581,7 @@
       "regra": ""
     },
     {
-      "id": 446,
+      "id": 448,
       "ean": "7894321826011",
       "nome": "Atum Ralado Natural Coqueiro 170g",
       "comum": 9.19,
@@ -3573,7 +3589,7 @@
       "regra": ""
     },
     {
-      "id": 447,
+      "id": 449,
       "ean": "7896018513372",
       "nome": "Atum Ralado em Óleo Cellier Pouch 500g",
       "comum": 24.29,
@@ -3581,15 +3597,7 @@
       "regra": ""
     },
     {
-      "id": 448,
-      "ean": "7891167011748",
-      "nome": "Atum Ralado em Óleo Gomes da Costa 170g",
-      "comum": 9.29,
-      "cartao": 9.29,
-      "regra": ""
-    },
-    {
-      "id": 449,
+      "id": 450,
       "ean": "7891167011731",
       "nome": "Atum Sólido em Óleo Gomes da Costa 170g",
       "comum": 13.3,
@@ -3597,19 +3605,11 @@
       "regra": ""
     },
     {
-      "id": 450,
+      "id": 451,
       "ean": "7891167011670",
       "nome": "Atum Ralado ao Óleo Gomes da Costa - Lata 500g",
       "comum": 29.79,
       "cartao": 29.79,
-      "regra": ""
-    },
-    {
-      "id": 451,
-      "ean": "7891167011779",
-      "nome": "Atum Ralado ao Natural Gomes da Costa 170g",
-      "comum": 9.29,
-      "cartao": 9.29,
       "regra": ""
     },
     {
@@ -3982,6 +3982,14 @@
     },
     {
       "id": 498,
+      "ean": "7898080640413",
+      "nome": "Leite Condensado Semidesnatado Italac 395g",
+      "comum": 5.99,
+      "cartao": 5.99,
+      "regra": ""
+    },
+    {
+      "id": 499,
       "ean": "7891000065440",
       "nome": "Leite Condensado Moça 395g",
       "comum": 7.99,
@@ -3989,7 +3997,7 @@
       "regra": ""
     },
     {
-      "id": 499,
+      "id": 500,
       "ean": "7896051115038",
       "nome": "Leite Condensado Itambé 395g",
       "comum": 8.39,
@@ -3997,19 +4005,11 @@
       "regra": ""
     },
     {
-      "id": 500,
+      "id": 501,
       "ean": "7898080641564",
       "nome": "Leite Condensado Italac Zero Lactose 395g",
       "comum": 7.59,
       "cartao": 7.59,
-      "regra": ""
-    },
-    {
-      "id": 501,
-      "ean": "7898080640413",
-      "nome": "Leite Condensado Semidesnatado Italac 395g",
-      "comum": 6.99,
-      "cartao": 6.99,
       "regra": ""
     },
     {
@@ -4142,6 +4142,22 @@
     },
     {
       "id": 518,
+      "ean": "7898080641038",
+      "nome": "Creme de Leite Italac 1,030kg",
+      "comum": 16.99,
+      "cartao": 16.99,
+      "regra": ""
+    },
+    {
+      "id": 519,
+      "ean": "7896625211944",
+      "nome": "Iogurte Grego Torta de Limão Vigor 90g",
+      "comum": 2.99,
+      "cartao": 2.99,
+      "regra": ""
+    },
+    {
+      "id": 520,
       "ean": "7896051114024",
       "nome": "Creme de Leite Itambé 200g",
       "comum": 4.29,
@@ -4149,7 +4165,7 @@
       "regra": ""
     },
     {
-      "id": 519,
+      "id": 521,
       "ean": "7896051114086",
       "nome": "Creme de Leite Itambé 300g",
       "comum": 8.29,
@@ -4157,7 +4173,7 @@
       "regra": ""
     },
     {
-      "id": 520,
+      "id": 522,
       "ean": "7891000120101",
       "nome": "Creme de leite NESTLÉ 300g",
       "comum": 8.19,
@@ -4165,15 +4181,7 @@
       "regra": ""
     },
     {
-      "id": 521,
-      "ean": "7898080641038",
-      "nome": "Creme de Leite Italac 1,030kg",
-      "comum": 19.89,
-      "cartao": 19.89,
-      "regra": ""
-    },
-    {
-      "id": 522,
+      "id": 523,
       "ean": "7896051167457",
       "nome": "Creme de Leite UHT Levíssimo Homogeneizado Itambé 200g",
       "comum": 3.89,
@@ -4181,7 +4189,7 @@
       "regra": ""
     },
     {
-      "id": 523,
+      "id": 524,
       "ean": "7898080641557",
       "nome": "Creme de Leite Zero Lactose Italac 200g",
       "comum": 4.89,
@@ -4189,7 +4197,7 @@
       "regra": ""
     },
     {
-      "id": 524,
+      "id": 525,
       "ean": "7896229800087",
       "nome": "Creme de Leite Fazenda Bela Vista 500g",
       "comum": 34.49,
@@ -4197,7 +4205,7 @@
       "regra": ""
     },
     {
-      "id": 525,
+      "id": 526,
       "ean": "7898215151883",
       "nome": "Creme de Leite Piracanjuba 15% TP 1,030kg",
       "comum": 18.9,
@@ -4205,7 +4213,7 @@
       "regra": ""
     },
     {
-      "id": 526,
+      "id": 527,
       "ean": "7891030300306",
       "nome": "Mistura Láctea Creme de Leite Mococa 200g",
       "comum": 2.19,
@@ -4213,7 +4221,7 @@
       "regra": ""
     },
     {
-      "id": 527,
+      "id": 528,
       "ean": "7898932481010",
       "nome": "Creme Culinário Daus 1Kg",
       "comum": 10.9,
@@ -4221,7 +4229,7 @@
       "regra": ""
     },
     {
-      "id": 528,
+      "id": 529,
       "ean": "7894904271511",
       "nome": "Margarina Delícia com Creme de Leite com Sal 1kg",
       "comum": 15.99,
@@ -4229,7 +4237,7 @@
       "regra": ""
     },
     {
-      "id": 529,
+      "id": 530,
       "ean": "7894904271528",
       "nome": "Margarina Delícia com Creme de Leite com Sal 500g",
       "comum": 9.69,
@@ -4237,7 +4245,7 @@
       "regra": ""
     },
     {
-      "id": 530,
+      "id": 531,
       "ean": "7894904271535",
       "nome": "Margarina Delícia com Creme de Leite com Sal 250g",
       "comum": 5.29,
@@ -4245,7 +4253,7 @@
       "regra": ""
     },
     {
-      "id": 531,
+      "id": 532,
       "ean": "7894904271566",
       "nome": "Margarina Delícia com Creme de Leite sem Sal 500g",
       "comum": 9.69,
@@ -4253,7 +4261,7 @@
       "regra": ""
     },
     {
-      "id": 532,
+      "id": 533,
       "ean": "7894904281015",
       "nome": "Margarina com Sal e Creme de Leite Tablete Culinário Delícia 400g",
       "comum": 9.59,
@@ -4261,7 +4269,7 @@
       "regra": ""
     },
     {
-      "id": 533,
+      "id": 534,
       "ean": "7896311768332",
       "nome": "Barra de Proteína Leite Ninho Com Creme De Avelã Integralmedica 45g",
       "comum": 9.9,
@@ -4269,7 +4277,7 @@
       "regra": ""
     },
     {
-      "id": 534,
+      "id": 535,
       "ean": "7898932702498",
       "nome": "Manteiga com Sal Tourinho 500g",
       "comum": 24.99,
@@ -4277,7 +4285,7 @@
       "regra": ""
     },
     {
-      "id": 535,
+      "id": 536,
       "ean": "7896030521621",
       "nome": "Creme de Queijo Minas Frescal Light Tirolez 150g",
       "comum": 6.19,
@@ -4285,19 +4293,11 @@
       "regra": ""
     },
     {
-      "id": 536,
+      "id": 537,
       "ean": "7898967660756",
       "nome": "Sorvete Creme de Maracujá Bacio di Latte 490ml",
       "comum": 54.99,
       "cartao": 54.99,
-      "regra": ""
-    },
-    {
-      "id": 537,
-      "ean": "7896625211944",
-      "nome": "Iogurte Grego Torta de Limão Vigor 90g",
-      "comum": 4.39,
-      "cartao": 4.39,
       "regra": ""
     },
     {
@@ -4462,6 +4462,14 @@
     },
     {
       "id": 558,
+      "ean": "7896114100902",
+      "nome": "Queijo Mussarela Fatiado Ipanema 400g",
+      "comum": 23.49,
+      "cartao": 23.49,
+      "regra": ""
+    },
+    {
+      "id": 559,
       "ean": "7890000250108",
       "nome": "Queijo Mussarela Peça Apolo 4kg",
       "comum": 147.96,
@@ -4469,7 +4477,7 @@
       "regra": ""
     },
     {
-      "id": 559,
+      "id": 560,
       "ean": "7890000035477",
       "nome": "Queijo Mussarela Peça Apolo 2kg",
       "comum": 83.98,
@@ -4477,7 +4485,7 @@
       "regra": ""
     },
     {
-      "id": 560,
+      "id": 561,
       "ean": "7890000120500",
       "nome": "Queijo Mussarela Peça Lactovale 4kg",
       "comum": 147.96,
@@ -4485,7 +4493,7 @@
       "regra": ""
     },
     {
-      "id": 561,
+      "id": 562,
       "ean": "7890000051934",
       "nome": "Queijo Mussarela Apolo Fatiado 200g",
       "comum": 8.5,
@@ -4493,7 +4501,7 @@
       "regra": ""
     },
     {
-      "id": 562,
+      "id": 563,
       "ean": "7890000052085",
       "nome": "Queijo Mussarela Litoral Fatiado 200g",
       "comum": 8.04,
@@ -4501,7 +4509,7 @@
       "regra": ""
     },
     {
-      "id": 563,
+      "id": 564,
       "ean": "7890001220308",
       "nome": "Queijo Mussarela Lactovale Fatiado 200g",
       "comum": 8.5,
@@ -4509,7 +4517,7 @@
       "regra": ""
     },
     {
-      "id": 564,
+      "id": 565,
       "ean": "7890000052108",
       "nome": "Queijo Mussarela Ipanema Fatiado 200g",
       "comum": 10.78,
@@ -4517,7 +4525,7 @@
       "regra": ""
     },
     {
-      "id": 565,
+      "id": 566,
       "ean": "7890000051989",
       "nome": "Queijo Mussarela Tirolez Fatiado 200g",
       "comum": 11.0,
@@ -4525,7 +4533,7 @@
       "regra": ""
     },
     {
-      "id": 566,
+      "id": 567,
       "ean": "7891000288702",
       "nome": "Queijo Mussarela Três Marias Peça 4,2kg",
       "comum": 176.36,
@@ -4533,7 +4541,7 @@
       "regra": ""
     },
     {
-      "id": 567,
+      "id": 568,
       "ean": "7891000190975",
       "nome": "Queijo Mussarela Litoral Peça 4,2kg | Tenda",
       "comum": 146.96,
@@ -4541,7 +4549,7 @@
       "regra": ""
     },
     {
-      "id": 568,
+      "id": 569,
       "ean": "7890000051996",
       "nome": "Queijo Mussarela Três Marias Fatiado 200g",
       "comum": 9.24,
@@ -4549,7 +4557,7 @@
       "regra": ""
     },
     {
-      "id": 569,
+      "id": 570,
       "ean": "7891515591939",
       "nome": "Queijo Mussarela Fatiado Soltíssimo Sadia 150g",
       "comum": 12.99,
@@ -4557,7 +4565,7 @@
       "regra": ""
     },
     {
-      "id": 570,
+      "id": 571,
       "ean": "7891097108402",
       "nome": "Mussarela Zero Lactose Presidente - 260g",
       "comum": 20.99,
@@ -4565,7 +4573,7 @@
       "regra": ""
     },
     {
-      "id": 571,
+      "id": 572,
       "ean": "7893000631939",
       "nome": "Pizza Mussarela Sadia 440g",
       "comum": 21.9,
@@ -4573,7 +4581,7 @@
       "regra": ""
     },
     {
-      "id": 572,
+      "id": 573,
       "ean": "7894904326068",
       "nome": "Pizza de mussarela Seara - 440g",
       "comum": 18.89,
@@ -4581,7 +4589,7 @@
       "regra": ""
     },
     {
-      "id": 573,
+      "id": 574,
       "ean": "7896030521751",
       "nome": "Queijo Mussarela Tirolez Fatiado - 1kg",
       "comum": 56.99,
@@ -4589,7 +4597,7 @@
       "regra": ""
     },
     {
-      "id": 574,
+      "id": 575,
       "ean": "7898080642134",
       "nome": "Queijo Mussarela Fatiado Italac 150g",
       "comum": 9.99,
@@ -4597,7 +4605,7 @@
       "regra": ""
     },
     {
-      "id": 575,
+      "id": 576,
       "ean": "7890000058193",
       "nome": "Queijo Mussarela Monte Castelo 0.5 Kg",
       "comum": 19.0,
@@ -4605,19 +4613,11 @@
       "regra": ""
     },
     {
-      "id": 576,
+      "id": 577,
       "ean": "7898215150688",
       "nome": "Queijo Mussarela Fatiado Piracanjuba 500g",
       "comum": 27.9,
       "cartao": 27.9,
-      "regra": ""
-    },
-    {
-      "id": 577,
-      "ean": "7896114100902",
-      "nome": "Queijo Mussarela Fatiado Ipanema 400g",
-      "comum": 21.49,
-      "cartao": 21.49,
       "regra": ""
     },
     {
@@ -4782,6 +4782,14 @@
     },
     {
       "id": 598,
+      "ean": "7898460935146",
+      "nome": "Requeijão Cremoso Select 410g",
+      "comum": 11.99,
+      "cartao": 11.99,
+      "regra": ""
+    },
+    {
+      "id": 599,
       "ean": "8670001059295",
       "nome": "Requeijão Catupiry 410g",
       "comum": 25.99,
@@ -4789,7 +4797,7 @@
       "regra": ""
     },
     {
-      "id": 599,
+      "id": 600,
       "ean": "8670009669915",
       "nome": "Requeijão Cremoso Vigor 200g",
       "comum": 9.19,
@@ -4797,7 +4805,7 @@
       "regra": ""
     },
     {
-      "id": 600,
+      "id": 601,
       "ean": "8670009502151",
       "nome": "Requeijão Cremoso Select 200g",
       "comum": 5.79,
@@ -4805,7 +4813,7 @@
       "regra": ""
     },
     {
-      "id": 601,
+      "id": 602,
       "ean": "7898039680767",
       "nome": "Requeijão Cheddar Scala 1,5Kg",
       "comum": 65.99,
@@ -4813,7 +4821,7 @@
       "regra": ""
     },
     {
-      "id": 602,
+      "id": 603,
       "ean": "7891999010155",
       "nome": "Requeijão Culinário Vigor - 1,5kg",
       "comum": 51.9,
@@ -4821,7 +4829,7 @@
       "regra": ""
     },
     {
-      "id": 603,
+      "id": 604,
       "ean": "7898039680774",
       "nome": "Requeijão Cremoso Scala 1,5kg",
       "comum": 59.99,
@@ -4829,7 +4837,7 @@
       "regra": ""
     },
     {
-      "id": 604,
+      "id": 605,
       "ean": "8670002215973",
       "nome": "Requeijão Catupiry Bisnaga 250g",
       "comum": 17.99,
@@ -4837,7 +4845,7 @@
       "regra": ""
     },
     {
-      "id": 605,
+      "id": 606,
       "ean": "7896030518454",
       "nome": "Requeijão Bisnaga Tirolez 400g",
       "comum": 21.99,
@@ -4845,7 +4853,7 @@
       "regra": ""
     },
     {
-      "id": 606,
+      "id": 607,
       "ean": "8670009880471",
       "nome": "Requeijão Cremoso Tirolez 200g",
       "comum": 8.99,
@@ -4853,7 +4861,7 @@
       "regra": ""
     },
     {
-      "id": 607,
+      "id": 608,
       "ean": "7891025699880",
       "nome": "Requeijão Cremoso Danone Regular 200g",
       "comum": 8.49,
@@ -4861,7 +4869,7 @@
       "regra": ""
     },
     {
-      "id": 608,
+      "id": 609,
       "ean": "7898497686387",
       "nome": "Requeijão Cremoso Cheddar Select 1,2Kg",
       "comum": 14.99,
@@ -4869,19 +4877,11 @@
       "regra": ""
     },
     {
-      "id": 609,
+      "id": 610,
       "ean": "7896353301535",
       "nome": "Requeijão 4 Queijos Catupiry 1,010KG",
       "comum": 59.99,
       "cartao": 59.99,
-      "regra": ""
-    },
-    {
-      "id": 610,
-      "ean": "7898460935146",
-      "nome": "Requeijão Cremoso Select 410g",
-      "comum": 10.89,
-      "cartao": 10.89,
       "regra": ""
     },
     {
@@ -5070,6 +5070,30 @@
     },
     {
       "id": 634,
+      "ean": "7896066804361",
+      "nome": "Manteiga com Sal Teixeira 500g",
+      "comum": 28.99,
+      "cartao": 28.99,
+      "regra": ""
+    },
+    {
+      "id": 635,
+      "ean": "7891097102578",
+      "nome": "Manteiga Extra com Sal Batavo 500g",
+      "comum": 29.89,
+      "cartao": 29.89,
+      "regra": ""
+    },
+    {
+      "id": 636,
+      "ean": "7896030519642",
+      "nome": "Manteiga com Sal Tirolez 500g",
+      "comum": 29.59,
+      "cartao": 29.59,
+      "regra": ""
+    },
+    {
+      "id": 637,
       "ean": "7898460935504",
       "nome": "Manteiga Sem Sal Pote Select 200g",
       "comum": 9.99,
@@ -5077,7 +5101,7 @@
       "regra": ""
     },
     {
-      "id": 635,
+      "id": 638,
       "ean": "7896331100327",
       "nome": "Manteiga com Sal Aviação 500g",
       "comum": 32.99,
@@ -5085,15 +5109,7 @@
       "regra": ""
     },
     {
-      "id": 636,
-      "ean": "7896066804361",
-      "nome": "Manteiga com Sal Teixeira 500g",
-      "comum": 33.79,
-      "cartao": 33.79,
-      "regra": ""
-    },
-    {
-      "id": 637,
+      "id": 639,
       "ean": "8670009946955",
       "nome": "Manteiga com Sal Tourinhos 200g",
       "comum": 10.99,
@@ -5101,7 +5117,7 @@
       "regra": ""
     },
     {
-      "id": 638,
+      "id": 640,
       "ean": "7898460935535",
       "nome": "Manteiga com Sal Pote Select 500g",
       "comum": 25.99,
@@ -5109,7 +5125,7 @@
       "regra": ""
     },
     {
-      "id": 639,
+      "id": 641,
       "ean": "7898460935542",
       "nome": "Manteiga com Sal Pote Select 200g",
       "comum": 9.99,
@@ -5117,7 +5133,7 @@
       "regra": ""
     },
     {
-      "id": 640,
+      "id": 642,
       "ean": "7898215151319",
       "nome": "Manteiga com Sal Piracanjuba 500g",
       "comum": 21.19,
@@ -5125,25 +5141,9 @@
       "regra": ""
     },
     {
-      "id": 641,
-      "ean": "7891097102578",
-      "nome": "Manteiga Extra com Sal Batavo 500g",
-      "comum": 31.99,
-      "cartao": 31.99,
-      "regra": ""
-    },
-    {
-      "id": 642,
+      "id": 643,
       "ean": "7891025123101",
       "nome": "Manteiga Extra com Sal Danone 200g",
-      "comum": 12.99,
-      "cartao": 12.99,
-      "regra": ""
-    },
-    {
-      "id": 643,
-      "ean": "3228022910023",
-      "nome": "Manteiga Extra sem Sal Président 200g",
       "comum": 12.99,
       "cartao": 12.99,
       "regra": ""
@@ -5222,6 +5222,14 @@
     },
     {
       "id": 653,
+      "ean": "7891000244265",
+      "nome": "Iogurte Sabor Morango Nestlé 170g",
+      "comum": 2.69,
+      "cartao": 2.69,
+      "regra": ""
+    },
+    {
+      "id": 654,
       "ean": "7896625212514",
       "nome": "Iogurte Vigor com Pistache - 170g",
       "comum": 3.99,
@@ -5229,15 +5237,15 @@
       "regra": ""
     },
     {
-      "id": 654,
+      "id": 655,
       "ean": "7896112320296",
       "nome": "Iogurte Sabor Morango Yuc Mix 1L",
-      "comum": 7.09,
-      "cartao": 7.09,
+      "comum": 6.49,
+      "cartao": 6.49,
       "regra": ""
     },
     {
-      "id": 655,
+      "id": 656,
       "ean": "7891000072974",
       "nome": "Iogurte Nestlé Natural Mel 170g",
       "comum": 4.09,
@@ -5245,7 +5253,7 @@
       "regra": ""
     },
     {
-      "id": 656,
+      "id": 657,
       "ean": "7891000261026",
       "nome": "Nestlé Ninho® Iogurte Polpa de Morango, Salada de Frutas,  Maçã e Banana 540G com 6 unidades",
       "comum": 9.69,
@@ -5253,7 +5261,7 @@
       "regra": ""
     },
     {
-      "id": 657,
+      "id": 658,
       "ean": "7896112320289",
       "nome": "Iogurte Sabor Morango Yuc Mix 850g",
       "comum": 8.19,
@@ -5261,19 +5269,11 @@
       "regra": ""
     },
     {
-      "id": 658,
+      "id": 659,
       "ean": "7891000252819",
       "nome": "Iogurte Chamyto Morango 100g",
       "comum": 3.79,
       "cartao": 3.79,
-      "regra": ""
-    },
-    {
-      "id": 659,
-      "ean": "7891000244265",
-      "nome": "Iogurte Sabor Morango Nestlé 170g",
-      "comum": 3.29,
-      "cartao": 3.29,
       "regra": ""
     },
     {
@@ -5320,8 +5320,8 @@
       "id": 665,
       "ean": "7896112320319",
       "nome": "Iogurte Salada de Frutas Yuc Mix 1L",
-      "comum": 7.09,
-      "cartao": 7.09,
+      "comum": 6.49,
+      "cartao": 6.49,
       "regra": ""
     },
     {
@@ -5344,8 +5344,8 @@
       "id": 668,
       "ean": "7896112320210",
       "nome": "Iogurte Sabor Tutti Frutti Yuc Mix 1L",
-      "comum": 7.09,
-      "cartao": 7.09,
+      "comum": 6.49,
+      "cartao": 6.49,
       "regra": ""
     },
     {
@@ -5384,20 +5384,44 @@
       "id": 673,
       "ean": "7897972006993",
       "nome": "Pão Sovado Kim 500g",
-      "comum": 12.69,
-      "cartao": 12.69,
+      "comum": 12.99,
+      "cartao": 12.99,
       "regra": ""
     },
     {
       "id": 674,
       "ean": "7891203010506",
       "nome": "Pão Sovado Panco 500g",
-      "comum": 14.99,
-      "cartao": 14.99,
+      "comum": 13.99,
+      "cartao": 13.99,
       "regra": ""
     },
     {
       "id": 675,
+      "ean": "7898460933067",
+      "nome": "Pão de Coco Select 400g",
+      "comum": 9.99,
+      "cartao": 9.99,
+      "regra": ""
+    },
+    {
+      "id": 676,
+      "ean": "7891203010568",
+      "nome": "Pão Egg Sponge Panco 250g",
+      "comum": 13.99,
+      "cartao": 13.99,
+      "regra": ""
+    },
+    {
+      "id": 677,
+      "ean": "7897972000014",
+      "nome": "Pão de Hambúrguer Kim 200g",
+      "comum": 4.99,
+      "cartao": 4.99,
+      "regra": ""
+    },
+    {
+      "id": 678,
       "ean": "8670009816142",
       "nome": "Pão de Queijo Lanche Massa Leve 1kg",
       "comum": 19.9,
@@ -5405,15 +5429,7 @@
       "regra": ""
     },
     {
-      "id": 676,
-      "ean": "7898460933067",
-      "nome": "Pão de Coco Select 400g",
-      "comum": 10.99,
-      "cartao": 10.99,
-      "regra": ""
-    },
-    {
-      "id": 677,
+      "id": 679,
       "ean": "7896228101307",
       "nome": "Pão de Queijo Tradicional Massa Leve 400g",
       "comum": 9.39,
@@ -5421,7 +5437,7 @@
       "regra": ""
     },
     {
-      "id": 678,
+      "id": 680,
       "ean": "7896228101796",
       "nome": "Pão de Queijo Coquetel Massa Leve 1kg",
       "comum": 19.9,
@@ -5429,7 +5445,7 @@
       "regra": ""
     },
     {
-      "id": 679,
+      "id": 681,
       "ean": "7896074604380",
       "nome": "Pão de Queijo Tradicional Forno de Minas 1kg",
       "comum": 34.9,
@@ -5437,7 +5453,7 @@
       "regra": ""
     },
     {
-      "id": 680,
+      "id": 682,
       "ean": "7898901814757",
       "nome": "Pão de Queijo Congelado Top 1kg",
       "comum": 13.89,
@@ -5445,7 +5461,7 @@
       "regra": ""
     },
     {
-      "id": 681,
+      "id": 683,
       "ean": "7897972001165",
       "nome": "Pão Integral Kim 400g",
       "comum": 7.99,
@@ -5453,7 +5469,7 @@
       "regra": ""
     },
     {
-      "id": 682,
+      "id": 684,
       "ean": "8670001847809",
       "nome": "Pão de Hot Dog Kim 500g",
       "comum": 9.9,
@@ -5461,7 +5477,7 @@
       "regra": ""
     },
     {
-      "id": 683,
+      "id": 685,
       "ean": "7896111423813",
       "nome": "Pão de Mel Ninfa 500g",
       "comum": 8.99,
@@ -5469,7 +5485,7 @@
       "regra": ""
     },
     {
-      "id": 684,
+      "id": 686,
       "ean": "7896002360326",
       "nome": "Pão de Forma Pullman  480g",
       "comum": 7.85,
@@ -5477,27 +5493,11 @@
       "regra": ""
     },
     {
-      "id": 685,
+      "id": 687,
       "ean": "7891203010056",
       "nome": "Pão de Forma Panco 500g",
       "comum": 7.99,
       "cartao": 7.99,
-      "regra": ""
-    },
-    {
-      "id": 686,
-      "ean": "7891203010568",
-      "nome": "Pão Egg Sponge Panco 250g",
-      "comum": 12.69,
-      "cartao": 12.69,
-      "regra": ""
-    },
-    {
-      "id": 687,
-      "ean": "7897972000014",
-      "nome": "Pão de Hambúrguer Kim 200g",
-      "comum": 4.79,
-      "cartao": 4.79,
       "regra": ""
     },
     {
@@ -5534,6 +5534,30 @@
     },
     {
       "id": 692,
+      "ean": "7896419701637",
+      "nome": "Frango a Passarinho Congelado Lar 1Kg",
+      "comum": 10.99,
+      "cartao": 10.99,
+      "regra": ""
+    },
+    {
+      "id": 693,
+      "ean": "7893000005945",
+      "nome": "Filé de Peito de Frango Congelado Sadia Zip 1kg",
+      "comum": 17.99,
+      "cartao": 17.99,
+      "regra": ""
+    },
+    {
+      "id": 694,
+      "ean": "7894904256594",
+      "nome": "Sobrecoxa de Frango Congelada Temperada ao Chimichurri sem Osso Gourmet Seara 800g",
+      "comum": 16.9,
+      "cartao": 16.9,
+      "regra": ""
+    },
+    {
+      "id": 695,
       "ean": "7890000271066",
       "nome": "Frango Inteiro Congelado 3kg",
       "comum": 29.97,
@@ -5541,15 +5565,7 @@
       "regra": ""
     },
     {
-      "id": 693,
-      "ean": "7896419701637",
-      "nome": "Frango a Passarinho Congelado Lar 1Kg",
-      "comum": 11.9,
-      "cartao": 11.9,
-      "regra": ""
-    },
-    {
-      "id": 694,
+      "id": 696,
       "ean": "7896419728931",
       "nome": "Frango a Passarinho Temperado Lar 700g",
       "comum": 8.9,
@@ -5557,7 +5573,7 @@
       "regra": ""
     },
     {
-      "id": 695,
+      "id": 697,
       "ean": "7893000488526",
       "nome": "Frango à Passarinho Congelado Sadia Zip 1kg",
       "comum": 13.9,
@@ -5565,7 +5581,7 @@
       "regra": ""
     },
     {
-      "id": 696,
+      "id": 698,
       "ean": "7891164016371",
       "nome": "Frango à Passarinho Congelado Aurora 1kg",
       "comum": 14.9,
@@ -5573,7 +5589,7 @@
       "regra": ""
     },
     {
-      "id": 697,
+      "id": 699,
       "ean": "7891164016388",
       "nome": "Frango à Passarinho Congelado Aurora IQF 3kg",
       "comum": 38.9,
@@ -5581,7 +5597,7 @@
       "regra": ""
     },
     {
-      "id": 698,
+      "id": 700,
       "ean": "7891515521905",
       "nome": "Frango Desfiado Temperado Cozido Sadia 400G",
       "comum": 19.9,
@@ -5589,7 +5605,7 @@
       "regra": ""
     },
     {
-      "id": 699,
+      "id": 701,
       "ean": "7890000051538",
       "nome": "Frango inteiro caipira Nhô Bento Seara 2,2kg",
       "comum": 37.38,
@@ -5597,7 +5613,7 @@
       "regra": ""
     },
     {
-      "id": 700,
+      "id": 702,
       "ean": "7894904769889",
       "nome": "Petisco de Frango Congelado Temperado Frango de Padaria Seara 1kg",
       "comum": 14.9,
@@ -5605,7 +5621,7 @@
       "regra": ""
     },
     {
-      "id": 701,
+      "id": 703,
       "ean": "7896419716280",
       "nome": "Filé de Peito de Frango Congelado Lar 1Kg",
       "comum": 19.9,
@@ -5613,7 +5629,7 @@
       "regra": ""
     },
     {
-      "id": 702,
+      "id": 704,
       "ean": "7891164018214",
       "nome": "Filé de Peito de Frango Congelado Aurora 1kg",
       "comum": 20.9,
@@ -5621,7 +5637,7 @@
       "regra": ""
     },
     {
-      "id": 703,
+      "id": 705,
       "ean": "7890000271752",
       "nome": "Peito de Frango com Osso Congelado 1,5kg",
       "comum": 17.98,
@@ -5629,15 +5645,7 @@
       "regra": ""
     },
     {
-      "id": 704,
-      "ean": "7893000005945",
-      "nome": "Filé de Peito de Frango Congelado Sadia Zip 1kg",
-      "comum": 19.9,
-      "cartao": 19.9,
-      "regra": ""
-    },
-    {
-      "id": 705,
+      "id": 706,
       "ean": "7891527044935",
       "nome": "Filé de Peito de Frango Desfiado Temperado e Cozido Copacol 400g",
       "comum": 17.9,
@@ -5645,7 +5653,7 @@
       "regra": ""
     },
     {
-      "id": 706,
+      "id": 707,
       "ean": "7890000271998",
       "nome": "Asa de Frango Congelada 1kg",
       "comum": 16.15,
@@ -5653,7 +5661,7 @@
       "regra": ""
     },
     {
-      "id": 707,
+      "id": 708,
       "ean": "7891515474133",
       "nome": "Steak frango recheado Perdigão 100g",
       "comum": 4.8,
@@ -5661,19 +5669,11 @@
       "regra": ""
     },
     {
-      "id": 708,
+      "id": 709,
       "ean": "7893000488793",
       "nome": "Coxa e Sobrecoxa de Frango à Passarinho Congelada Sadia Zip 1kg",
       "comum": 16.99,
       "cartao": 16.99,
-      "regra": ""
-    },
-    {
-      "id": 709,
-      "ean": "7894904256594",
-      "nome": "Sobrecoxa de Frango Congelada Temperada ao Chimichurri sem Osso Gourmet Seara 800g",
-      "comum": 17.5,
-      "cartao": 17.5,
       "regra": ""
     },
     {
@@ -5800,8 +5800,8 @@
       "id": 725,
       "ean": "7892644000002",
       "nome": "Contrafilé Bovino Resfriado Peça 4kg",
-      "comum": 239.96,
-      "cartao": 239.96,
+      "comum": 219.96,
+      "cartao": 219.96,
       "regra": ""
     },
     {
@@ -5816,8 +5816,8 @@
       "id": 727,
       "ean": "7890000015431",
       "nome": "Contrafilé Bovino em Bifes Resfriado Bandeja 400g",
-      "comum": 26.4,
-      "cartao": 26.4,
+      "comum": 24.0,
+      "cartao": 24.0,
       "regra": ""
     },
     {
@@ -5832,8 +5832,8 @@
       "id": 729,
       "ean": "7890000020183",
       "nome": "Costela Bovina Minga Congelada Bandeja 1kg",
-      "comum": 29.28,
-      "cartao": 29.28,
+      "comum": 26.25,
+      "cartao": 26.25,
       "regra": ""
     },
     {
@@ -6334,6 +6334,14 @@
     },
     {
       "id": 792,
+      "ean": "7891143021419",
+      "nome": "Molho Sabor Cheddar Polenghi 100g",
+      "comum": 8.29,
+      "cartao": 8.29,
+      "regra": ""
+    },
+    {
+      "id": 793,
       "ean": "7891515623531",
       "nome": "Empanado de Frango Nuggets Sadia 1,5kg",
       "comum": 49.9,
@@ -6341,7 +6349,7 @@
       "regra": ""
     },
     {
-      "id": 793,
+      "id": 794,
       "ean": "7893000949355",
       "nome": "Empanado de Frango Tradicional Nuggets Sadia 300g",
       "comum": 10.9,
@@ -6349,7 +6357,7 @@
       "regra": ""
     },
     {
-      "id": 794,
+      "id": 795,
       "ean": "7893000949430",
       "nome": "Empanado de Frango Queijo Sadia Nuggets Pacote 300g",
       "comum": 10.9,
@@ -6357,19 +6365,11 @@
       "regra": ""
     },
     {
-      "id": 795,
+      "id": 796,
       "ean": "7891515486846",
       "nome": "Empanado de Frango Tradicional Sadia Nuggets Pacote 700g Embalagem Econômica",
       "comum": 20.9,
       "cartao": 20.9,
-      "regra": ""
-    },
-    {
-      "id": 796,
-      "ean": "7891143021419",
-      "nome": "Molho Sabor Cheddar Polenghi 100g",
-      "comum": 8.49,
-      "cartao": 8.49,
       "regra": ""
     },
     {
@@ -6406,6 +6406,14 @@
     },
     {
       "id": 801,
+      "ean": "7898932198345",
+      "nome": "Massa para Lasanha Fresca Aricanduva 1kg",
+      "comum": 16.99,
+      "cartao": 16.99,
+      "regra": ""
+    },
+    {
+      "id": 802,
       "ean": "7893000073142",
       "nome": "Lasanha Bolonhesa Sadia 1Kg",
       "comum": 26.9,
@@ -6413,7 +6421,7 @@
       "regra": ""
     },
     {
-      "id": 802,
+      "id": 803,
       "ean": "7894904082704",
       "nome": "Lasanha bolonhesa Seara 600g",
       "comum": 16.9,
@@ -6421,7 +6429,7 @@
       "regra": ""
     },
     {
-      "id": 803,
+      "id": 804,
       "ean": "7894904798988",
       "nome": "Lasanha bolonhesa Seara 1kg",
       "comum": 25.69,
@@ -6429,7 +6437,7 @@
       "regra": ""
     },
     {
-      "id": 804,
+      "id": 805,
       "ean": "7891164026530",
       "nome": "Lasanha à Bolonhesa Aurora 600g",
       "comum": 14.5,
@@ -6437,7 +6445,7 @@
       "regra": ""
     },
     {
-      "id": 805,
+      "id": 806,
       "ean": "7891515475680",
       "nome": "Lasanha Sabor 4 Queijos Sadia 600g",
       "comum": 16.9,
@@ -6445,7 +6453,7 @@
       "regra": ""
     },
     {
-      "id": 806,
+      "id": 807,
       "ean": "7891515496357",
       "nome": "Lasanha a Bolonhesa Perdigão 600g",
       "comum": 15.9,
@@ -6453,7 +6461,7 @@
       "regra": ""
     },
     {
-      "id": 807,
+      "id": 808,
       "ean": "7891515475703",
       "nome": "Lasanha Bolonhesa Sadia 600g",
       "comum": 16.9,
@@ -6461,7 +6469,7 @@
       "regra": ""
     },
     {
-      "id": 808,
+      "id": 809,
       "ean": "7891164026547",
       "nome": "Lasanha 4 Queijos Aurora 600g",
       "comum": 14.5,
@@ -6469,7 +6477,7 @@
       "regra": ""
     },
     {
-      "id": 809,
+      "id": 810,
       "ean": "7891515475697",
       "nome": "Lasanha presunto e queijo ao sugo Sadia pacote 600g",
       "comum": 16.9,
@@ -6477,7 +6485,7 @@
       "regra": ""
     },
     {
-      "id": 810,
+      "id": 811,
       "ean": "7891515496234",
       "nome": "Lasanha Frango com Toque de Bacon Perdigão Pacote 600g",
       "comum": 15.89,
@@ -6485,7 +6493,7 @@
       "regra": ""
     },
     {
-      "id": 811,
+      "id": 812,
       "ean": "7894904605002",
       "nome": "Lasanha Congelada Seara Bolonhesa para Air Fryer - 300g",
       "comum": 10.9,
@@ -6493,7 +6501,7 @@
       "regra": ""
     },
     {
-      "id": 812,
+      "id": 813,
       "ean": "7894904082728",
       "nome": "Lasanha 4 queijos Seara 600g",
       "comum": 16.9,
@@ -6501,7 +6509,7 @@
       "regra": ""
     },
     {
-      "id": 813,
+      "id": 814,
       "ean": "7896024210340",
       "nome": "Lasanha de Sêmola Forno Camil - 500g",
       "comum": 7.89,
@@ -6509,19 +6517,11 @@
       "regra": ""
     },
     {
-      "id": 814,
+      "id": 815,
       "ean": "7896216101173",
       "nome": "Massa Lasanha Fácil Mezzani 1kg",
       "comum": 11.79,
       "cartao": 11.79,
-      "regra": ""
-    },
-    {
-      "id": 815,
-      "ean": "7898932198345",
-      "nome": "Massa para Lasanha Fresca Aricanduva 1kg",
-      "comum": 15.09,
-      "cartao": 15.09,
       "regra": ""
     },
     {
@@ -6686,6 +6686,14 @@
     },
     {
       "id": 836,
+      "ean": "7898921567336",
+      "nome": "Batata Palito Congelada Bem Brasil 1,05kg",
+      "comum": 15.89,
+      "cartao": 15.89,
+      "regra": ""
+    },
+    {
+      "id": 837,
       "ean": "8670009955186",
       "nome": "Batata Congelada McCain 2kg",
       "comum": 33.9,
@@ -6693,7 +6701,7 @@
       "regra": ""
     },
     {
-      "id": 837,
+      "id": 838,
       "ean": "8670009904153",
       "nome": "Batata Congelada Palito Mais Batata 2kg",
       "comum": 26.9,
@@ -6701,7 +6709,7 @@
       "regra": ""
     },
     {
-      "id": 838,
+      "id": 839,
       "ean": "7898921567497",
       "nome": "Batata Congelada Crinkle Bem Brasil 2Kg",
       "comum": 34.9,
@@ -6709,7 +6717,7 @@
       "regra": ""
     },
     {
-      "id": 839,
+      "id": 840,
       "ean": "7898921567404",
       "nome": "Batata Congelada Carinhas Bem Brasil 1,05kg",
       "comum": 15.9,
@@ -6717,7 +6725,7 @@
       "regra": ""
     },
     {
-      "id": 840,
+      "id": 841,
       "ean": "7898921567367",
       "nome": "Batata Congelada Corte Especial 9X18 Bem Brasil 1,05kg",
       "comum": 19.9,
@@ -6725,7 +6733,7 @@
       "regra": ""
     },
     {
-      "id": 841,
+      "id": 842,
       "ean": "7797906054451",
       "nome": "Batata Congelada Smile McCain 1,05kg",
       "comum": 26.59,
@@ -6733,7 +6741,7 @@
       "regra": ""
     },
     {
-      "id": 842,
+      "id": 843,
       "ean": "7896105801030",
       "nome": "Batata Pré-Frita Fina Congelada McCain 1,5kg",
       "comum": 29.9,
@@ -6741,7 +6749,7 @@
       "regra": ""
     },
     {
-      "id": 843,
+      "id": 844,
       "ean": "7896105801252",
       "nome": "Batata McCain Airfryer 1,2 kg corte mais fino",
       "comum": 29.9,
@@ -6749,7 +6757,7 @@
       "regra": ""
     },
     {
-      "id": 844,
+      "id": 845,
       "ean": "8670009771410",
       "nome": "Batata Congelada Select 2kg",
       "comum": 23.9,
@@ -6757,7 +6765,7 @@
       "regra": ""
     },
     {
-      "id": 845,
+      "id": 846,
       "ean": "7898733710180",
       "nome": "Batata Congelada Bem Brasil Noisette - 1,05kg",
       "comum": 15.9,
@@ -6765,19 +6773,11 @@
       "regra": ""
     },
     {
-      "id": 846,
+      "id": 847,
       "ean": "7898733710340",
       "nome": "Batata Congelada Bem Brasil para Airfryer 1,2kg",
       "comum": 24.9,
       "cartao": 24.9,
-      "regra": ""
-    },
-    {
-      "id": 847,
-      "ean": "7898921567336",
-      "nome": "Batata Palito Congelada Bem Brasil 1,05kg",
-      "comum": 17.9,
-      "cartao": 17.9,
       "regra": ""
     },
     {
@@ -6910,14 +6910,6 @@
     },
     {
       "id": 864,
-      "ean": "7896024761651",
-      "nome": "Biscoito Maisena Piraquê - 175g",
-      "comum": 4.19,
-      "cartao": 4.19,
-      "regra": ""
-    },
-    {
-      "id": 865,
       "ean": "7896022205188",
       "nome": "Biscoito de Coco Renata 360g",
       "comum": 4.29,
@@ -6925,7 +6917,7 @@
       "regra": ""
     },
     {
-      "id": 866,
+      "id": 865,
       "ean": "7896412852169",
       "nome": "Biscoito Maizena Orquídea 320g",
       "comum": 4.49,
@@ -6933,7 +6925,7 @@
       "regra": ""
     },
     {
-      "id": 867,
+      "id": 866,
       "ean": "17891000376772",
       "nome": "Biscoito Recheado Negresco 90g",
       "comum": 3.29,
@@ -6941,7 +6933,7 @@
       "regra": ""
     },
     {
-      "id": 868,
+      "id": 867,
       "ean": "7896003737417",
       "nome": "Biscoito Marilan Teens Bauny 80g",
       "comum": 4.39,
@@ -6949,7 +6941,7 @@
       "regra": ""
     },
     {
-      "id": 869,
+      "id": 868,
       "ean": "7896022207014",
       "nome": "Biscoito Cream Cracker Galo 360g",
       "comum": 4.39,
@@ -6957,7 +6949,7 @@
       "regra": ""
     },
     {
-      "id": 870,
+      "id": 869,
       "ean": "7896805100235",
       "nome": "Biscoito Coquinho Gameleira 400g",
       "comum": 3.79,
@@ -6965,7 +6957,7 @@
       "regra": ""
     },
     {
-      "id": 871,
+      "id": 870,
       "ean": "7891000365335",
       "nome": "Biscoito Passatempo Maizena 170g",
       "comum": 3.59,
@@ -6973,7 +6965,7 @@
       "regra": ""
     },
     {
-      "id": 872,
+      "id": 871,
       "ean": "7891000376959",
       "nome": "Biscoito Recheado BONO Morango 90g",
       "comum": 2.69,
@@ -6981,7 +6973,7 @@
       "regra": ""
     },
     {
-      "id": 873,
+      "id": 872,
       "ean": "7896003740202",
       "nome": "Biscoito Cream Cracker Marilan 300g",
       "comum": 5.99,
@@ -6989,7 +6981,7 @@
       "regra": ""
     },
     {
-      "id": 874,
+      "id": 873,
       "ean": "7896412852107",
       "nome": "Biscoito Água e Sal Orquídea 320g",
       "comum": 4.49,
@@ -6997,11 +6989,19 @@
       "regra": ""
     },
     {
-      "id": 875,
+      "id": 874,
       "ean": "7891962032450",
       "nome": "Biscoito de Maizena Bauducco 170g",
       "comum": 3.89,
       "cartao": 3.89,
+      "regra": ""
+    },
+    {
+      "id": 875,
+      "ean": "7891000397961",
+      "nome": "Biscoito Tostines Especiarias 150g",
+      "comum": 4.99,
+      "cartao": 4.99,
       "regra": ""
     },
     {
@@ -7144,8 +7144,8 @@
       "id": 893,
       "ean": "7896423470994",
       "nome": "Chocolate Twix Caramelo - 40g",
-      "comum": 4.47,
-      "cartao": 4.47,
+      "comum": 4.39,
+      "cartao": 4.39,
       "regra": ""
     },
     {
@@ -7270,6 +7270,14 @@
     },
     {
       "id": 909,
+      "ean": "7896306625923",
+      "nome": "Bombom Trento Momentos - 168g",
+      "comum": 12.99,
+      "cartao": 12.99,
+      "regra": ""
+    },
+    {
+      "id": 910,
       "ean": "7891330020119",
       "nome": "Bombom Duo Amor Carioca 200g",
       "comum": 9.99,
@@ -7277,19 +7285,11 @@
       "regra": ""
     },
     {
-      "id": 910,
+      "id": 911,
       "ean": "7891330016068",
       "nome": "Bombom Amor Carioca Neugebauer 200g",
       "comum": 9.99,
       "cartao": 9.99,
-      "regra": ""
-    },
-    {
-      "id": 911,
-      "ean": "7896306625923",
-      "nome": "Bombom Trento Momentos - 168g",
-      "comum": 13.79,
-      "cartao": 13.79,
       "regra": ""
     },
     {
@@ -7430,6 +7430,14 @@
     },
     {
       "id": 929,
+      "ean": "7896224836098",
+      "nome": "Achocolatado em Pó Instantâneo Chocolatto 3 Corações Pacote 700g",
+      "comum": 13.99,
+      "cartao": 13.99,
+      "regra": ""
+    },
+    {
+      "id": 930,
       "ean": "7892840819187",
       "nome": "Achocolatado em Pó Toddy 1,8Kg",
       "comum": 32.29,
@@ -7437,7 +7445,7 @@
       "regra": ""
     },
     {
-      "id": 930,
+      "id": 931,
       "ean": "7898080641847",
       "nome": "Achocolatado em Pó Italac 1kg",
       "comum": 13.29,
@@ -7445,7 +7453,7 @@
       "regra": ""
     },
     {
-      "id": 931,
+      "id": 932,
       "ean": "7892840819170",
       "nome": "Achocolatado em Pó Toddy 750g",
       "comum": 21.49,
@@ -7453,7 +7461,7 @@
       "regra": ""
     },
     {
-      "id": 932,
+      "id": 933,
       "ean": "7896045115365",
       "nome": "Achocolatado Pó 3 Corações Chocolatto Lata 350g",
       "comum": 8.29,
@@ -7461,7 +7469,7 @@
       "regra": ""
     },
     {
-      "id": 933,
+      "id": 934,
       "ean": "7891000441312",
       "nome": "Achocolatado Nescau Protein Lata 330g",
       "comum": 5.89,
@@ -7469,7 +7477,7 @@
       "regra": ""
     },
     {
-      "id": 934,
+      "id": 935,
       "ean": "7896001300156",
       "nome": "Achocolatado em Pó Ovomaltine 300g",
       "comum": 19.9,
@@ -7477,7 +7485,7 @@
       "regra": ""
     },
     {
-      "id": 935,
+      "id": 936,
       "ean": "7891000432679",
       "nome": "Achocolatado em pó NESCAU Profissional 2,01kg",
       "comum": 39.89,
@@ -7485,7 +7493,7 @@
       "regra": ""
     },
     {
-      "id": 936,
+      "id": 937,
       "ean": "7894321711171",
       "nome": "Achocolatado Em Pó Original Toddy Pote 200G",
       "comum": 7.49,
@@ -7493,7 +7501,7 @@
       "regra": ""
     },
     {
-      "id": 937,
+      "id": 938,
       "ean": "7894321220529",
       "nome": "Achocolatado Em Pó Original Toddy 700G + Econômica",
       "comum": 16.29,
@@ -7501,7 +7509,7 @@
       "regra": ""
     },
     {
-      "id": 938,
+      "id": 939,
       "ean": "7892840819507",
       "nome": "Achocolatado Pó Toddy 370g",
       "comum": 10.69,
@@ -7509,19 +7517,11 @@
       "regra": ""
     },
     {
-      "id": 939,
+      "id": 940,
       "ean": "7892840814137",
       "nome": "Achocolatado Em Pó Original Toddy 1,02Kg + Econômica",
       "comum": 21.99,
       "cartao": 21.99,
-      "regra": ""
-    },
-    {
-      "id": 940,
-      "ean": "7896224836098",
-      "nome": "Achocolatado em Pó Instantâneo Chocolatto 3 Corações Pacote 700g",
-      "comum": 14.9,
-      "cartao": 14.9,
       "regra": ""
     },
     {
@@ -7678,14 +7678,6 @@
     },
     {
       "id": 960,
-      "ean": "7898080642820",
-      "nome": "Cereal Infantil de Arroz Meu Papá Italac 180g",
-      "comum": 4.59,
-      "cartao": 4.59,
-      "regra": ""
-    },
-    {
-      "id": 961,
       "ean": "7896004004679",
       "nome": "Cereal Matinal Sucrilhos Kelloggs 510g",
       "comum": 19.89,
@@ -7693,7 +7685,7 @@
       "regra": ""
     },
     {
-      "id": 962,
+      "id": 961,
       "ean": "7891000073100",
       "nome": "Cereal Infantil Mucilon Arroz e Aveia - 600g",
       "comum": 19.39,
@@ -7701,7 +7693,7 @@
       "regra": ""
     },
     {
-      "id": 963,
+      "id": 962,
       "ean": "7896004007380",
       "nome": "Cereal Kelloggs Sucrilhos Chocolate 200g",
       "comum": 9.89,
@@ -7709,7 +7701,7 @@
       "regra": ""
     },
     {
-      "id": 964,
+      "id": 963,
       "ean": "7891000370377",
       "nome": "Cereal Matinal Nescau Nestlé Leve 770g Pague 620g",
       "comum": 22.9,
@@ -7717,11 +7709,19 @@
       "regra": ""
     },
     {
-      "id": 965,
+      "id": 964,
       "ean": "7891000086131",
       "nome": "Cereal Infantil Mucilon Multicereais 600g",
       "comum": 19.39,
       "cartao": 19.39,
+      "regra": ""
+    },
+    {
+      "id": 965,
+      "ean": "7897393606321",
+      "nome": "Cereal Alcafoods Fruit Rings 1kg - Deliciosos Anéis de Frutas para um Café da Manhã Nutritivo",
+      "comum": 22.89,
+      "cartao": 22.89,
       "regra": ""
     },
     {
@@ -8014,6 +8014,14 @@
     },
     {
       "id": 1002,
+      "ean": "7898279790394",
+      "nome": "Bala de Gelatina Fini Bananas 80g",
+      "comum": 6.49,
+      "cartao": 6.49,
+      "regra": ""
+    },
+    {
+      "id": 1003,
       "ean": "78938830",
       "nome": "Bala Halls Menta 28g",
       "comum": 1.69,
@@ -8021,7 +8029,7 @@
       "regra": ""
     },
     {
-      "id": 1003,
+      "id": 1004,
       "ean": "7896058591651",
       "nome": "Bala Cereja Dori 600g",
       "comum": 13.7,
@@ -8029,7 +8037,7 @@
       "regra": ""
     },
     {
-      "id": 1004,
+      "id": 1005,
       "ean": "78938847",
       "nome": "Bala Halls Morango 28g",
       "comum": 1.69,
@@ -8037,7 +8045,7 @@
       "regra": ""
     },
     {
-      "id": 1005,
+      "id": 1006,
       "ean": "7896202800455",
       "nome": "Bala Banana Oliveira 500g",
       "comum": 14.99,
@@ -8045,7 +8053,7 @@
       "regra": ""
     },
     {
-      "id": 1006,
+      "id": 1007,
       "ean": "7895144209265",
       "nome": "Bala Mint Stick Mentos 29,5g",
       "comum": 2.49,
@@ -8053,7 +8061,7 @@
       "regra": ""
     },
     {
-      "id": 1007,
+      "id": 1008,
       "ean": "7896058595291",
       "nome": "Bala Tubo Morango Dori 70g",
       "comum": 3.89,
@@ -8061,19 +8069,11 @@
       "regra": ""
     },
     {
-      "id": 1008,
+      "id": 1009,
       "ean": "7896665200212",
       "nome": "Bala de Banana Santa Fé 500g",
       "comum": 19.29,
       "cartao": 19.29,
-      "regra": ""
-    },
-    {
-      "id": 1009,
-      "ean": "7898279790394",
-      "nome": "Bala de Gelatina Fini Bananas 80g",
-      "comum": 7.49,
-      "cartao": 7.49,
       "regra": ""
     },
     {
@@ -8368,8 +8368,8 @@
       "id": 1046,
       "ean": "7894900010015",
       "nome": "Refrigerante Coca-Cola 350ml",
-      "comum": 3.99,
-      "cartao": 3.99,
+      "comum": 3.79,
+      "cartao": 3.79,
       "regra": ""
     },
     {
@@ -8494,6 +8494,22 @@
     },
     {
       "id": 1062,
+      "ean": "7891141038754",
+      "nome": "Suco Integral Maçã Aurora 1,5L",
+      "comum": 15.99,
+      "cartao": 15.99,
+      "regra": ""
+    },
+    {
+      "id": 1063,
+      "ean": "7898063767052",
+      "nome": "Suco Seleção Uva e Maçã  Maguary 1,35L",
+      "comum": 10.99,
+      "cartao": 10.99,
+      "regra": ""
+    },
+    {
+      "id": 1064,
       "ean": "7896000594686",
       "nome": "Suco de Caju Maguary 1L",
       "comum": 11.39,
@@ -8501,7 +8517,7 @@
       "regra": ""
     },
     {
-      "id": 1063,
+      "id": 1065,
       "ean": "7896005310366",
       "nome": "Suco 100% Manga e Maça Tial 1L",
       "comum": 11.49,
@@ -8509,7 +8525,7 @@
       "regra": ""
     },
     {
-      "id": 1064,
+      "id": 1066,
       "ean": "7896623100912",
       "nome": "Suco Tangerina Xandô 1,5L",
       "comum": 24.99,
@@ -8517,7 +8533,7 @@
       "regra": ""
     },
     {
-      "id": 1065,
+      "id": 1067,
       "ean": "7896623100721",
       "nome": "Suco Integral Laranja Xandô 3L",
       "comum": 38.99,
@@ -8525,15 +8541,7 @@
       "regra": ""
     },
     {
-      "id": 1066,
-      "ean": "7891141038754",
-      "nome": "Suco Integral Maçã Aurora 1,5L",
-      "comum": 19.99,
-      "cartao": 19.99,
-      "regra": ""
-    },
-    {
-      "id": 1067,
+      "id": 1068,
       "ean": "7891141039638",
       "nome": "Suco Integral Maçã Aurora 200ml",
       "comum": 5.69,
@@ -8541,7 +8549,7 @@
       "regra": ""
     },
     {
-      "id": 1068,
+      "id": 1069,
       "ean": "7891156020218",
       "nome": "Suco Maçã Yakult Caixa 200ml",
       "comum": 4.49,
@@ -8549,7 +8557,7 @@
       "regra": ""
     },
     {
-      "id": 1069,
+      "id": 1070,
       "ean": "7897195981664",
       "nome": "Suco de Laranja Refrigerado Life 3,5L",
       "comum": 32.99,
@@ -8557,7 +8565,7 @@
       "regra": ""
     },
     {
-      "id": 1070,
+      "id": 1071,
       "ean": "7891141019838",
       "nome": "Suco Integral de Uva Aurora 1,5L",
       "comum": 22.99,
@@ -8565,7 +8573,7 @@
       "regra": ""
     },
     {
-      "id": 1071,
+      "id": 1072,
       "ean": "7898497686066",
       "nome": "Suco Integral de Uva Select 1,5L",
       "comum": 18.99,
@@ -8573,7 +8581,7 @@
       "regra": ""
     },
     {
-      "id": 1072,
+      "id": 1073,
       "ean": "7896623100714",
       "nome": "Suco Integral Laranja Xandô 1,5L",
       "comum": 21.99,
@@ -8581,19 +8589,11 @@
       "regra": ""
     },
     {
-      "id": 1073,
+      "id": 1074,
       "ean": "7891141029318",
       "nome": "Suco Integral Uva Tinto Aurora 200ml",
       "comum": 5.49,
       "cartao": 5.49,
-      "regra": ""
-    },
-    {
-      "id": 1074,
-      "ean": "7898063767052",
-      "nome": "Suco Seleção Uva e Maçã  Maguary 1,35L",
-      "comum": 14.89,
-      "cartao": 14.89,
       "regra": ""
     },
     {
@@ -8654,6 +8654,14 @@
     },
     {
       "id": 1082,
+      "ean": "7898460933678",
+      "nome": "Água de Coco 1L",
+      "comum": 9.49,
+      "cartao": 9.49,
+      "regra": ""
+    },
+    {
+      "id": 1083,
       "ean": "751320388827",
       "nome": "Água de Coco Coco Quadrado Caixa 1l",
       "comum": 6.49,
@@ -8661,15 +8669,15 @@
       "regra": ""
     },
     {
-      "id": 1083,
-      "ean": "7898460933678",
-      "nome": "Água de Coco 1L",
-      "comum": 10.85,
-      "cartao": 10.85,
+      "id": 1084,
+      "ean": "7898460933661",
+      "nome": "Água de Coco Select 200ml",
+      "comum": 2.29,
+      "cartao": 2.29,
       "regra": ""
     },
     {
-      "id": 1084,
+      "id": 1085,
       "ean": "7896004400358",
       "nome": "Água de Coco Sococo 200ml",
       "comum": 3.99,
@@ -8677,7 +8685,7 @@
       "regra": ""
     },
     {
-      "id": 1085,
+      "id": 1086,
       "ean": "7896718701550",
       "nome": "Água Tônica Funada 1L",
       "comum": 4.49,
@@ -8685,7 +8693,7 @@
       "regra": ""
     },
     {
-      "id": 1086,
+      "id": 1087,
       "ean": "7896065870510",
       "nome": "Água Mineral com Gás Minalba 1,5L",
       "comum": 4.19,
@@ -8693,7 +8701,7 @@
       "regra": ""
     },
     {
-      "id": 1087,
+      "id": 1088,
       "ean": "7896065870497",
       "nome": "Água Mineral com Gás Minalba 510ml",
       "comum": 2.69,
@@ -8701,7 +8709,7 @@
       "regra": ""
     },
     {
-      "id": 1088,
+      "id": 1089,
       "ean": "7897395000455",
       "nome": "Água Tônica Petra Lata 350ml",
       "comum": 3.39,
@@ -8709,7 +8717,7 @@
       "regra": ""
     },
     {
-      "id": 1089,
+      "id": 1090,
       "ean": "7896065880106",
       "nome": "Água Mineral sem Gás 1,5L Minalba",
       "comum": 2.99,
@@ -8717,7 +8725,7 @@
       "regra": ""
     },
     {
-      "id": 1090,
+      "id": 1091,
       "ean": "7894900531008",
       "nome": "Água Mineral com Gás Crystal 500ml",
       "comum": 2.49,
@@ -8725,7 +8733,7 @@
       "regra": ""
     },
     {
-      "id": 1091,
+      "id": 1092,
       "ean": "751320333650",
       "nome": "Água de Coco Quadrado 200ml",
       "comum": 1.49,
@@ -8733,7 +8741,7 @@
       "regra": ""
     },
     {
-      "id": 1092,
+      "id": 1093,
       "ean": "7896065810592",
       "nome": "Água Mineral sem Gás Minalba 5L",
       "comum": 13.3,
@@ -8741,7 +8749,7 @@
       "regra": ""
     },
     {
-      "id": 1093,
+      "id": 1094,
       "ean": "7898628840411",
       "nome": "Água Mineral sem Gás Serra Negra 1,5L",
       "comum": 2.99,
@@ -8749,7 +8757,7 @@
       "regra": ""
     },
     {
-      "id": 1094,
+      "id": 1095,
       "ean": "7896065815016",
       "nome": "Água Mineral sem Gás Minalba 10L",
       "comum": 17.89,
@@ -8757,7 +8765,7 @@
       "regra": ""
     },
     {
-      "id": 1095,
+      "id": 1096,
       "ean": "7898628840404",
       "nome": "Água Mineral com Gás Serra Negra 510ml",
       "comum": 2.09,
@@ -8765,19 +8773,11 @@
       "regra": ""
     },
     {
-      "id": 1096,
+      "id": 1097,
       "ean": "7894900530001",
       "nome": "Água Mineral sem Gás Crystal 500ml",
       "comum": 2.09,
       "cartao": 2.09,
-      "regra": ""
-    },
-    {
-      "id": 1097,
-      "ean": "7898460933661",
-      "nome": "Água de Coco Select 200ml",
-      "comum": 2.69,
-      "cartao": 2.69,
       "regra": ""
     },
     {
@@ -8854,14 +8854,6 @@
     },
     {
       "id": 1107,
-      "ean": "7898628840602",
-      "nome": "Água Mineral sem Gás Serra Negra Hidrattas 5L",
-      "comum": 9.99,
-      "cartao": 9.99,
-      "regra": ""
-    },
-    {
-      "id": 1108,
       "ean": "7894900530032",
       "nome": "Água Mineral Natural sem Gás Crystal Garrafa 1,5l",
       "comum": 4.19,
@@ -8869,7 +8861,7 @@
       "regra": ""
     },
     {
-      "id": 1109,
+      "id": 1108,
       "ean": "7896062800022",
       "nome": "Água Mineral Natural sem Gás Petrópolis Garrafa 510ml",
       "comum": 1.59,
@@ -8877,11 +8869,19 @@
       "regra": ""
     },
     {
-      "id": 1110,
+      "id": 1109,
       "ean": "3700123302360",
       "nome": "Água Mineral sem Gás Pureza Vital Nestlé 510ml",
       "comum": 2.09,
       "cartao": 2.09,
+      "regra": ""
+    },
+    {
+      "id": 1110,
+      "ean": "7894900523508",
+      "nome": "Água Saborizada com Gás Crystal Maracujá 510 ml",
+      "comum": 4.99,
+      "cartao": 4.99,
       "regra": ""
     },
     {
@@ -9534,6 +9534,22 @@
     },
     {
       "id": 1192,
+      "ean": "7896336802264",
+      "nome": "Vodka Ice Lemon Syn 300ml",
+      "comum": 3.49,
+      "cartao": 3.49,
+      "regra": ""
+    },
+    {
+      "id": 1193,
+      "ean": "7896547500287",
+      "nome": "Coquetel Melancia Corote 500ml",
+      "comum": 3.69,
+      "cartao": 3.69,
+      "regra": ""
+    },
+    {
+      "id": 1194,
       "ean": "7891050000903",
       "nome": "Vodka Orloff 1L",
       "comum": 35.5,
@@ -9541,7 +9557,7 @@
       "regra": ""
     },
     {
-      "id": 1193,
+      "id": 1195,
       "ean": "7896010004502",
       "nome": "Vodka Skyy 750ml",
       "comum": 36.5,
@@ -9549,7 +9565,7 @@
       "regra": ""
     },
     {
-      "id": 1194,
+      "id": 1196,
       "ean": "7896092502453",
       "nome": "Vodka Askov 900ml",
       "comum": 16.99,
@@ -9557,7 +9573,7 @@
       "regra": ""
     },
     {
-      "id": 1195,
+      "id": 1197,
       "ean": "7896273100263",
       "nome": "Vodka Balalaika 1L",
       "comum": 20.59,
@@ -9565,7 +9581,7 @@
       "regra": ""
     },
     {
-      "id": 1196,
+      "id": 1198,
       "ean": "5010103937009",
       "nome": "Vodka Ciroc 750ml",
       "comum": 229.9,
@@ -9573,7 +9589,7 @@
       "regra": ""
     },
     {
-      "id": 1197,
+      "id": 1199,
       "ean": "7896273100874",
       "nome": "Vodka Moscowita 900ml",
       "comum": 14.99,
@@ -9581,7 +9597,7 @@
       "regra": ""
     },
     {
-      "id": 1198,
+      "id": 1200,
       "ean": "7893218002576",
       "nome": "Vodka Smirnoff 600ml",
       "comum": 35.5,
@@ -9589,7 +9605,7 @@
       "regra": ""
     },
     {
-      "id": 1199,
+      "id": 1201,
       "ean": "7893218000992",
       "nome": "Vodka Smirnoff 998ml",
       "comum": 45.9,
@@ -9597,15 +9613,7 @@
       "regra": ""
     },
     {
-      "id": 1200,
-      "ean": "7896336802264",
-      "nome": "Vodka Ice Lemon Syn 300ml",
-      "comum": 3.89,
-      "cartao": 3.89,
-      "regra": ""
-    },
-    {
-      "id": 1201,
+      "id": 1202,
       "ean": "7312040350117",
       "nome": "Vodka Absolut Vanília 750ml",
       "comum": 69.89,
@@ -9613,7 +9621,7 @@
       "regra": ""
     },
     {
-      "id": 1202,
+      "id": 1203,
       "ean": "7896092503276",
       "nome": "Vodka Askov Frutas Vermelhas 900ml",
       "comum": 16.99,
@@ -9621,7 +9629,7 @@
       "regra": ""
     },
     {
-      "id": 1203,
+      "id": 1204,
       "ean": "7893218003603",
       "nome": "Vodka Ice Original Smirnoff 275ml",
       "comum": 8.99,
@@ -9629,7 +9637,7 @@
       "regra": ""
     },
     {
-      "id": 1204,
+      "id": 1205,
       "ean": "7898080662330",
       "nome": "Vodka 5x Destilada Intencion 900ml",
       "comum": 16.99,
@@ -9637,7 +9645,7 @@
       "regra": ""
     },
     {
-      "id": 1205,
+      "id": 1206,
       "ean": "7893218004150",
       "nome": "Vodka Smirnoff Ice Tropical Long Neck 275ml",
       "comum": 8.99,
@@ -9645,7 +9653,7 @@
       "regra": ""
     },
     {
-      "id": 1206,
+      "id": 1207,
       "ean": "7896092503252",
       "nome": "Coquetel Remix Sabor Maracujá Askov 900ml",
       "comum": 16.99,
@@ -9653,7 +9661,7 @@
       "regra": ""
     },
     {
-      "id": 1207,
+      "id": 1208,
       "ean": "7893218003610",
       "nome": "Smirnoff Ice 269ml",
       "comum": 6.59,
@@ -9661,7 +9669,7 @@
       "regra": ""
     },
     {
-      "id": 1208,
+      "id": 1209,
       "ean": "7893218004136",
       "nome": "Smirnoff Ice Green Apple 275ml",
       "comum": 8.99,
@@ -9669,7 +9677,7 @@
       "regra": ""
     },
     {
-      "id": 1209,
+      "id": 1210,
       "ean": "7896092503559",
       "nome": "Coquetel Remix Sabor Blueberry Askov 900ml",
       "comum": 16.99,
@@ -9677,15 +9685,23 @@
       "regra": ""
     },
     {
-      "id": 1210,
-      "ean": "7896547500287",
-      "nome": "Coquetel Melancia Corote 500ml",
-      "comum": 3.99,
-      "cartao": 3.99,
+      "id": 1211,
+      "ean": "7896685200308",
+      "nome": "Cachaça Segredo da Chacára Ouro 900ml",
+      "comum": 15.99,
+      "cartao": 15.99,
       "regra": ""
     },
     {
-      "id": 1211,
+      "id": 1212,
+      "ean": "7896273100171",
+      "nome": "Aguardente do Barril 500ml",
+      "comum": 5.69,
+      "cartao": 5.69,
+      "regra": ""
+    },
+    {
+      "id": 1213,
       "ean": "7896002100014",
       "nome": "Aguardente 51 Pirassununga 965ml",
       "comum": 13.49,
@@ -9693,7 +9709,7 @@
       "regra": ""
     },
     {
-      "id": 1212,
+      "id": 1214,
       "ean": "7898954956558",
       "nome": "Cachaça Meia Lua Carvalho - 1L",
       "comum": 43.9,
@@ -9701,7 +9717,7 @@
       "regra": ""
     },
     {
-      "id": 1213,
+      "id": 1215,
       "ean": "7891050001108",
       "nome": "Cachaça São Francisco 970ml",
       "comum": 38.5,
@@ -9709,7 +9725,7 @@
       "regra": ""
     },
     {
-      "id": 1214,
+      "id": 1216,
       "ean": "7898954956572",
       "nome": "Cachaça Meia Lua Amburana 1L",
       "comum": 43.9,
@@ -9717,7 +9733,7 @@
       "regra": ""
     },
     {
-      "id": 1215,
+      "id": 1217,
       "ean": "7898255980436",
       "nome": "Cachaça Saliníssima Prata 670ml",
       "comum": 29.5,
@@ -9725,15 +9741,15 @@
       "regra": ""
     },
     {
-      "id": 1216,
+      "id": 1218,
       "ean": "7896383700681",
       "nome": "Cachaça Ypióca sem palha Ouro 965ml",
-      "comum": 20.59,
-      "cartao": 20.59,
+      "comum": 13.99,
+      "cartao": 13.99,
       "regra": ""
     },
     {
-      "id": 1217,
+      "id": 1219,
       "ean": "7897877000034",
       "nome": "Cachaça Tradicional Salinas 600ml",
       "comum": 53.5,
@@ -9741,7 +9757,7 @@
       "regra": ""
     },
     {
-      "id": 1218,
+      "id": 1220,
       "ean": "7898954956176",
       "nome": "Cachaça Meia Lua Jequitibá 1L",
       "comum": 43.9,
@@ -9749,15 +9765,7 @@
       "regra": ""
     },
     {
-      "id": 1219,
-      "ean": "7896685200308",
-      "nome": "Cachaça Segredo da Chacára Ouro 900ml",
-      "comum": 16.99,
-      "cartao": 16.99,
-      "regra": ""
-    },
-    {
-      "id": 1220,
+      "id": 1221,
       "ean": "7896050200728",
       "nome": "Cachaça Velho Barreiro Aguardente Limão 910ml",
       "comum": 25.5,
@@ -9765,7 +9773,7 @@
       "regra": ""
     },
     {
-      "id": 1221,
+      "id": 1222,
       "ean": "7898954956152",
       "nome": "Cachaça Meia Lua Aguardente Balsamo 1L",
       "comum": 43.9,
@@ -9773,7 +9781,7 @@
       "regra": ""
     },
     {
-      "id": 1222,
+      "id": 1223,
       "ean": "7896050202159",
       "nome": "Cachaça Brasileira Adoçada Velho Barreiro Lata 350ml",
       "comum": 7.25,
@@ -9781,7 +9789,7 @@
       "regra": ""
     },
     {
-      "id": 1223,
+      "id": 1224,
       "ean": "7896002109000",
       "nome": "Aguardente Cachaça 51 Pirassununga 350ml",
       "comum": 4.49,
@@ -9789,7 +9797,7 @@
       "regra": ""
     },
     {
-      "id": 1224,
+      "id": 1225,
       "ean": "7896273100126",
       "nome": "Aguardente Villa Velha 600ml",
       "comum": 8.59,
@@ -9797,19 +9805,11 @@
       "regra": ""
     },
     {
-      "id": 1225,
+      "id": 1226,
       "ean": "7896002110457",
       "nome": "Bebida Mista Ice Sabor Maracujá 51 275ml",
       "comum": 6.59,
       "cartao": 6.59,
-      "regra": ""
-    },
-    {
-      "id": 1226,
-      "ean": "7896273100171",
-      "nome": "Aguardente do Barril 500ml",
-      "comum": 6.09,
-      "cartao": 6.09,
       "regra": ""
     },
     {
@@ -9854,6 +9854,30 @@
     },
     {
       "id": 1232,
+      "ean": "5000267013626",
+      "nome": "Whisky Escocês Red Label Johnnie Walker 1L",
+      "comum": 89.99,
+      "cartao": 89.99,
+      "regra": ""
+    },
+    {
+      "id": 1233,
+      "ean": "7891050000101",
+      "nome": "Whisky Escocês Passport Scotch 1L",
+      "comum": 56.9,
+      "cartao": 56.9,
+      "regra": ""
+    },
+    {
+      "id": 1234,
+      "ean": "50196388",
+      "nome": "Whisky Escocês Blended Buchanans Deluxe Garrafa 750ml",
+      "comum": 169.9,
+      "cartao": 169.9,
+      "regra": ""
+    },
+    {
+      "id": 1235,
       "ean": "82184090466",
       "nome": "Whisky Jack Daniels 1L",
       "comum": 139.9,
@@ -9861,7 +9885,7 @@
       "regra": ""
     },
     {
-      "id": 1233,
+      "id": 1236,
       "ean": "5000281004020",
       "nome": "Whisky Old Parr 12 Anos 1l",
       "comum": 159.9,
@@ -9869,15 +9893,7 @@
       "regra": ""
     },
     {
-      "id": 1234,
-      "ean": "5000267013626",
-      "nome": "Whisky Escocês Red Label Johnnie Walker 1L",
-      "comum": 119.9,
-      "cartao": 119.9,
-      "regra": ""
-    },
-    {
-      "id": 1235,
+      "id": 1237,
       "ean": "5099873006368",
       "nome": "Whisky Jack Daniels Tennessee Fire 1L",
       "comum": 139.9,
@@ -9885,7 +9901,7 @@
       "regra": ""
     },
     {
-      "id": 1236,
+      "id": 1238,
       "ean": "5000267023601",
       "nome": "Whisky Escocês Black Label Johnnie Walker 1L",
       "comum": 159.9,
@@ -9893,7 +9909,7 @@
       "regra": ""
     },
     {
-      "id": 1237,
+      "id": 1239,
       "ean": "5000267024011",
       "nome": "Whisky Escocês Black Label Johnnie Walker 750ml",
       "comum": 149.9,
@@ -9901,7 +9917,7 @@
       "regra": ""
     },
     {
-      "id": 1238,
+      "id": 1240,
       "ean": "80686002642",
       "nome": "Whisky Jim Beam Honey",
       "comum": 96.5,
@@ -9909,7 +9925,7 @@
       "regra": ""
     },
     {
-      "id": 1239,
+      "id": 1241,
       "ean": "80686027638",
       "nome": "Whisky Bourbon Jim Beam White 1L",
       "comum": 96.5,
@@ -9917,7 +9933,7 @@
       "regra": ""
     },
     {
-      "id": 1240,
+      "id": 1242,
       "ean": "500267014005",
       "nome": "Whisky Escocês Red Label Johnnie Walker 750ml",
       "comum": 90.9,
@@ -9925,7 +9941,7 @@
       "regra": ""
     },
     {
-      "id": 1241,
+      "id": 1243,
       "ean": "80686043782",
       "nome": "Whisky Bourbon Jim Beam Apple 1L",
       "comum": 96.5,
@@ -9933,7 +9949,7 @@
       "regra": ""
     },
     {
-      "id": 1242,
+      "id": 1244,
       "ean": "5000267112077",
       "nome": "Whisky Escocês Double Black Johnnie Walker 1L",
       "comum": 279.9,
@@ -9941,7 +9957,7 @@
       "regra": ""
     },
     {
-      "id": 1243,
+      "id": 1245,
       "ean": "7898080665690",
       "nome": "Whisky Master Gold 900ml",
       "comum": 15.99,
@@ -9949,7 +9965,7 @@
       "regra": ""
     },
     {
-      "id": 1244,
+      "id": 1246,
       "ean": "7891050006950",
       "nome": "Whisky Passport Apple 670ml",
       "comum": 63.9,
@@ -9957,7 +9973,7 @@
       "regra": ""
     },
     {
-      "id": 1245,
+      "id": 1247,
       "ean": "50196364",
       "nome": "Whisky Escocês 12 Anos Buchanans 1L",
       "comum": 239.9,
@@ -9965,15 +9981,7 @@
       "regra": ""
     },
     {
-      "id": 1246,
-      "ean": "7891050000101",
-      "nome": "Whisky Escocês Passport Scotch 1L",
-      "comum": 60.9,
-      "cartao": 60.9,
-      "regra": ""
-    },
-    {
-      "id": 1247,
+      "id": 1248,
       "ean": "5000299628768",
       "nome": "Whisky Ballantines 10 Anos Blended Escocês - 1 Litro",
       "comum": 149.9,
@@ -9981,19 +9989,11 @@
       "regra": ""
     },
     {
-      "id": 1248,
+      "id": 1249,
       "ean": "5000281003160",
       "nome": "Whisky Escocês Blended Grand Old Parr Garrafa 750ml",
       "comum": 129.9,
       "cartao": 129.9,
-      "regra": ""
-    },
-    {
-      "id": 1249,
-      "ean": "50196388",
-      "nome": "Whisky Escocês Blended Buchanans Deluxe Garrafa 750ml",
-      "comum": 189.9,
-      "cartao": 189.9,
       "regra": ""
     },
     {
@@ -10006,6 +10006,14 @@
     },
     {
       "id": 1251,
+      "ean": "7896098905982",
+      "nome": "Sabão em Barra Ypê Coco e Aveia 800g",
+      "comum": 13.89,
+      "cartao": 13.89,
+      "regra": ""
+    },
+    {
+      "id": 1252,
       "ean": "7898262350758",
       "nome": "Sabão em Pasta Urca 500g",
       "comum": 8.19,
@@ -10013,7 +10021,7 @@
       "regra": ""
     },
     {
-      "id": 1252,
+      "id": 1253,
       "ean": "7896056407091",
       "nome": "Sabão em Pedra Coco UFE 90g",
       "comum": 13.89,
@@ -10021,7 +10029,7 @@
       "regra": ""
     },
     {
-      "id": 1253,
+      "id": 1254,
       "ean": "7896060401467",
       "nome": "Sabão em Pasta Ufe Coco 500g",
       "comum": 15.29,
@@ -10029,7 +10037,7 @@
       "regra": ""
     },
     {
-      "id": 1254,
+      "id": 1255,
       "ean": "7896056407121",
       "nome": "Sabão em Pedra Coco Urca 180g",
       "comum": 2.89,
@@ -10037,7 +10045,7 @@
       "regra": ""
     },
     {
-      "id": 1255,
+      "id": 1256,
       "ean": "7896098905951",
       "nome": "Sabão em Barra Ypê Fresh 800g",
       "comum": 13.89,
@@ -10045,7 +10053,7 @@
       "regra": ""
     },
     {
-      "id": 1256,
+      "id": 1257,
       "ean": "7896098905906",
       "nome": "Sabão em Barra Ypê Neutro 800g",
       "comum": 13.59,
@@ -10053,19 +10061,11 @@
       "regra": ""
     },
     {
-      "id": 1257,
+      "id": 1258,
       "ean": "7896098905913",
       "nome": "Sabão em Barra Ypê Neutro 160g",
       "comum": 3.29,
       "cartao": 3.29,
-      "regra": ""
-    },
-    {
-      "id": 1258,
-      "ean": "7896098905982",
-      "nome": "Sabão em Barra Ypê Coco e Aveia 800g",
-      "comum": 15.99,
-      "cartao": 15.99,
       "regra": ""
     },
     {
@@ -10166,6 +10166,14 @@
     },
     {
       "id": 1271,
+      "ean": "7898132847234",
+      "nome": "Detergente Lava Roupa em Pó Ace Sache 4kg",
+      "comum": 16.99,
+      "cartao": 16.99,
+      "regra": ""
+    },
+    {
+      "id": 1272,
       "ean": "7896098909768",
       "nome": "Sabão em Pó Tixan Ypê Primavera 1,6Kg",
       "comum": 17.99,
@@ -10173,7 +10181,7 @@
       "regra": ""
     },
     {
-      "id": 1272,
+      "id": 1273,
       "ean": "7896098909805",
       "nome": "Sabão em Pó Tixan Ypê Primavera Sachê 800g",
       "comum": 10.09,
@@ -10181,7 +10189,7 @@
       "regra": ""
     },
     {
-      "id": 1273,
+      "id": 1274,
       "ean": "7908324409253",
       "nome": "Sabão em Pó Minuano Para Lava-Roupas Azul 2.2kg",
       "comum": 19.49,
@@ -10189,7 +10197,7 @@
       "regra": ""
     },
     {
-      "id": 1274,
+      "id": 1275,
       "ean": "7891150086784",
       "nome": "Sabão em Pó 5 em 1 Surf Lavanda 800g",
       "comum": 12.09,
@@ -10197,7 +10205,7 @@
       "regra": ""
     },
     {
-      "id": 1275,
+      "id": 1276,
       "ean": "7891150199248",
       "nome": "Lava-Roupas em Pó OMO Todo Ciclo Caixa 800g",
       "comum": 14.89,
@@ -10205,7 +10213,7 @@
       "regra": ""
     },
     {
-      "id": 1276,
+      "id": 1277,
       "ean": "7908324410747",
       "nome": "Lava Roupa em Pó Minuano - 2,2kg - Amarelo",
       "comum": 19.49,
@@ -10213,19 +10221,11 @@
       "regra": ""
     },
     {
-      "id": 1277,
+      "id": 1278,
       "ean": "7891150086791",
       "nome": "Sabão em pó 5 em 1 Surf Cuidado do coco 800 g",
       "comum": 12.09,
       "cartao": 12.09,
-      "regra": ""
-    },
-    {
-      "id": 1278,
-      "ean": "7898132847234",
-      "nome": "Detergente Lava Roupa em Pó Ace Sache 4kg",
-      "comum": 24.89,
-      "cartao": 24.89,
       "regra": ""
     },
     {
@@ -10246,14 +10246,6 @@
     },
     {
       "id": 1281,
-      "ean": "7896098909720",
-      "nome": "Lava Roupas em Pó Tixan Ypê Primavera 400g",
-      "comum": 5.69,
-      "cartao": 5.69,
-      "regra": ""
-    },
-    {
-      "id": 1282,
       "ean": "7891150086777",
       "nome": "Sabão em pó 5 em 1 Surf Rosas e flor-de-lis 800 g",
       "comum": 12.09,
@@ -10261,7 +10253,7 @@
       "regra": ""
     },
     {
-      "id": 1283,
+      "id": 1282,
       "ean": "7891150199286",
       "nome": "Lava-Roupas em Pó OMO Lavanda Caixa 800g",
       "comum": 14.89,
@@ -10269,7 +10261,7 @@
       "regra": ""
     },
     {
-      "id": 1284,
+      "id": 1283,
       "ean": "7891150199415",
       "nome": "Lava-Roupas em Pó Surf Explosão de Flores 2,4kg",
       "comum": 23.59,
@@ -10277,7 +10269,47 @@
       "regra": ""
     },
     {
+      "id": 1284,
+      "ean": "7891150199408",
+      "nome": "Lava-Roupas em Pó Surf Cuidado do Coco 2,4kg",
+      "comum": 23.59,
+      "cartao": 23.59,
+      "regra": ""
+    },
+    {
       "id": 1285,
+      "ean": "7897664130012",
+      "nome": "Detergente Líquido Minuano Maçã 500ml",
+      "comum": 1.99,
+      "cartao": 1.99,
+      "regra": ""
+    },
+    {
+      "id": 1286,
+      "ean": "7897664130302",
+      "nome": "Detergente Líquido Minuano Coco 500ml",
+      "comum": 1.99,
+      "cartao": 1.99,
+      "regra": ""
+    },
+    {
+      "id": 1287,
+      "ean": "7897664130319",
+      "nome": "Detergente Líquido Minuano Marine 500ml",
+      "comum": 1.99,
+      "cartao": 1.99,
+      "regra": ""
+    },
+    {
+      "id": 1288,
+      "ean": "7897664130036",
+      "nome": "Detergente Líquido Minuano Neutro 500ml",
+      "comum": 1.99,
+      "cartao": 1.99,
+      "regra": ""
+    },
+    {
+      "id": 1289,
       "ean": "7896098900215",
       "nome": "Detergente Ypê Maçã 500ml",
       "comum": 2.69,
@@ -10285,7 +10317,7 @@
       "regra": ""
     },
     {
-      "id": 1286,
+      "id": 1290,
       "ean": "7896098900222",
       "nome": "Detergente Ypê Limão 500ml",
       "comum": 2.69,
@@ -10293,7 +10325,7 @@
       "regra": ""
     },
     {
-      "id": 1287,
+      "id": 1291,
       "ean": "7896098900253",
       "nome": "Detergente Ypê Clear 500ml",
       "comum": 2.69,
@@ -10301,7 +10333,7 @@
       "regra": ""
     },
     {
-      "id": 1288,
+      "id": 1292,
       "ean": "7896098900208",
       "nome": "Detergente Ypê Neutro 500ml",
       "comum": 2.69,
@@ -10309,7 +10341,7 @@
       "regra": ""
     },
     {
-      "id": 1289,
+      "id": 1293,
       "ean": "7891022637007",
       "nome": "Detergente Líquido Limpol Limão 500ml",
       "comum": 1.99,
@@ -10317,7 +10349,7 @@
       "regra": ""
     },
     {
-      "id": 1290,
+      "id": 1294,
       "ean": "7896098900277",
       "nome": "Detergente Ypê Clear Care 500ml",
       "comum": 2.69,
@@ -10325,7 +10357,7 @@
       "regra": ""
     },
     {
-      "id": 1291,
+      "id": 1295,
       "ean": "7896098904329",
       "nome": "Detergente Ypê Titanium 500ml",
       "comum": 3.49,
@@ -10333,7 +10365,7 @@
       "regra": ""
     },
     {
-      "id": 1292,
+      "id": 1296,
       "ean": "7891022639001",
       "nome": "Detergente Líquido Limpol Maçã 500ml",
       "comum": 1.99,
@@ -10341,7 +10373,7 @@
       "regra": ""
     },
     {
-      "id": 1293,
+      "id": 1297,
       "ean": "7896090300235",
       "nome": "Detergente Líquido Neutro Conde 5L",
       "comum": 19.49,
@@ -10349,15 +10381,7 @@
       "regra": ""
     },
     {
-      "id": 1294,
-      "ean": "7897664130012",
-      "nome": "Detergente Líquido Minuano Maçã 500ml",
-      "comum": 2.59,
-      "cartao": 2.59,
-      "regra": ""
-    },
-    {
-      "id": 1295,
+      "id": 1298,
       "ean": "7891022640007",
       "nome": "Detergente Líquido Limpol Coco 500ml",
       "comum": 1.99,
@@ -10365,7 +10389,7 @@
       "regra": ""
     },
     {
-      "id": 1296,
+      "id": 1299,
       "ean": "7891022638004",
       "nome": "Detergente Líquido Limpol Neutro 500ml",
       "comum": 1.99,
@@ -10373,7 +10397,7 @@
       "regra": ""
     },
     {
-      "id": 1297,
+      "id": 1300,
       "ean": "7896098900239",
       "nome": "Detergente Ypê Coco 500ml",
       "comum": 2.69,
@@ -10381,15 +10405,7 @@
       "regra": ""
     },
     {
-      "id": 1298,
-      "ean": "7897664130302",
-      "nome": "Detergente Líquido Minuano Coco 500ml",
-      "comum": 2.59,
-      "cartao": 2.59,
-      "regra": ""
-    },
-    {
-      "id": 1299,
+      "id": 1301,
       "ean": "7896524711217",
       "nome": "Detergente Líquido Neutro Suprema 5L",
       "comum": 22.99,
@@ -10397,27 +10413,11 @@
       "regra": ""
     },
     {
-      "id": 1300,
-      "ean": "7897664130319",
-      "nome": "Detergente Líquido Minuano Marine 500ml",
-      "comum": 2.59,
-      "cartao": 2.59,
-      "regra": ""
-    },
-    {
-      "id": 1301,
+      "id": 1302,
       "ean": "7891022242003",
       "nome": "Detergente Líquido Lava Louças Limpol Neutro 5L",
       "comum": 25.69,
       "cartao": 25.69,
-      "regra": ""
-    },
-    {
-      "id": 1302,
-      "ean": "7897664130036",
-      "nome": "Detergente Líquido Minuano Neutro 500ml",
-      "comum": 2.59,
-      "cartao": 2.59,
       "regra": ""
     },
     {
@@ -10438,6 +10438,22 @@
     },
     {
       "id": 1305,
+      "ean": "7898497685106",
+      "nome": "Amaciante Select Maciez 5L",
+      "comum": 16.99,
+      "cartao": 16.99,
+      "regra": ""
+    },
+    {
+      "id": 1306,
+      "ean": "7896524723159",
+      "nome": "Amaciante Suprema Alegres Encantos 5l",
+      "comum": 12.99,
+      "cartao": 12.99,
+      "regra": ""
+    },
+    {
+      "id": 1307,
       "ean": "7896056402751",
       "nome": "Amaciante Urca Brisa 5l",
       "comum": 17.99,
@@ -10445,7 +10461,7 @@
       "regra": ""
     },
     {
-      "id": 1306,
+      "id": 1308,
       "ean": "7896056402768",
       "nome": "Amaciante Urca Floral 5l",
       "comum": 17.99,
@@ -10453,7 +10469,7 @@
       "regra": ""
     },
     {
-      "id": 1307,
+      "id": 1309,
       "ean": "7896075990734",
       "nome": "Amaciante Baby Soft Azul 5L",
       "comum": 21.99,
@@ -10461,15 +10477,7 @@
       "regra": ""
     },
     {
-      "id": 1308,
-      "ean": "7898497685106",
-      "nome": "Amaciante Select Maciez 5L",
-      "comum": 19.99,
-      "cartao": 19.99,
-      "regra": ""
-    },
-    {
-      "id": 1309,
+      "id": 1310,
       "ean": "7896075990727",
       "nome": "Amaciante Baby Soft Azul 2L",
       "comum": 8.69,
@@ -10477,7 +10485,7 @@
       "regra": ""
     },
     {
-      "id": 1310,
+      "id": 1311,
       "ean": "7896075910497",
       "nome": "Amaciante Baby Soft Dreams 5L",
       "comum": 21.99,
@@ -10485,7 +10493,7 @@
       "regra": ""
     },
     {
-      "id": 1311,
+      "id": 1312,
       "ean": "7896056404700",
       "nome": "Amaciante Urca Brisa Da Primavera 2L",
       "comum": 6.95,
@@ -10493,7 +10501,7 @@
       "regra": ""
     },
     {
-      "id": 1312,
+      "id": 1313,
       "ean": "7896098903032",
       "nome": "Amaciante Ypê Ultra Intenso 2 Litros",
       "comum": 10.69,
@@ -10501,7 +10509,7 @@
       "regra": ""
     },
     {
-      "id": 1313,
+      "id": 1314,
       "ean": "7896075910459",
       "nome": "Amaciante Toque Envolvente Baby Soft 2L",
       "comum": 8.69,
@@ -10509,7 +10517,7 @@
       "regra": ""
     },
     {
-      "id": 1314,
+      "id": 1315,
       "ean": "7891150060340",
       "nome": "Amaciante Concentrado Comfort PRO 5L",
       "comum": 72.49,
@@ -10517,7 +10525,7 @@
       "regra": ""
     },
     {
-      "id": 1315,
+      "id": 1316,
       "ean": "7896098905463",
       "nome": "Amaciante Ypê Ultra Intenso 5 Litros",
       "comum": 24.39,
@@ -10525,7 +10533,7 @@
       "regra": ""
     },
     {
-      "id": 1316,
+      "id": 1317,
       "ean": "7896098901571",
       "nome": "Amaciante Concentrado Ypê Delicado 1,5L",
       "comum": 25.99,
@@ -10533,7 +10541,7 @@
       "regra": ""
     },
     {
-      "id": 1317,
+      "id": 1318,
       "ean": "7896098905401",
       "nome": "Amaciante Ypê Ultra Aconchego 5 Litros",
       "comum": 24.39,
@@ -10541,19 +10549,11 @@
       "regra": ""
     },
     {
-      "id": 1318,
+      "id": 1319,
       "ean": "7896098903049",
       "nome": "Amaciante Concentrado Ypê Delicado 500ml",
       "comum": 9.99,
       "cartao": 9.99,
-      "regra": ""
-    },
-    {
-      "id": 1319,
-      "ean": "7896524723159",
-      "nome": "Amaciante Suprema Alegres Encantos 5l",
-      "comum": 13.19,
-      "cartao": 13.19,
       "regra": ""
     },
     {
@@ -10598,6 +10598,14 @@
     },
     {
       "id": 1325,
+      "ean": "7898497685052",
+      "nome": "Água Sanitária Select 5L",
+      "comum": 11.69,
+      "cartao": 11.69,
+      "regra": ""
+    },
+    {
+      "id": 1326,
       "ean": "7896098904671",
       "nome": "Água Sanitária Ypê 1L",
       "comum": 6.79,
@@ -10605,7 +10613,7 @@
       "regra": ""
     },
     {
-      "id": 1326,
+      "id": 1327,
       "ean": "7896098904664",
       "nome": "Água Sanitária Ypê 5L",
       "comum": 17.99,
@@ -10613,7 +10621,7 @@
       "regra": ""
     },
     {
-      "id": 1327,
+      "id": 1328,
       "ean": "7898497685038",
       "nome": "Água Sanitária Select 1L",
       "comum": 3.99,
@@ -10621,7 +10629,7 @@
       "regra": ""
     },
     {
-      "id": 1328,
+      "id": 1329,
       "ean": "7896524726518",
       "nome": "Água Sanitária Suprema 2L",
       "comum": 6.59,
@@ -10629,7 +10637,7 @@
       "regra": ""
     },
     {
-      "id": 1329,
+      "id": 1330,
       "ean": "7896524726150",
       "nome": "Água Sanitária Suprema 5l",
       "comum": 10.49,
@@ -10637,7 +10645,7 @@
       "regra": ""
     },
     {
-      "id": 1330,
+      "id": 1331,
       "ean": "7896527702663",
       "nome": "Água Sanitária Branca Triex 2L",
       "comum": 5.79,
@@ -10645,19 +10653,11 @@
       "regra": ""
     },
     {
-      "id": 1331,
+      "id": 1332,
       "ean": "7898497685045",
       "nome": "Água Sanitária Select 2L",
       "comum": 5.99,
       "cartao": 5.99,
-      "regra": ""
-    },
-    {
-      "id": 1332,
-      "ean": "7898497685052",
-      "nome": "Água Sanitária Select 5L",
-      "comum": 11.69,
-      "cartao": 11.69,
       "regra": ""
     },
     {
@@ -10750,6 +10750,38 @@
     },
     {
       "id": 1344,
+      "ean": "7896183301019",
+      "nome": "Desinfetante Sanol Lavanda 2L",
+      "comum": 5.99,
+      "cartao": 5.99,
+      "regra": ""
+    },
+    {
+      "id": 1345,
+      "ean": "7896183300173",
+      "nome": "Desinfetante Sanol Floral 2L",
+      "comum": 5.99,
+      "cartao": 5.99,
+      "regra": ""
+    },
+    {
+      "id": 1346,
+      "ean": "7896183316457",
+      "nome": "Desinfetante Sanol Bamboo Spa 2L",
+      "comum": 5.99,
+      "cartao": 5.99,
+      "regra": ""
+    },
+    {
+      "id": 1347,
+      "ean": "7896183300180",
+      "nome": "Desinfetante Sanol Eucalipto 2L",
+      "comum": 5.99,
+      "cartao": 5.99,
+      "regra": ""
+    },
+    {
+      "id": 1348,
       "ean": "7896056402485",
       "nome": "Desinfetante Urca Floral 2L",
       "comum": 7.09,
@@ -10757,7 +10789,7 @@
       "regra": ""
     },
     {
-      "id": 1345,
+      "id": 1349,
       "ean": "7896056401549",
       "nome": "Desinfetante Urca Lavanda 2L",
       "comum": 7.09,
@@ -10765,15 +10797,7 @@
       "regra": ""
     },
     {
-      "id": 1346,
-      "ean": "7896183301019",
-      "nome": "Desinfetante Sanol Lavanda 2L",
-      "comum": 6.69,
-      "cartao": 6.69,
-      "regra": ""
-    },
-    {
-      "id": 1347,
+      "id": 1350,
       "ean": "7896056402737",
       "nome": "Desinfetante Pinho Urca 5L",
       "comum": 15.69,
@@ -10781,7 +10805,7 @@
       "regra": ""
     },
     {
-      "id": 1348,
+      "id": 1351,
       "ean": "7896098903681",
       "nome": "Desinfetante Ypê BAK Floral 2L",
       "comum": 13.09,
@@ -10789,15 +10813,7 @@
       "regra": ""
     },
     {
-      "id": 1349,
-      "ean": "7896183300173",
-      "nome": "Desinfetante Sanol Floral 2L",
-      "comum": 6.69,
-      "cartao": 6.69,
-      "regra": ""
-    },
-    {
-      "id": 1350,
+      "id": 1352,
       "ean": "7896183308667",
       "nome": "Desinfetante Lavanda Sanol 5L",
       "comum": 16.59,
@@ -10805,27 +10821,11 @@
       "regra": ""
     },
     {
-      "id": 1351,
+      "id": 1353,
       "ean": "7896098903520",
       "nome": "Desinfetante Ypê BAK Lavanda 5L",
       "comum": 28.69,
       "cartao": 28.69,
-      "regra": ""
-    },
-    {
-      "id": 1352,
-      "ean": "7896183316457",
-      "nome": "Desinfetante Sanol Bamboo Spa 2L",
-      "comum": 6.69,
-      "cartao": 6.69,
-      "regra": ""
-    },
-    {
-      "id": 1353,
-      "ean": "7896183300180",
-      "nome": "Desinfetante Sanol Eucalipto 2L",
-      "comum": 6.69,
-      "cartao": 6.69,
       "regra": ""
     },
     {
@@ -10912,8 +10912,8 @@
       "id": 1364,
       "ean": "7896098904251",
       "nome": "Limpador Perfumado Ypê Pro 7L",
-      "comum": 49.59,
-      "cartao": 49.59,
+      "comum": 46.69,
+      "cartao": 46.69,
       "regra": ""
     },
     {
@@ -10966,14 +10966,6 @@
     },
     {
       "id": 1371,
-      "ean": "7896495000051",
-      "nome": "Limpador Forno Diabo Verde 250g",
-      "comum": 17.89,
-      "cartao": 17.89,
-      "regra": ""
-    },
-    {
-      "id": 1372,
       "ean": "7891150022034",
       "nome": "CIF Cremoso Limpeza Milagrosa remove 100% da sujeira 450 ml",
       "comum": 16.49,
@@ -10981,7 +10973,7 @@
       "regra": ""
     },
     {
-      "id": 1373,
+      "id": 1372,
       "ean": "7891242211551",
       "nome": "Limpador Uau Cloro Ativo 4 em 1 500ml",
       "comum": 7.29,
@@ -10989,7 +10981,7 @@
       "regra": ""
     },
     {
-      "id": 1374,
+      "id": 1373,
       "ean": "7896040706193",
       "nome": "Limpador Perfumado Sensualidade Casa & Perfume 5L",
       "comum": 46.79,
@@ -10997,7 +10989,7 @@
       "regra": ""
     },
     {
-      "id": 1375,
+      "id": 1374,
       "ean": "7891150022010",
       "nome": "CIF Cremoso Limpeza Milagrosa remove 100% da sujeira 250 ml",
       "comum": 12.29,
@@ -11005,7 +10997,7 @@
       "regra": ""
     },
     {
-      "id": 1376,
+      "id": 1375,
       "ean": "7896098900826",
       "nome": "Limpador Multiuso Ypê Tira Manchas 500ml",
       "comum": 4.49,
@@ -11013,7 +11005,7 @@
       "regra": ""
     },
     {
-      "id": 1377,
+      "id": 1376,
       "ean": "7896098900178",
       "nome": "Limpador Multiuso Ypê com Álcool 500ml",
       "comum": 4.49,
@@ -11021,7 +11013,7 @@
       "regra": ""
     },
     {
-      "id": 1378,
+      "id": 1377,
       "ean": "7896098900802",
       "nome": "Limpador Multiuso Ypê Desengordurante 500ml",
       "comum": 4.49,
@@ -11029,7 +11021,7 @@
       "regra": ""
     },
     {
-      "id": 1379,
+      "id": 1378,
       "ean": "7896098904138",
       "nome": "Limpador Perfumado Ypê Jardim Secreto 1 Litro",
       "comum": 10.49,
@@ -11037,7 +11029,7 @@
       "regra": ""
     },
     {
-      "id": 1380,
+      "id": 1379,
       "ean": "7896056404335",
       "nome": "Limpador Perfumado Aromas & Encantos Purificante 1L",
       "comum": 5.49,
@@ -11045,7 +11037,7 @@
       "regra": ""
     },
     {
-      "id": 1381,
+      "id": 1380,
       "ean": "7896040706018",
       "nome": "Limpador Perfumado Bela Flore Casa & Perfume 2L",
       "comum": 20.59,
@@ -11053,7 +11045,7 @@
       "regra": ""
     },
     {
-      "id": 1382,
+      "id": 1381,
       "ean": "7891035002540",
       "nome": "Limpador Multiuso Power Fusion Limão Veja 500ml",
       "comum": 13.59,
@@ -11061,9 +11053,17 @@
       "regra": ""
     },
     {
-      "id": 1383,
+      "id": 1382,
       "ean": "17891035215336",
       "nome": "Limpador Perfumado Flores do Mediterrâneo Veja 1L",
+      "comum": 8.59,
+      "cartao": 8.59,
+      "regra": ""
+    },
+    {
+      "id": 1383,
+      "ean": "7891035003202",
+      "nome": "Limpador Veja Perfumado Marcante e Envolvente 1L",
       "comum": 8.59,
       "cartao": 8.59,
       "regra": ""
@@ -11078,6 +11078,14 @@
     },
     {
       "id": 1385,
+      "ean": "7896001045446",
+      "nome": "Esponja Multiuso Esfrebom Bettanin Embalagem Econômica 4 Unidades",
+      "comum": 6.49,
+      "cartao": 6.49,
+      "regra": ""
+    },
+    {
+      "id": 1386,
       "ean": "7891040001316",
       "nome": "Esponja Multiuso Scotch-Brite",
       "comum": 3.49,
@@ -11085,7 +11093,7 @@
       "regra": ""
     },
     {
-      "id": 1386,
+      "id": 1387,
       "ean": "7896001004504",
       "nome": "Esponja Multiuso Esfrebom 1 Unidade",
       "comum": 2.19,
@@ -11093,7 +11101,7 @@
       "regra": ""
     },
     {
-      "id": 1387,
+      "id": 1388,
       "ean": "7891040121885",
       "nome": "Esponja Prateada Scotch-Brite",
       "comum": 10.65,
@@ -11101,7 +11109,7 @@
       "regra": ""
     },
     {
-      "id": 1388,
+      "id": 1389,
       "ean": "7891040281336",
       "nome": "Esponja Extrema Scotch-Brite 4un.",
       "comum": 8.99,
@@ -11109,7 +11117,7 @@
       "regra": ""
     },
     {
-      "id": 1389,
+      "id": 1390,
       "ean": "7896098904794",
       "nome": "Esponja Ypê Multiuso Leve 4 e Pague 3 unid.",
       "comum": 6.49,
@@ -11117,7 +11125,7 @@
       "regra": ""
     },
     {
-      "id": 1390,
+      "id": 1391,
       "ean": "7896001045149",
       "nome": "Esponja Multiuso Abrasiva Brilhus 4 Unidades",
       "comum": 5.99,
@@ -11125,7 +11133,7 @@
       "regra": ""
     },
     {
-      "id": 1391,
+      "id": 1392,
       "ean": "7896001004566",
       "nome": "Esponja Azul Não Risca Antiaderente Esfrebom",
       "comum": 2.99,
@@ -11133,7 +11141,7 @@
       "regra": ""
     },
     {
-      "id": 1392,
+      "id": 1393,
       "ean": "7891040362783",
       "nome": "Esponja Multiuso Scotch-Brite Pets - 1 Unidade",
       "comum": 4.79,
@@ -11141,7 +11149,7 @@
       "regra": ""
     },
     {
-      "id": 1393,
+      "id": 1394,
       "ean": "7898460933241",
       "nome": "Esponja Multiuso Select  Leve 12 Pague 10 Unidades",
       "comum": 13.99,
@@ -11149,19 +11157,11 @@
       "regra": ""
     },
     {
-      "id": 1394,
+      "id": 1395,
       "ean": "7896001041646",
       "nome": "Esponja Anatômica Não Risca Limpeza Delicada Esfrebom Bettanin 4 Unidades",
       "comum": 7.49,
       "cartao": 7.49,
-      "regra": ""
-    },
-    {
-      "id": 1395,
-      "ean": "7896001045446",
-      "nome": "Esponja Multiuso Esfrebom Bettanin Embalagem Econômica 4 Unidades",
-      "comum": 6.79,
-      "cartao": 6.79,
       "regra": ""
     },
     {
@@ -11462,6 +11462,14 @@
     },
     {
       "id": 1433,
+      "ean": "7896104992371",
+      "nome": "Papel Higiênico Neutro Folha Dupla Mili Bianco 30m 12 Unidades",
+      "comum": 15.99,
+      "cartao": 15.99,
+      "regra": ""
+    },
+    {
+      "id": 1434,
       "ean": "7908782500226",
       "nome": "Papel Higiênico Supra 20m 24 Unidades",
       "comum": 42.99,
@@ -11469,7 +11477,7 @@
       "regra": ""
     },
     {
-      "id": 1434,
+      "id": 1435,
       "ean": "7908782500165",
       "nome": "Papel Higiênico Supra 30m 12 Unidades",
       "comum": 21.9,
@@ -11477,7 +11485,7 @@
       "regra": ""
     },
     {
-      "id": 1435,
+      "id": 1436,
       "ean": "7891172433085",
       "nome": "Papel Higienico Neve Supreme Folha Tripla Leve 24 Pague 21 20M",
       "comum": 52.79,
@@ -11485,7 +11493,7 @@
       "regra": ""
     },
     {
-      "id": 1436,
+      "id": 1437,
       "ean": "7891172523472",
       "nome": "Papel Higienico Neve Supreme Folha Tripla Leve 12 Pague 11 20M",
       "comum": 28.19,
@@ -11493,7 +11501,7 @@
       "regra": ""
     },
     {
-      "id": 1437,
+      "id": 1438,
       "ean": "7891172523861",
       "nome": "Papel Higienico Neve Toque das Ondas Folha Tripla 12 rolos 20M",
       "comum": 29.99,
@@ -11501,7 +11509,7 @@
       "regra": ""
     },
     {
-      "id": 1438,
+      "id": 1439,
       "ean": "7896914011583",
       "nome": "Papel Higiênico Folha Tripla Deluxe Cotton 20m Leve 12 Pague 11 Unidades",
       "comum": 19.99,
@@ -11509,7 +11517,7 @@
       "regra": ""
     },
     {
-      "id": 1439,
+      "id": 1440,
       "ean": "7896914011217",
       "nome": "Papel Higiênico Folha Dupla Deluxe 20M Leve 12 Pague 11",
       "comum": 13.99,
@@ -11517,7 +11525,7 @@
       "regra": ""
     },
     {
-      "id": 1440,
+      "id": 1441,
       "ean": "7908782500004",
       "nome": "Papel Higiênico Folha Dupla Familiar 30m Leve 12 Pague 11",
       "comum": 14.89,
@@ -11525,7 +11533,7 @@
       "regra": ""
     },
     {
-      "id": 1441,
+      "id": 1442,
       "ean": "7908782500035",
       "nome": "Papel Higiênico Folha Dupla Familiar 30m Leve 24 Pague 22",
       "comum": 28.99,
@@ -11533,7 +11541,7 @@
       "regra": ""
     },
     {
-      "id": 1442,
+      "id": 1443,
       "ean": "7898962794067",
       "nome": "Papel Higiênico Max Pure Folha Dupla Leve 12 Pague 11 30M",
       "comum": 20.9,
@@ -11541,7 +11549,7 @@
       "regra": ""
     },
     {
-      "id": 1443,
+      "id": 1444,
       "ean": "7896061915307",
       "nome": "Papel Higiênico Folha Simples Sublime 30m Leve 12 Pague 11",
       "comum": 12.19,
@@ -11549,7 +11557,7 @@
       "regra": ""
     },
     {
-      "id": 1444,
+      "id": 1445,
       "ean": "7891172421174",
       "nome": "Papel Higiênico Neve Toque de Seda Folha Dupla 4 rolos 30M",
       "comum": 9.99,
@@ -11557,7 +11565,7 @@
       "regra": ""
     },
     {
-      "id": 1445,
+      "id": 1446,
       "ean": "7896914002147",
       "nome": "Papel Higiênico Folha Dupla Deluxe Cotton 30M Leve 16 Pague 15",
       "comum": 26.99,
@@ -11565,19 +11573,11 @@
       "regra": ""
     },
     {
-      "id": 1446,
+      "id": 1447,
       "ean": "7896104992197",
       "nome": "Papel Higiênico Neutro Folha Dupla Atualle 20m 12 Unidades",
       "comum": 13.99,
       "cartao": 13.99,
-      "regra": ""
-    },
-    {
-      "id": 1447,
-      "ean": "7896104992371",
-      "nome": "Papel Higiênico Neutro Folha Dupla Mili Bianco 30m 12 Unidades",
-      "comum": 17.99,
-      "cartao": 17.99,
       "regra": ""
     },
     {
@@ -11622,6 +11622,14 @@
     },
     {
       "id": 1453,
+      "ean": "7891150096127",
+      "nome": "Sabonete em Barra Karité Dove 90g 8 Unidades",
+      "comum": 28.99,
+      "cartao": 28.99,
+      "regra": ""
+    },
+    {
+      "id": 1454,
       "ean": "7898422746759",
       "nome": "Sabonete em Barra Dove Original 90g",
       "comum": 4.69,
@@ -11629,7 +11637,7 @@
       "regra": ""
     },
     {
-      "id": 1454,
+      "id": 1455,
       "ean": "7896512909732",
       "nome": "Sabonete Phebo Amazonian 90g",
       "comum": 5.39,
@@ -11637,7 +11645,7 @@
       "regra": ""
     },
     {
-      "id": 1455,
+      "id": 1456,
       "ean": "7896512905222",
       "nome": "Sabonete Glicerinado Granado 90g",
       "comum": 7.39,
@@ -11645,7 +11653,7 @@
       "regra": ""
     },
     {
-      "id": 1456,
+      "id": 1457,
       "ean": "7891010247423",
       "nome": "Sabonete Johnsons de romã 80g",
       "comum": 2.69,
@@ -11653,7 +11661,7 @@
       "regra": ""
     },
     {
-      "id": 1457,
+      "id": 1458,
       "ean": "7891150059887",
       "nome": "Sabonete em Barra Lavanda Lux 85g",
       "comum": 2.29,
@@ -11661,7 +11669,7 @@
       "regra": ""
     },
     {
-      "id": 1458,
+      "id": 1459,
       "ean": "7509546695785",
       "nome": "Sabonete em Barra Protex Fresh 85g",
       "comum": 3.89,
@@ -11669,7 +11677,7 @@
       "regra": ""
     },
     {
-      "id": 1459,
+      "id": 1460,
       "ean": "7896512909794",
       "nome": "Sabonete Phebo Toque de Lavanda 90g",
       "comum": 5.39,
@@ -11677,7 +11685,7 @@
       "regra": ""
     },
     {
-      "id": 1460,
+      "id": 1461,
       "ean": "7891150060296",
       "nome": "Sabonete Barra Rosas Francesas Lux 125g",
       "comum": 3.19,
@@ -11685,7 +11693,7 @@
       "regra": ""
     },
     {
-      "id": 1461,
+      "id": 1462,
       "ean": "7891010247409",
       "nome": "Sabonete em Barra Amêndoas Johnsons 80g",
       "comum": 2.69,
@@ -11693,7 +11701,7 @@
       "regra": ""
     },
     {
-      "id": 1462,
+      "id": 1463,
       "ean": "7509546659336",
       "nome": "Sabonete Líquido Palmolive Kids - 480ml",
       "comum": 31.09,
@@ -11701,7 +11709,7 @@
       "regra": ""
     },
     {
-      "id": 1463,
+      "id": 1464,
       "ean": "7891150059849",
       "nome": "Sabonete Lux Botanicals Buque de Jasmim 85gr",
       "comum": 2.29,
@@ -11709,7 +11717,7 @@
       "regra": ""
     },
     {
-      "id": 1464,
+      "id": 1465,
       "ean": "7891150059900",
       "nome": "Sabonete em Barra Orquídea negra Lux 85g",
       "comum": 2.29,
@@ -11717,7 +11725,7 @@
       "regra": ""
     },
     {
-      "id": 1465,
+      "id": 1466,
       "ean": "7891150059870",
       "nome": "Sabonete em Barra Rosas Francesas Lux 85g",
       "comum": 2.29,
@@ -11725,7 +11733,7 @@
       "regra": ""
     },
     {
-      "id": 1466,
+      "id": 1467,
       "ean": "7908324404005",
       "nome": "Sabonete Frutas Vermelhas Albany 85g",
       "comum": 1.49,
@@ -11733,7 +11741,7 @@
       "regra": ""
     },
     {
-      "id": 1467,
+      "id": 1468,
       "ean": "7898930508610",
       "nome": "Sabonete Líquido Dex Softfix Neutro - 1,9L",
       "comum": 12.99,
@@ -11741,7 +11749,7 @@
       "regra": ""
     },
     {
-      "id": 1468,
+      "id": 1469,
       "ean": "7891150095618",
       "nome": "Sabonete em Barra Pele Sensível Dove 90g",
       "comum": 4.69,
@@ -11749,7 +11757,7 @@
       "regra": ""
     },
     {
-      "id": 1469,
+      "id": 1470,
       "ean": "7891010032906",
       "nome": "Sabonete Infantil Johnsons Baby 80g",
       "comum": 6.39,
@@ -11757,19 +11765,11 @@
       "regra": ""
     },
     {
-      "id": 1470,
+      "id": 1471,
       "ean": "7891150060289",
       "nome": "Sabonete Barra Buquê de Jasmim Lux 125g",
       "comum": 3.19,
       "cartao": 3.19,
-      "regra": ""
-    },
-    {
-      "id": 1471,
-      "ean": "7891150096127",
-      "nome": "Sabonete em Barra Karité Dove 90g 8 Unidades",
-      "comum": 32.99,
-      "cartao": 32.99,
       "regra": ""
     },
     {
@@ -11782,6 +11782,14 @@
     },
     {
       "id": 1473,
+      "ean": "7891150001183",
+      "nome": "Shampoo Clear Ice Cool Menthol 400ml",
+      "comum": 27.89,
+      "cartao": 27.89,
+      "regra": ""
+    },
+    {
+      "id": 1474,
       "ean": "7897042020997",
       "nome": "Shampoo Skala Morango - 600ml",
       "comum": 12.9,
@@ -11789,7 +11797,7 @@
       "regra": ""
     },
     {
-      "id": 1474,
+      "id": 1475,
       "ean": "7896020162728",
       "nome": "Shampoo Suave Baruel Baby 400ml",
       "comum": 14.49,
@@ -11797,7 +11805,7 @@
       "regra": ""
     },
     {
-      "id": 1475,
+      "id": 1476,
       "ean": "7509546673844",
       "nome": "Shampoo Darling 2x1 650ml",
       "comum": 15.5,
@@ -11805,7 +11813,7 @@
       "regra": ""
     },
     {
-      "id": 1476,
+      "id": 1477,
       "ean": "7897664168237",
       "nome": "Shampoo Liso Duradouro OX 400ml",
       "comum": 26.19,
@@ -11813,19 +11821,11 @@
       "regra": ""
     },
     {
-      "id": 1477,
+      "id": 1478,
       "ean": "7908615060606",
       "nome": "Shampoo Glycolic Gloss Elseve 400ml",
       "comum": 34.9,
       "cartao": 34.9,
-      "regra": ""
-    },
-    {
-      "id": 1478,
-      "ean": "7891150001183",
-      "nome": "Shampoo Clear Ice Cool Menthol 400ml",
-      "comum": 40.9,
-      "cartao": 40.9,
       "regra": ""
     },
     {
@@ -12262,14 +12262,6 @@
     },
     {
       "id": 1533,
-      "ean": "7891024068120",
-      "nome": "Escova de Dente Sorriso Fresh Promo 2 un",
-      "comum": 12.9,
-      "cartao": 12.9,
-      "regra": ""
-    },
-    {
-      "id": 1534,
       "ean": "7891024024386",
       "nome": "Escova de Dente Colgate Essencial Clean 1 unid",
       "comum": 4.99,
@@ -12277,7 +12269,7 @@
       "regra": ""
     },
     {
-      "id": 1535,
+      "id": 1534,
       "ean": "7509546657240",
       "nome": "Escova de Dente Colgate Slim Soft Black 4 unid",
       "comum": 36.89,
@@ -12285,7 +12277,7 @@
       "regra": ""
     },
     {
-      "id": 1536,
+      "id": 1535,
       "ean": "7509546653143",
       "nome": "Escova de Dente para família Colgate Colors 5 unid",
       "comum": 34.79,
@@ -12293,7 +12285,7 @@
       "regra": ""
     },
     {
-      "id": 1537,
+      "id": 1536,
       "ean": "7509546061689",
       "nome": "Escova de Dente Colgate Slim Soft Black 2 Unidades",
       "comum": 21.69,
@@ -12301,7 +12293,7 @@
       "regra": ""
     },
     {
-      "id": 1538,
+      "id": 1537,
       "ean": "7891024043578",
       "nome": "Escova de Dente Colgate Twister 4 unid Preço Especial",
       "comum": 26.69,
@@ -12309,7 +12301,7 @@
       "regra": ""
     },
     {
-      "id": 1539,
+      "id": 1538,
       "ean": "7891024035634",
       "nome": "Escova de Dente Colgate Classic Clean 4 unid Promo c/ Desconto",
       "comum": 12.69,
@@ -12317,7 +12309,7 @@
       "regra": ""
     },
     {
-      "id": 1540,
+      "id": 1539,
       "ean": "3014260019723",
       "nome": "Escova de Dente Infantil Oral-B Mickey Mouse, 1 Unidade",
       "comum": 7.09,
@@ -12325,7 +12317,7 @@
       "regra": ""
     },
     {
-      "id": 1541,
+      "id": 1540,
       "ean": "7500435024594",
       "nome": "Escova de Dentes Oral-B Clean Indicator, 2 Unidades",
       "comum": 16.79,
@@ -12333,7 +12325,7 @@
       "regra": ""
     },
     {
-      "id": 1542,
+      "id": 1541,
       "ean": "7500435250887",
       "nome": "Escova de Dente Oral-B 123 com Cerdas Médias, 4 Unidades",
       "comum": 11.19,
@@ -12341,7 +12333,7 @@
       "regra": ""
     },
     {
-      "id": 1543,
+      "id": 1542,
       "ean": "7891528012582",
       "nome": "Escova de Dente Sorriso Tripla 1 2 3 3unid Promo Leve 3 Pague 2",
       "comum": 13.7,
@@ -12349,7 +12341,7 @@
       "regra": ""
     },
     {
-      "id": 1544,
+      "id": 1543,
       "ean": "3014260833176",
       "nome": "Escova de Dente Oral-B 123 com Cerdas Médias Onduladas, 1 Unidade",
       "comum": 5.09,
@@ -12357,7 +12349,7 @@
       "regra": ""
     },
     {
-      "id": 1545,
+      "id": 1544,
       "ean": "7500435138710",
       "nome": "Escova de Dente Oral-B Collor Collection Cerdas Macias, 5 Unidades",
       "comum": 30.39,
@@ -12365,7 +12357,7 @@
       "regra": ""
     },
     {
-      "id": 1546,
+      "id": 1545,
       "ean": "7500435014359",
       "nome": "Escova de Dente Oral-B 123 com Cerdas Médias Onduladas, 3 Unidades",
       "comum": 10.19,
@@ -12373,7 +12365,7 @@
       "regra": ""
     },
     {
-      "id": 1547,
+      "id": 1546,
       "ean": "7501001104191",
       "nome": "Escova de Dente Oral-B Classic com Cerdas Macias Onduladas, 3 Unidades",
       "comum": 17.79,
@@ -12381,7 +12373,7 @@
       "regra": ""
     },
     {
-      "id": 1548,
+      "id": 1547,
       "ean": "3014260014445",
       "nome": "Escova de Dente Oral-B 5 Açoes com Cerdas Macias Inteligentes, 2 Unidades",
       "comum": 21.39,
@@ -12389,7 +12381,7 @@
       "regra": ""
     },
     {
-      "id": 1549,
+      "id": 1548,
       "ean": "7500435155540",
       "nome": "Escova de Dente Oral-B Indicator com Cerdas Macias Inteligentes, 4 Unidades",
       "comum": 27.59,
@@ -12397,7 +12389,7 @@
       "regra": ""
     },
     {
-      "id": 1550,
+      "id": 1549,
       "ean": "7500435234818",
       "nome": "Escova de Dente Oral-B Complete Color Cerdas Médias Inteligentes Polidoras, 4 Unidades",
       "comum": 23.19,
@@ -12405,7 +12397,7 @@
       "regra": ""
     },
     {
-      "id": 1551,
+      "id": 1550,
       "ean": "7509546693736",
       "nome": "Escova de Dente Colgate Total Whitening 2 unidades",
       "comum": 30.69,
@@ -12413,11 +12405,19 @@
       "regra": ""
     },
     {
-      "id": 1552,
+      "id": 1551,
       "ean": "7500435204415",
       "nome": "Oral B, Indicator, Escova de Dentes, Cerdas Inteligentes com Carvão, 2 Unidades, Preto",
       "comum": 19.39,
       "cartao": 19.39,
+      "regra": ""
+    },
+    {
+      "id": 1552,
+      "ean": "7500435113823",
+      "nome": "Escova Dental Oral-B Indicator Color Collection 4 unidades",
+      "comum": 27.59,
+      "cartao": 27.59,
       "regra": ""
     },
     {
@@ -12574,166 +12574,6 @@
     },
     {
       "id": 1572,
-      "ean": "7896007541867",
-      "nome": "Absorvente Interno Médio Intimus 8un.",
-      "comum": 11.49,
-      "cartao": 11.49,
-      "regra": ""
-    },
-    {
-      "id": 1573,
-      "ean": "7896007541874",
-      "nome": "Absorvente Interno Super Intimus 8un.",
-      "comum": 11.49,
-      "cartao": 11.49,
-      "regra": ""
-    },
-    {
-      "id": 1574,
-      "ean": "7891010704780",
-      "nome": "Absorvente Adapt Suave com Abas Sempre Livre 32un",
-      "comum": 21.59,
-      "cartao": 21.59,
-      "regra": ""
-    },
-    {
-      "id": 1575,
-      "ean": "7896007540631",
-      "nome": "Absorvente Intimus® Tripla Proteção Seca C/Abas - 8 un",
-      "comum": 5.59,
-      "cartao": 5.59,
-      "regra": ""
-    },
-    {
-      "id": 1576,
-      "ean": "7896104992777",
-      "nome": "Absorvente Suave Noturno com Abas Mili 32 Unidades",
-      "comum": 17.99,
-      "cartao": 17.99,
-      "regra": ""
-    },
-    {
-      "id": 1577,
-      "ean": "7896007540617",
-      "nome": "Absorvente Intimus® Tripla Proteção Suave C/Abas- 8 un",
-      "comum": 5.59,
-      "cartao": 5.59,
-      "regra": ""
-    },
-    {
-      "id": 1578,
-      "ean": "7891010503031",
-      "nome": "Absorvente Sempre Livre Especial Suave sem Abas 8un",
-      "comum": 6.29,
-      "cartao": 6.29,
-      "regra": ""
-    },
-    {
-      "id": 1579,
-      "ean": "7896007544059",
-      "nome": "Absorvente Intimus® Tripla Proteção Seca C/Abas- 32 un",
-      "comum": 19.29,
-      "cartao": 19.29,
-      "regra": ""
-    },
-    {
-      "id": 1580,
-      "ean": "7896007544042",
-      "nome": "Absorvente Externo Intimus Tripla Proteção Suave c/Abas - 32 unidades",
-      "comum": 19.29,
-      "cartao": 19.29,
-      "regra": ""
-    },
-    {
-      "id": 1581,
-      "ean": "7896007553563",
-      "nome": "Absorvente Intimus Noturno Suave 45 Unidades",
-      "comum": 29.99,
-      "cartao": 29.99,
-      "regra": ""
-    },
-    {
-      "id": 1582,
-      "ean": "7896007540662",
-      "nome": "Absorvente Suave Noturno com Abas Intimus Gel 8un",
-      "comum": 7.99,
-      "cartao": 7.99,
-      "regra": ""
-    },
-    {
-      "id": 1583,
-      "ean": "7891010886547",
-      "nome": "Absorvente Interno Original OB Leve 10 Pague 8 un.",
-      "comum": 13.99,
-      "cartao": 13.99,
-      "regra": ""
-    },
-    {
-      "id": 1584,
-      "ean": "7896007554102",
-      "nome": "Absorvente com Abas Seca Tripla Proteção Intimus 42 Unidades",
-      "comum": 21.99,
-      "cartao": 21.99,
-      "regra": ""
-    },
-    {
-      "id": 1585,
-      "ean": "7891010245085",
-      "nome": "Absorvente Interno Sempre Livre OB 16 Unidades",
-      "comum": 22.69,
-      "cartao": 22.69,
-      "regra": ""
-    },
-    {
-      "id": 1586,
-      "ean": "7891010697518",
-      "nome": "Absorvente com Abas Adapt Plus Sempre Livre 32 Unidades",
-      "comum": 36.19,
-      "cartao": 36.19,
-      "regra": ""
-    },
-    {
-      "id": 1587,
-      "ean": "7896104992784",
-      "nome": "Absorvente Suave Dia e Noite com Abas Mili 32 Unidades",
-      "comum": 19.49,
-      "cartao": 19.49,
-      "regra": ""
-    },
-    {
-      "id": 1588,
-      "ean": "7896007550906",
-      "nome": "Absorvente Intimus Gel Noturno Seca com Abas 30un.",
-      "comum": 26.39,
-      "cartao": 26.39,
-      "regra": ""
-    },
-    {
-      "id": 1589,
-      "ean": "17500435190647",
-      "nome": "Absorvente Always Noite Ultra Suave com Abas Fluxo Intenso, 48 Un",
-      "comum": 42.69,
-      "cartao": 42.69,
-      "regra": ""
-    },
-    {
-      "id": 1590,
-      "ean": "7896007553662",
-      "nome": "Absorvente com Abas Seca Extra Proteção Noturno Intimus 45 Unidades",
-      "comum": 29.99,
-      "cartao": 29.99,
-      "regra": ""
-    },
-    {
-      "id": 1591,
-      "ean": "7896007554096",
-      "nome": "Absorvente com Abas Extra Suave Tripla Proteção Intimus 42 Unidades",
-      "comum": 21.99,
-      "cartao": 21.99,
-      "regra": ""
-    },
-    {
-      "id": 1592,
       "ean": "7896007552825",
       "nome": "Fralda Huggies Max Prot XG 56UN",
       "comum": 100.9,
@@ -12741,7 +12581,7 @@
       "regra": ""
     },
     {
-      "id": 1593,
+      "id": 1573,
       "ean": "7896914012054",
       "nome": "Fralda Babysec UltraSec M - 62 Unidades",
       "comum": 59.99,
@@ -12749,7 +12589,7 @@
       "regra": ""
     },
     {
-      "id": 1594,
+      "id": 1574,
       "ean": "7891522050368",
       "nome": "Fralda Hiper Capricho Baby M 70 Unidades",
       "comum": 43.99,
@@ -12757,7 +12597,7 @@
       "regra": ""
     },
     {
-      "id": 1595,
+      "id": 1575,
       "ean": "7898193071098",
       "nome": "Fralda Shortinho Capricho XG - 66 Unidades",
       "comum": 79.99,
@@ -12765,7 +12605,7 @@
       "regra": ""
     },
     {
-      "id": 1596,
+      "id": 1576,
       "ean": "7898460934804",
       "nome": "Fralda Geriátrica Select M 20 Unidades",
       "comum": 34.99,
@@ -12773,7 +12613,7 @@
       "regra": ""
     },
     {
-      "id": 1597,
+      "id": 1577,
       "ean": "7891522050399",
       "nome": "Fralda Hiper Capricho Baby XXG 40 Unidades",
       "comum": 43.99,
@@ -12781,7 +12621,7 @@
       "regra": ""
     },
     {
-      "id": 1598,
+      "id": 1578,
       "ean": "7896007549269",
       "nome": "Fralda Huggies Tripla Proteção G 78 UN",
       "comum": 85.99,
@@ -12789,7 +12629,7 @@
       "regra": ""
     },
     {
-      "id": 1599,
+      "id": 1579,
       "ean": "7891522050382",
       "nome": "Fralda Hiper Capricho Baby XG 50 Unidades",
       "comum": 43.99,
@@ -12797,7 +12637,7 @@
       "regra": ""
     },
     {
-      "id": 1600,
+      "id": 1580,
       "ean": "7898193071081",
       "nome": "Fralda Shortinho Capricho G - Pack com 72 Unidades",
       "comum": 79.99,
@@ -12805,7 +12645,7 @@
       "regra": ""
     },
     {
-      "id": 1601,
+      "id": 1581,
       "ean": "7891522050375",
       "nome": "Fralda Hiper Capricho Baby G 60 Unidades",
       "comum": 43.99,
@@ -12813,7 +12653,7 @@
       "regra": ""
     },
     {
-      "id": 1602,
+      "id": 1582,
       "ean": "7896064487849",
       "nome": "Fralda Geriátrica Confort Masterfral M 20 Unidades",
       "comum": 36.89,
@@ -12821,7 +12661,7 @@
       "regra": ""
     },
     {
-      "id": 1603,
+      "id": 1583,
       "ean": "7896007552788",
       "nome": "Fralda Huggies Max Proteção M 66 UN L+P-",
       "comum": 100.9,
@@ -12829,7 +12669,7 @@
       "regra": ""
     },
     {
-      "id": 1604,
+      "id": 1584,
       "ean": "7898460934781",
       "nome": "Fralda Infantil Premium Hiper XG Select 58 Unidades",
       "comum": 72.99,
@@ -12837,7 +12677,7 @@
       "regra": ""
     },
     {
-      "id": 1605,
+      "id": 1585,
       "ean": "7898193071111",
       "nome": "Fralda Shortinho Capricho Tamanho XXXG 54 Unidades",
       "comum": 79.99,
@@ -12845,7 +12685,7 @@
       "regra": ""
     },
     {
-      "id": 1606,
+      "id": 1586,
       "ean": "7898460934774",
       "nome": "Fralda Infantil Premium Hiper G Select 60 Unidades",
       "comum": 72.99,
@@ -12853,7 +12693,7 @@
       "regra": ""
     },
     {
-      "id": 1607,
+      "id": 1587,
       "ean": "7896914012092",
       "nome": "Fralda Babysec UltraSec XXG - Pacote com 44 Unidades",
       "comum": 59.99,
@@ -12861,7 +12701,7 @@
       "regra": ""
     },
     {
-      "id": 1608,
+      "id": 1588,
       "ean": "7898193071104",
       "nome": "Fralda Shortinho Capricho XXG - 60 Unidades - Tamanho L+P",
       "comum": 79.99,
@@ -12869,7 +12709,7 @@
       "regra": ""
     },
     {
-      "id": 1609,
+      "id": 1589,
       "ean": "7500435132619",
       "nome": "Fralda Pampers Confort Sec Tamanho XXG (14-18kg), 56 Unidades",
       "comum": 112.09,
@@ -12877,7 +12717,7 @@
       "regra": ""
     },
     {
-      "id": 1610,
+      "id": 1590,
       "ean": "17896061995467",
       "nome": "Fralda Galinha Pintadinha Ultrasec Mega P Babysec 42 Unidade",
       "comum": 61.89,
@@ -12885,7 +12725,7 @@
       "regra": ""
     },
     {
-      "id": 1611,
+      "id": 1591,
       "ean": "7898193071074",
       "nome": "Fralda Shortinho Capricho Tamanho M - Pacote com 84 Unidades",
       "comum": 79.99,
@@ -12893,7 +12733,7 @@
       "regra": ""
     },
     {
-      "id": 1612,
+      "id": 1592,
       "ean": "7891010247324",
       "nome": "Lenço Umedecido Limpeza e Suavidade Johnsons Baby 44un.",
       "comum": 14.49,
@@ -12901,7 +12741,7 @@
       "regra": ""
     },
     {
-      "id": 1613,
+      "id": 1593,
       "ean": "7500435231695",
       "nome": "Lenços Umedecidos Pampers Aroma de Aloe Vera Sem Álcool, 96 Unidades",
       "comum": 31.9,
@@ -12909,7 +12749,7 @@
       "regra": ""
     },
     {
-      "id": 1614,
+      "id": 1594,
       "ean": "7896018751002",
       "nome": "Lenços Umedecidos Huggies Higiene Diária - 120 Unidades",
       "comum": 14.99,
@@ -12917,7 +12757,7 @@
       "regra": ""
     },
     {
-      "id": 1615,
+      "id": 1595,
       "ean": "4015400763697",
       "nome": "Lenços Umedecidos Pampers Cuidado de Bebê Sem Álcool, 48 Unidades",
       "comum": 17.9,
@@ -12925,7 +12765,7 @@
       "regra": ""
     },
     {
-      "id": 1616,
+      "id": 1596,
       "ean": "7896018703070",
       "nome": "Lenços Huggies Higiene Superior Limpam 2x Mais 96 un",
       "comum": 29.89,
@@ -12933,7 +12773,7 @@
       "regra": ""
     },
     {
-      "id": 1617,
+      "id": 1597,
       "ean": "7896018704848",
       "nome": "Lenço Umedecidos Huggies Higiene Diária 88 Unidades",
       "comum": 16.2,
@@ -12941,7 +12781,7 @@
       "regra": ""
     },
     {
-      "id": 1618,
+      "id": 1598,
       "ean": "7898460933647",
       "nome": "Toalha Umedecida Premium Select 50 Unidades",
       "comum": 6.89,
@@ -12949,7 +12789,7 @@
       "regra": ""
     },
     {
-      "id": 1619,
+      "id": 1599,
       "ean": "7898460933630",
       "nome": "Lenços Umedecidos Premium Select - Pacote com 100 Unidades",
       "comum": 12.99,
@@ -12957,7 +12797,7 @@
       "regra": ""
     },
     {
-      "id": 1620,
+      "id": 1600,
       "ean": "7891010257651",
       "nome": "Lenços Umedecidos Johnsons Baby Limpeza e Suavidade Leve 4 Pague 3 176 Unidades",
       "comum": 51.49,
@@ -12965,7 +12805,7 @@
       "regra": ""
     },
     {
-      "id": 1621,
+      "id": 1601,
       "ean": "7891172523489",
       "nome": "Lenço Umedecido Toque da Seda Neve 48 unidades",
       "comum": 3.27,
@@ -12973,7 +12813,7 @@
       "regra": ""
     },
     {
-      "id": 1622,
+      "id": 1602,
       "ean": "7891172523816",
       "nome": "Lenço Umedecido Care On The Go Neve 16 Unidades",
       "comum": 7.65,
@@ -12981,7 +12821,7 @@
       "regra": ""
     },
     {
-      "id": 1623,
+      "id": 1603,
       "ean": "7891172523915",
       "nome": "Lenços Umedecidos Neve  - 48 Unidades",
       "comum": 40.09,
@@ -12989,31 +12829,7 @@
       "regra": ""
     },
     {
-      "id": 1624,
-      "ean": "7896075301080",
-      "nome": "Papel Toalha Yuri 2 unidades",
-      "comum": 3.99,
-      "cartao": 3.99,
-      "regra": ""
-    },
-    {
-      "id": 1625,
-      "ean": "7896061900266",
-      "nome": "Papel Toalha Jumbo Kitchen - 360 Folhas",
-      "comum": 19.9,
-      "cartao": 19.9,
-      "regra": ""
-    },
-    {
-      "id": 1626,
-      "ean": "7891172523939",
-      "nome": "Papel Toalha Scala Plus 2 Rolo 120 Folhas",
-      "comum": 6.19,
-      "cartao": 6.19,
-      "regra": ""
-    },
-    {
-      "id": 1627,
+      "id": 1604,
       "ean": "7898460932220",
       "nome": "Papel Toalha Folha Dupla 120 Folhas Select 2 Rolos",
       "comum": 5.49,
@@ -13021,7 +12837,31 @@
       "regra": ""
     },
     {
-      "id": 1628,
+      "id": 1605,
+      "ean": "7896075301080",
+      "nome": "Papel Toalha Yuri 2 unidades",
+      "comum": 3.99,
+      "cartao": 3.99,
+      "regra": ""
+    },
+    {
+      "id": 1606,
+      "ean": "7896061900266",
+      "nome": "Papel Toalha Jumbo Kitchen - 360 Folhas",
+      "comum": 19.9,
+      "cartao": 19.9,
+      "regra": ""
+    },
+    {
+      "id": 1607,
+      "ean": "7891172523939",
+      "nome": "Papel Toalha Scala Plus 2 Rolo 120 Folhas",
+      "comum": 6.19,
+      "cartao": 6.19,
+      "regra": ""
+    },
+    {
+      "id": 1608,
       "ean": "7896075301257",
       "nome": "Papel Toalha Yuri Mega - 360 Folhas - Pacote com 3 Unidades",
       "comum": 14.9,
@@ -13029,7 +12869,7 @@
       "regra": ""
     },
     {
-      "id": 1629,
+      "id": 1609,
       "ean": "7896075300489",
       "nome": "Papel Toalha Interfolhado Yuri 2 Dobras 1250 Unidades",
       "comum": 44.9,
@@ -13037,7 +12877,7 @@
       "regra": ""
     },
     {
-      "id": 1630,
+      "id": 1610,
       "ean": "7896061920257",
       "nome": "Papel Toalha Kitchen 120 toalhas",
       "comum": 6.99,
@@ -13045,7 +12885,7 @@
       "regra": ""
     },
     {
-      "id": 1631,
+      "id": 1611,
       "ean": "7908782500110",
       "nome": "Papel Toalha Absoluto 2 Rolos 120 Toalhas",
       "comum": 5.99,
@@ -13053,7 +12893,7 @@
       "regra": ""
     },
     {
-      "id": 1632,
+      "id": 1612,
       "ean": "7898460934132",
       "nome": "Papel Toalha Select 3 Rolos 360 Folhas",
       "comum": 15.99,
@@ -13061,7 +12901,7 @@
       "regra": ""
     },
     {
-      "id": 1633,
+      "id": 1613,
       "ean": "7908782500134",
       "nome": "Papel Toalha Absoluto Folha Dupla 3 Rolos com 360 Folhas",
       "comum": 17.9,
@@ -13069,7 +12909,7 @@
       "regra": ""
     },
     {
-      "id": 1634,
+      "id": 1614,
       "ean": "7896075301172",
       "nome": "Toalha de Papel Interfolhado 2 Dobras Yuri 4 Unidades",
       "comum": 24.9,
@@ -13077,7 +12917,7 @@
       "regra": ""
     },
     {
-      "id": 1635,
+      "id": 1615,
       "ean": "7898642510215",
       "nome": "Toalha Interfolha Bonifaz 1000un.",
       "comum": 21.9,
@@ -13085,7 +12925,7 @@
       "regra": ""
     },
     {
-      "id": 1636,
+      "id": 1616,
       "ean": "7891172523342",
       "nome": "Pano Reutilizável Scott Duramax Rolo Branco 174 unidades",
       "comum": 39.9,
@@ -13093,7 +12933,7 @@
       "regra": ""
     },
     {
-      "id": 1637,
+      "id": 1617,
       "ean": "7898962794302",
       "nome": "Papel Toalha Scala Plus Mega 3 Rolos 120 Folhas",
       "comum": 14.9,
@@ -13101,7 +12941,7 @@
       "regra": ""
     },
     {
-      "id": 1638,
+      "id": 1618,
       "ean": "7896061972409",
       "nome": "Papel Toalha Interfolhado Classic Softys 1000 Unidades",
       "comum": 29.9,
@@ -13109,7 +12949,7 @@
       "regra": ""
     },
     {
-      "id": 1639,
+      "id": 1619,
       "ean": "7896104992937",
       "nome": "Papel Toalha Mili 600 Folha 3 Unidades",
       "comum": 22.99,
@@ -13117,7 +12957,7 @@
       "regra": ""
     },
     {
-      "id": 1640,
+      "id": 1620,
       "ean": "7896061997419",
       "nome": "Papel Toalha Folha Dupla Gigante Kitchen 550 Folhas",
       "comum": 15.9,
@@ -13125,7 +12965,7 @@
       "regra": ""
     },
     {
-      "id": 1641,
+      "id": 1621,
       "ean": "0000000000000000172",
       "nome": "Kit Batata Congelada Select 2kg + Papel Toalha Scala 60 Folhas",
       "comum": 26.39,
@@ -13133,7 +12973,7 @@
       "regra": ""
     },
     {
-      "id": 1642,
+      "id": 1622,
       "ean": "7898642510208",
       "nome": "Toalha Interfolha Bonifaz Branco 19,5x20,5cm 1000un.",
       "comum": 17.9,
@@ -13141,7 +12981,7 @@
       "regra": ""
     },
     {
-      "id": 1643,
+      "id": 1623,
       "ean": "7897750789988",
       "nome": "Pano Multiuso Panotek Alklin 50 Unidades",
       "comum": 14.7,
@@ -13149,7 +12989,7 @@
       "regra": ""
     },
     {
-      "id": 1644,
+      "id": 1624,
       "ean": "7898932863038",
       "nome": "Folha de Alumínio Lumipam 30cmx7,5m",
       "comum": 6.39,
@@ -13157,7 +12997,7 @@
       "regra": ""
     },
     {
-      "id": 1645,
+      "id": 1625,
       "ean": "7898930672328",
       "nome": "Filme PVC Wyda 28cm x 15m",
       "comum": 5.99,
@@ -13165,7 +13005,7 @@
       "regra": ""
     },
     {
-      "id": 1646,
+      "id": 1626,
       "ean": "7898932863151",
       "nome": "Filme PVC Lumipam 28cmx30m",
       "comum": 8.09,
@@ -13173,7 +13013,7 @@
       "regra": ""
     },
     {
-      "id": 1647,
+      "id": 1627,
       "ean": "7896519000531",
       "nome": "Filme Pvc 30/25 Wyda 28cmx30m",
       "comum": 9.99,
@@ -13181,7 +13021,23 @@
       "regra": ""
     },
     {
-      "id": 1648,
+      "id": 1628,
+      "ean": "7899710006579",
+      "nome": "Lâmpada Led 9,0W 6.5K Bivolt Kian",
+      "comum": 4.49,
+      "cartao": 4.49,
+      "regra": ""
+    },
+    {
+      "id": 1629,
+      "ean": "7899710006517",
+      "nome": "Lâmpada Led 6,0W 6.5K Bivolt Kian",
+      "comum": 4.49,
+      "cartao": 4.49,
+      "regra": ""
+    },
+    {
+      "id": 1630,
       "ean": "7899710006555",
       "nome": "Lâmpada Led 12W 6.5K Kian Bivolt",
       "comum": 6.59,
@@ -13189,15 +13045,7 @@
       "regra": ""
     },
     {
-      "id": 1649,
-      "ean": "7899710006579",
-      "nome": "Lâmpada Led 9,0W 6.5K Bivolt Kian",
-      "comum": 4.19,
-      "cartao": 4.19,
-      "regra": ""
-    },
-    {
-      "id": 1650,
+      "id": 1631,
       "ean": "7899710009860",
       "nome": "Lâmpada Led Globe 20W 6500K Kian Bivolt",
       "comum": 10.99,
@@ -13205,7 +13053,7 @@
       "regra": ""
     },
     {
-      "id": 1651,
+      "id": 1632,
       "ean": "7899710009877",
       "nome": "Lâmpada Led Globe 30W 6500K Kian Bivolt",
       "comum": 17.5,
@@ -13213,7 +13061,7 @@
       "regra": ""
     },
     {
-      "id": 1652,
+      "id": 1633,
       "ean": "7899710009884",
       "nome": "Lâmpada Led Globe 40W 6500K Kian Bivolt",
       "comum": 22.5,
@@ -13221,15 +13069,7 @@
       "regra": ""
     },
     {
-      "id": 1653,
-      "ean": "7899710006517",
-      "nome": "Lâmpada Led 6,0W 6.5K Bivolt Kian",
-      "comum": 4.19,
-      "cartao": 4.19,
-      "regra": ""
-    },
-    {
-      "id": 1654,
+      "id": 1634,
       "ean": "7891035002977",
       "nome": "Difusor Elétrico Bom Ar Lirio Branco e Algodão Refil 2 unidades 16ml",
       "comum": 46.29,
@@ -13237,7 +13077,7 @@
       "regra": ""
     },
     {
-      "id": 1655,
+      "id": 1635,
       "ean": "7897013585654",
       "nome": "Lâmpada Elgin Led Super Bulbo Luz Fria 6500k 20w Bivolt",
       "comum": 14.3,
@@ -13245,7 +13085,7 @@
       "regra": ""
     },
     {
-      "id": 1656,
+      "id": 1636,
       "ean": "7891022861518",
       "nome": "Limpador Perfume Limpol Lavanda - 2L",
       "comum": 14.5,
@@ -13253,7 +13093,31 @@
       "regra": ""
     },
     {
-      "id": 1657,
+      "id": 1637,
+      "ean": "7896009765582",
+      "nome": "Pilha Alcalina Rayovac AAA Zinc - 8 Unidades",
+      "comum": 16.99,
+      "cartao": 16.99,
+      "regra": ""
+    },
+    {
+      "id": 1638,
+      "ean": "7896009765551",
+      "nome": "Pilhas Alcalinas Rayovac AA - Pacote com 8 Unidades",
+      "comum": 27.99,
+      "cartao": 27.99,
+      "regra": ""
+    },
+    {
+      "id": 1639,
+      "ean": "7896009765568",
+      "nome": "Pilha Alcalina Rayovac AAA Longa Duração - Pacote com 8 Unidades",
+      "comum": 29.99,
+      "cartao": 29.99,
+      "regra": ""
+    },
+    {
+      "id": 1640,
       "ean": "41333001098",
       "nome": "Pilha Alcalina AAA Duracell 4un.",
       "comum": 31.9,
@@ -13261,7 +13125,7 @@
       "regra": ""
     },
     {
-      "id": 1658,
+      "id": 1641,
       "ean": "41333001029",
       "nome": "Pilha Alcalina AA Duracell 4un.",
       "comum": 31.9,
@@ -13269,7 +13133,7 @@
       "regra": ""
     },
     {
-      "id": 1659,
+      "id": 1642,
       "ean": "7896009718113",
       "nome": "Pilha de Zinco AA Rayovac 4un.",
       "comum": 9.99,
@@ -13277,7 +13141,7 @@
       "regra": ""
     },
     {
-      "id": 1660,
+      "id": 1643,
       "ean": "41333666648",
       "nome": "Pilha Alcalina AAA Duracell 8 Unidades",
       "comum": 61.9,
@@ -13285,7 +13149,7 @@
       "regra": ""
     },
     {
-      "id": 1661,
+      "id": 1644,
       "ean": "7896009728020",
       "nome": "Pilha Alcalina AA Rayovac 4 Unidades",
       "comum": 22.9,
@@ -13293,7 +13157,7 @@
       "regra": ""
     },
     {
-      "id": 1662,
+      "id": 1645,
       "ean": "41333001074",
       "nome": "Pilha Alcalina Duracell AAA 2 unidades",
       "comum": 21.89,
@@ -13301,7 +13165,7 @@
       "regra": ""
     },
     {
-      "id": 1663,
+      "id": 1646,
       "ean": "7896009760006",
       "nome": "Pilha Alcalina AAA Rayovac 4 Unidades",
       "comum": 25.9,
@@ -13309,7 +13173,7 @@
       "regra": ""
     },
     {
-      "id": 1664,
+      "id": 1647,
       "ean": "41333001005",
       "nome": "Pilha Alcalina Duracell AA 2 unidades",
       "comum": 21.89,
@@ -13317,7 +13181,7 @@
       "regra": ""
     },
     {
-      "id": 1665,
+      "id": 1648,
       "ean": "41333001036",
       "nome": "Pilha Alcalina AA Duracell 8 Unidades",
       "comum": 61.9,
@@ -13325,7 +13189,7 @@
       "regra": ""
     },
     {
-      "id": 1666,
+      "id": 1649,
       "ean": "7896009761911",
       "nome": "Pilha de Zinco AAA Rayovac 4un.",
       "comum": 10.9,
@@ -13333,15 +13197,7 @@
       "regra": ""
     },
     {
-      "id": 1667,
-      "ean": "7896009765582",
-      "nome": "Pilha Alcalina Rayovac AAA Zinc - 8 Unidades",
-      "comum": 17.95,
-      "cartao": 17.95,
-      "regra": ""
-    },
-    {
-      "id": 1668,
+      "id": 1650,
       "ean": "7896009765575",
       "nome": "Pilha Rayovac Zinco AA - Pacote com 8 Unidades",
       "comum": 10.49,
@@ -13349,23 +13205,7 @@
       "regra": ""
     },
     {
-      "id": 1669,
-      "ean": "7896009765551",
-      "nome": "Pilhas Alcalinas Rayovac AA - Pacote com 8 Unidades",
-      "comum": 19.95,
-      "cartao": 19.95,
-      "regra": ""
-    },
-    {
-      "id": 1670,
-      "ean": "7896009765568",
-      "nome": "Pilha Alcalina Rayovac AAA Longa Duração - Pacote com 8 Unidades",
-      "comum": 21.85,
-      "cartao": 21.85,
-      "regra": ""
-    },
-    {
-      "id": 1671,
+      "id": 1651,
       "ean": "7894650003169",
       "nome": "Desodorizador Glade Automatic Spray Aparelho + Refil Lavanda & Baunilha 260ml",
       "comum": 57.19,
@@ -13373,7 +13213,7 @@
       "regra": ""
     },
     {
-      "id": 1672,
+      "id": 1652,
       "ean": "7894650013205",
       "nome": "Desodorizador Glade Automatic Spray Refil Lavanda & Baunilha 260ml Oferta Especial",
       "comum": 38.69,
@@ -13381,7 +13221,7 @@
       "regra": ""
     },
     {
-      "id": 1673,
+      "id": 1653,
       "ean": "7896484120210",
       "nome": "Batedeira de Brinquedo Cardoso Doce Cozinha",
       "comum": 45.99,
@@ -13389,7 +13229,7 @@
       "regra": ""
     },
     {
-      "id": 1674,
+      "id": 1654,
       "ean": "7896484120203",
       "nome": "Air Fryer de Brinquedo Cardoso Doce Cozinha",
       "comum": 45.99,
@@ -13397,7 +13237,7 @@
       "regra": ""
     },
     {
-      "id": 1675,
+      "id": 1655,
       "ean": "7896484120227",
       "nome": "Liquidificador de Brinquedo Cardoso Doce Cozinha",
       "comum": 45.99,
@@ -13405,7 +13245,7 @@
       "regra": ""
     },
     {
-      "id": 1676,
+      "id": 1656,
       "ean": "7896484120234",
       "nome": "Máquina de Café Expresso de Brinquedo Cardoso Doce Cozinha Gourmet",
       "comum": 45.99,
@@ -13413,47 +13253,7 @@
       "regra": ""
     },
     {
-      "id": 1677,
-      "ean": "7891000318492",
-      "nome": "Ração GATSY Gatos Adultos Carne 10,1kg",
-      "comum": 179.9,
-      "cartao": 179.9,
-      "regra": ""
-    },
-    {
-      "id": 1678,
-      "ean": "7891000321089",
-      "nome": "Ração GATSY Gatos Adultos Carne 1kg",
-      "comum": 25.9,
-      "cartao": 25.9,
-      "regra": ""
-    },
-    {
-      "id": 1679,
-      "ean": "7898460935047",
-      "nome": "Ração para Gatos Castrados Yuppie 1kg",
-      "comum": 12.5,
-      "cartao": 12.5,
-      "regra": ""
-    },
-    {
-      "id": 1680,
-      "ean": "7898460935030",
-      "nome": "Ração para Gatos Sabor Peixe Yuppie 3kg",
-      "comum": 36.5,
-      "cartao": 36.5,
-      "regra": ""
-    },
-    {
-      "id": 1681,
-      "ean": "7891000411322",
-      "nome": "Ração GATSY para Gato Adulto Sabor Carne - 2,7kg",
-      "comum": 55.9,
-      "cartao": 55.9,
-      "regra": ""
-    },
-    {
-      "id": 1682,
+      "id": 1657,
       "ean": "7896029074626",
       "nome": "Ração para Cães sabor Carne e Cereais Champ 18kg",
       "comum": 135.99,
@@ -13461,7 +13261,47 @@
       "regra": ""
     },
     {
-      "id": 1683,
+      "id": 1658,
+      "ean": "7891000318492",
+      "nome": "Ração GATSY Gatos Adultos Carne 10,1kg",
+      "comum": 179.9,
+      "cartao": 179.9,
+      "regra": ""
+    },
+    {
+      "id": 1659,
+      "ean": "7891000321089",
+      "nome": "Ração GATSY Gatos Adultos Carne 1kg",
+      "comum": 25.9,
+      "cartao": 25.9,
+      "regra": ""
+    },
+    {
+      "id": 1660,
+      "ean": "7898460935047",
+      "nome": "Ração para Gatos Castrados Yuppie 1kg",
+      "comum": 12.5,
+      "cartao": 12.5,
+      "regra": ""
+    },
+    {
+      "id": 1661,
+      "ean": "7898460935030",
+      "nome": "Ração para Gatos Sabor Peixe Yuppie 3kg",
+      "comum": 36.5,
+      "cartao": 36.5,
+      "regra": ""
+    },
+    {
+      "id": 1662,
+      "ean": "7891000411322",
+      "nome": "Ração GATSY para Gato Adulto Sabor Carne - 2,7kg",
+      "comum": 55.9,
+      "cartao": 55.9,
+      "regra": ""
+    },
+    {
+      "id": 1663,
       "ean": "7896029047866",
       "nome": "Ração Pedigree Para Cães Sabor Galinhada 70g",
       "comum": 2.85,
@@ -13469,7 +13309,7 @@
       "regra": ""
     },
     {
-      "id": 1684,
+      "id": 1664,
       "ean": "7898460935054",
       "nome": "Ração para Gatos Castrados Yuppie 3kg",
       "comum": 36.9,
@@ -13477,7 +13317,7 @@
       "regra": ""
     },
     {
-      "id": 1685,
+      "id": 1665,
       "ean": "7896029010532",
       "nome": "Ração para Cães Champ Sabor Carne e Vegetais 10kg",
       "comum": 110.9,
@@ -13485,7 +13325,7 @@
       "regra": ""
     },
     {
-      "id": 1686,
+      "id": 1666,
       "ean": "7898127060075",
       "nome": "Ração para Cães Buddy Power Raça Pequena Carne 2,5kg",
       "comum": 28.19,
@@ -13493,7 +13333,7 @@
       "regra": ""
     },
     {
-      "id": 1687,
+      "id": 1667,
       "ean": "7898127060891",
       "nome": "Ração para Cães Adultos Frango Assado Speed Dog 15Kg",
       "comum": 84.9,
@@ -13501,7 +13341,7 @@
       "regra": ""
     },
     {
-      "id": 1688,
+      "id": 1668,
       "ean": "7891000454183",
       "nome": "Ração seca PURINA FRISKIES Megamix para Gatos Castrados 850g",
       "comum": 26.5,
@@ -13509,7 +13349,7 @@
       "regra": ""
     },
     {
-      "id": 1689,
+      "id": 1669,
       "ean": "7891000115800",
       "nome": "Ração Úmida PURINA FRISKIES para Gatos Filhotes Carne ao molho 85g",
       "comum": 4.19,
@@ -13517,7 +13357,7 @@
       "regra": ""
     },
     {
-      "id": 1690,
+      "id": 1670,
       "ean": "7891000434611",
       "nome": "Ração Úmida PURINA FRISKIES MOLHO CREMOSO para Gatos Adultos Mega Mix 80g",
       "comum": 3.89,
@@ -13525,7 +13365,7 @@
       "regra": ""
     },
     {
-      "id": 1691,
+      "id": 1671,
       "ean": "7891000266304",
       "nome": "Ração seca PURINA BONZO para Cães Filhotes Carne, Leite &amp Cereais 10,1kg",
       "comum": 136.9,
@@ -13533,7 +13373,7 @@
       "regra": ""
     },
     {
-      "id": 1692,
+      "id": 1672,
       "ean": "7896029083499",
       "nome": "Ração para Cães Filhotes Sabor Carne Frango e Cereais Pedigree 2,7kg",
       "comum": 53.9,
@@ -13541,7 +13381,7 @@
       "regra": ""
     },
     {
-      "id": 1693,
+      "id": 1673,
       "ean": "7891000447789",
       "nome": "Ração seca PURINA FRISKIES Mar de sabores para Gatos Adultos 2,5Kg",
       "comum": 60.9,
@@ -13549,7 +13389,7 @@
       "regra": ""
     },
     {
-      "id": 1694,
+      "id": 1674,
       "ean": "7891000454206",
       "nome": "Ração seca PURINA FRISKIES Mix de carnes para Gatos Adultos 850g",
       "comum": 26.5,
@@ -13557,7 +13397,7 @@
       "regra": ""
     },
     {
-      "id": 1695,
+      "id": 1675,
       "ean": "7891000447840",
       "nome": "Ração seca PURINA FRISKIES Mix de carnes para Gatos Adultos 2,5Kg",
       "comum": 60.9,
@@ -13565,7 +13405,7 @@
       "regra": ""
     },
     {
-      "id": 1696,
+      "id": 1676,
       "ean": "7896015606565",
       "nome": "Ração seca PURINA DOG CHOW NUTRIÇÃO REFORÇADA para Cães Adultos Médios e Grandes  Carne, Frango e Arroz 10,1kg",
       "comum": 152.9,
@@ -13573,7 +13413,7 @@
       "regra": ""
     },
     {
-      "id": 1697,
+      "id": 1677,
       "ean": "7896029021750",
       "nome": "Petisco para Gatos Salmão Dreamies 80g",
       "comum": 14.9,
@@ -13581,7 +13421,7 @@
       "regra": ""
     },
     {
-      "id": 1698,
+      "id": 1678,
       "ean": "7896029021781",
       "nome": "Petisco para Gatos Pelo Saudável Whiskas 40g",
       "comum": 13.5,
@@ -13589,7 +13429,7 @@
       "regra": ""
     },
     {
-      "id": 1699,
+      "id": 1679,
       "ean": "7896029028414",
       "nome": "Petisco de Carne para Gato Dreamies 40gr",
       "comum": 7.09,
@@ -13597,7 +13437,7 @@
       "regra": ""
     },
     {
-      "id": 1700,
+      "id": 1680,
       "ean": "7896273809661",
       "nome": "Petisco para Gatos Adultos Kelcat Snack Frango 40 g",
       "comum": 5.15,
@@ -13605,7 +13445,7 @@
       "regra": ""
     },
     {
-      "id": 1701,
+      "id": 1681,
       "ean": "7896273809692",
       "nome": "Petisco para Gatos Adultos Kelcat Stick Protein Frango 30 g",
       "comum": 6.79,
@@ -13613,7 +13453,7 @@
       "regra": ""
     },
     {
-      "id": 1702,
+      "id": 1682,
       "ean": "7896029046128",
       "nome": "Petiscos Tasty Bites Sabor Frango para Cães - 80g",
       "comum": 11.9,
@@ -13621,7 +13461,7 @@
       "regra": ""
     },
     {
-      "id": 1703,
+      "id": 1683,
       "ean": "7896273809609",
       "nome": "Petisco Cremoso para Gatos Kelcat Lambe Cat Frango 30 g",
       "comum": 6.79,
@@ -13629,7 +13469,7 @@
       "regra": ""
     },
     {
-      "id": 1704,
+      "id": 1684,
       "ean": "7896273809647",
       "nome": "Petisco Líquido para Gatos Kelcat Leite Zero Lactose",
       "comum": 9.09,
@@ -13637,7 +13477,7 @@
       "regra": ""
     },
     {
-      "id": 1705,
+      "id": 1685,
       "ean": "7896029021798",
       "nome": "Petisco para Gatos Antibola de Pelo Whiskas 40g",
       "comum": 13.5,
@@ -13645,7 +13485,7 @@
       "regra": ""
     },
     {
-      "id": 1706,
+      "id": 1686,
       "ean": "7896273809616",
       "nome": "Petisco Cremoso para Gatos Kelcat Lambe Cat Sabor Camarão 30 g",
       "comum": 6.79,
@@ -13653,7 +13493,7 @@
       "regra": ""
     },
     {
-      "id": 1707,
+      "id": 1687,
       "ean": "7891000623008",
       "nome": "Petisco Bifinho PURINA DOGUITOS para Cães Adultos Carne 65g",
       "comum": 8.29,
@@ -13661,7 +13501,7 @@
       "regra": ""
     },
     {
-      "id": 1708,
+      "id": 1688,
       "ean": "7896029046920",
       "nome": "Petisco para Cães Pedigree Filezitos de Frango - 60g",
       "comum": 7.19,
@@ -13669,7 +13509,7 @@
       "regra": ""
     },
     {
-      "id": 1709,
+      "id": 1689,
       "ean": "7891000623107",
       "nome": "Petisco Bifinho PURINA DOGUITOS para Cães Adultos Frango 65g",
       "comum": 8.29,
@@ -13677,7 +13517,7 @@
       "regra": ""
     },
     {
-      "id": 1710,
+      "id": 1690,
       "ean": "7896029052358",
       "nome": "Petisco para Cães Adultos Raças Médias Dentastix Pedigree 180g",
       "comum": 29.9,
@@ -13685,7 +13525,7 @@
       "regra": ""
     },
     {
-      "id": 1711,
+      "id": 1691,
       "ean": "7891000407189",
       "nome": "Petiscos PURINA FRISKIES PARTY MIX  para Gatos Adultos Carne 40g",
       "comum": 7.49,
@@ -13693,7 +13533,7 @@
       "regra": ""
     },
     {
-      "id": 1712,
+      "id": 1692,
       "ean": "7896273809685",
       "nome": "Petisco para Gatos Adultos Kelcat Stick Protein Carne 30 g",
       "comum": 6.79,
@@ -13701,7 +13541,7 @@
       "regra": ""
     },
     {
-      "id": 1713,
+      "id": 1693,
       "ean": "7891000407196",
       "nome": "Petiscos PURINA FRISKIES PARTY MIX ® para Gatos Adultos Frango 40g",
       "comum": 7.49,
@@ -13709,7 +13549,7 @@
       "regra": ""
     },
     {
-      "id": 1714,
+      "id": 1694,
       "ean": "7896273809678",
       "nome": "Petisco para Gatos Adultos Kelcat Snack Carne 40 g",
       "comum": 5.15,
@@ -13717,7 +13557,7 @@
       "regra": ""
     },
     {
-      "id": 1715,
+      "id": 1695,
       "ean": "7896029028438",
       "nome": "Petisco para Gatos Frango Dreamies 40g",
       "comum": 7.09,
@@ -13725,7 +13565,7 @@
       "regra": ""
     },
     {
-      "id": 1716,
+      "id": 1696,
       "ean": "7898951147881",
       "nome": "Petisco para Cães Bifinho Carne Bistequitos 50g",
       "comum": 3.39,
@@ -13733,7 +13573,23 @@
       "regra": ""
     },
     {
-      "id": 1717,
+      "id": 1697,
+      "ean": "7896273800033",
+      "nome": "Areia para Gatos Classic Pipicat 4kg",
+      "comum": 10.99,
+      "cartao": 10.99,
+      "regra": ""
+    },
+    {
+      "id": 1698,
+      "ean": "7898226519948",
+      "nome": "Saco para Lixo Embalixo Pet Descarte de Areia de Gato 30L",
+      "comum": 15.99,
+      "cartao": 15.99,
+      "regra": ""
+    },
+    {
+      "id": 1699,
       "ean": "7896614300024",
       "nome": "Areia para Gatos Putz 4kg",
       "comum": 11.9,
@@ -13741,7 +13597,7 @@
       "regra": ""
     },
     {
-      "id": 1718,
+      "id": 1700,
       "ean": "7897018102214",
       "nome": "Bandeja para Areia de Gato Baw Waw",
       "comum": 26.69,
@@ -13749,23 +13605,7 @@
       "regra": ""
     },
     {
-      "id": 1719,
-      "ean": "7896273800033",
-      "nome": "Areia para Gatos Classic Pipicat 4kg",
-      "comum": 13.5,
-      "cartao": 13.5,
-      "regra": ""
-    },
-    {
-      "id": 1720,
-      "ean": "7896273805878",
-      "nome": "Areia para Gatos Classic Pipicat 12kg",
-      "comum": 44.9,
-      "cartao": 44.9,
-      "regra": ""
-    },
-    {
-      "id": 1721,
+      "id": 1701,
       "ean": "7898756321554",
       "nome": "Bandeja para Areia de Gato Prime Full com Comedouro - Prática e Funcional",
       "comum": 27.29,
@@ -13773,7 +13613,7 @@
       "regra": ""
     },
     {
-      "id": 1722,
+      "id": 1702,
       "ean": "7898756321547",
       "nome": "Pá Higiênica para Areia de Gato Prime Full",
       "comum": 6.39,
@@ -13781,11 +13621,11 @@
       "regra": ""
     },
     {
-      "id": 1723,
-      "ean": "7898226519948",
-      "nome": "Saco para Lixo Embalixo Pet Descarte de Areia de Gato 30L",
-      "comum": 22.89,
-      "cartao": 22.89,
+      "id": 1703,
+      "ean": "7896273805878",
+      "nome": "Areia para Gatos Classic Pipicat 12kg",
+      "comum": 44.9,
+      "cartao": 44.9,
       "regra": ""
     }
   ]
